@@ -11,7 +11,7 @@ const { r } = Astro.props;
 <div class="toolbar">
 <a class="btn ghost" href={`/${r.slug}/`}>Go Back</a>
 <a class="btn ghost" href={`mailto:?subject=${encodeURIComponent(r.title)}&body=${encodeURIComponent('https://easychickenrecipes.us/'+r.slug+'/')}`}>Email Link</a>
-<button class="btn" type="button" onclick="window.print()">Print</button>
+<a class="btn" href={`/print-pdf/${r.slug}.pdf`} download>Download PDF</a>
 <label><input type="checkbox" data-toggle="p-image" checked /> Recipe Image</label>
 <label><input type="checkbox" data-toggle="p-equipment" checked /> Equipment</label>
 <label><input type="checkbox" data-toggle="p-steps-img" checked /> Instruction Images</label>
