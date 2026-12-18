@@ -1,5 +1,5 @@
 ---
-import { recipes, img } from '../../data/site.js';
+import { recipes, img, fmtTime } from '../../data/site.js';
 import '../../styles/global.css';
 export function getStaticPaths(){ return recipes.map(r=>({params:{slug:r.slug},props:{r}})); }
 const { r } = Astro.props;
@@ -23,7 +23,7 @@ const fmtQty = q => q===null?'':({0.25:'1/4',0.5:'1/2',0.75:'3/4'}[q] ?? String(
 </div>
 <main id="printMain">
 <h1>{r.title}</h1><p>{r.description}</p>
-<p class="meta">Prep {r.prep} mins · Cook {r.cook} mins · Total {r.prep+r.cook} mins · {r.course} · {r.cuisine} · By Izabela</p>
+<p class="meta">Prep {fmtTime(r.prep)} · Cook {fmtTime(r.cook)} · Total {fmtTime(r.prep+r.cook)} · {r.course} · {r.cuisine} · By Izabela</p>
 <img id="p-image" src={img(r,'top')} alt={r.alt} width="1200" height="800" style="border-radius:14px;width:100%" />
 <div id="p-equipment"><h2>Equipment</h2><ul>{r.equipment.map(e=>(<li>{e}</li>))}</ul></div>
 <h2>Ingredients</h2>

@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Card from '../components/Card.astro';
-import { recipes, img, ingCount, catUrl, slugify } from '../data/site.js';
+import { recipes, img, ingCount, catUrl, slugify, fmtTime } from '../data/site.js';
 export function getStaticPaths(){ return recipes.map(r=>({params:{slug:r.slug},props:{r}})); }
 const { r } = Astro.props;
 const related = recipes.filter(x=>x.slug!==r.slug && (x.type===r.type||x.method===r.method||x.cut===r.cut)).slice(0,4);
@@ -23,7 +23,7 @@ const schema = [
 <div class="chiprow"><a href={catUrl(r.course)}>{r.course}</a><a href={catUrl(r.methods[0])}>{r.methods[0]}</a><a href={catUrl(r.cuisine)}>{r.cuisine}</a><a href={`/recipe-difficulty/${slugify(r.difficulty)}/`}>{r.difficulty}</a></div>
 <h1>{r.title}</h1>
 <p class="intro">{r.description}</p>
-<div class="author-row"><img class="avatar sm" src="/images/izabela.webp" alt="Izabela, recipe developer at Easy Chicken Recipes" width="600" height="600" /><span>By <a href="/author/izabela/">Izabela Janachowska</a></span><span>·</span><span>{r.prep+r.cook} mins total</span><span>·</span><span>{ingCount(r)} ingredients</span><span>·</span><span>{r.servings} servings</span></div>
+<div class="author-row"><img class="avatar sm" src="/images/izabela-portrait.webp" alt="Izabela, recipe developer at Easy Chicken Recipes" width="600" height="850" /><span>By <a href="/author/izabela/">Izabela Janachowska</a></span><span>·</span><span>{fmtTime(r.prep+r.cook)} total</span><span>·</span><span>{ingCount(r)} ingredients</span><span>·</span><span>{r.servings} servings</span></div>
 <div class="actions">
 <a class="btn" href="#recipe-card"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 4v13m0 0 5-5m-5 5-5-5"/><path d="M5 21h14"/></svg>Jump to Recipe</a>
 <a class="btn ghost" href={`/print/${r.slug}/`}><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 8V3h10v5"/><rect x="4" y="8" width="16" height="8" rx="2"/><path d="M7 13h10v8H7z"/></svg>Print Recipe</a>
@@ -37,7 +37,7 @@ const schema = [
 </div>
 <div class="recipe-hero-wrap"><img class="recipe-hero" src={img(r,'top')} alt={r.alt} width="1200" height="800" />
 <span class="expand-ico" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg></span>
-<span class="hero-meta-chips"><span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>{r.prep+r.cook} mins total</span><span>{ingCount(r)} ingredients</span><span>{r.servings} servings</span></span></div>
+<span class="hero-meta-chips"><span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>{fmtTime(r.prep+r.cook)} total</span><span>{ingCount(r)} ingredients</span><span>{r.servings} servings</span></span></div>
 {r.intro.split('\n\n').map(p=>(<p>{p}</p>))}
 <h2>Ingredient Notes and Substitutions</h2>
 <p>{r.notes}</p>
@@ -52,9 +52,9 @@ const schema = [
 <div class="rc-title"><span class="mark" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#D99B0C" stroke-width="1.8"><path d="M7 3v7M4.5 3v4a2.5 2.5 0 0 0 5 0V3M7 12v9M17 3c-1.7 1.8-2.5 4.4-2.5 7 0 2 .8 3 2.5 3v8M17 3v18"/></svg></span>
 <div><h2>{r.title}</h2><p>{r.description}</p></div></div>
 <div class="times">
-<div><span class="t-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><small>Prep Time</small><b>{r.prep} mins</b></div>
-<div><span class="t-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 11h16l-1.5 8h-13z"/><path d="M8 11c0-3 1.8-5 4-5s4 2 4 5M12 3v1"/></svg></span><small>Cook Time</small><b>{r.cook} mins</b></div>
-<div><span class="t-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2.5h6"/></svg></span><small>Total Time</small><b>{r.prep+r.cook} mins</b></div>
+<div><span class="t-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><small>Prep Time</small><b>{fmtTime(r.prep)}</b></div>
+<div><span class="t-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 11h16l-1.5 8h-13z"/><path d="M8 11c0-3 1.8-5 4-5s4 2 4 5M12 3v1"/></svg></span><small>Cook Time</small><b>{fmtTime(r.cook)}</b></div>
+<div><span class="t-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2.5h6"/></svg></span><small>Total Time</small><b>{fmtTime(r.prep+r.cook)}</b></div>
 <div><span class="t-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 3v7M4.5 3v4a2.5 2.5 0 0 0 5 0V3M7 12v9M17 3c-1.7 1.8-2.5 4.4-2.5 7 0 2 .8 3 2.5 3v8M17 3v18"/></svg></span><small>Course</small><b>{r.course.replace(/s$/,'')}</b></div>
 </div>
 </div>
@@ -70,7 +70,7 @@ const schema = [
 <p><button class="btn ghost" type="button" id="copyIng">Copy Ingredients</button></p>
 </div>
 <div><h3>Instructions</h3>
-{r.steps.map((s,idx)=>(<div class="step"><span class="num">{idx+1}</span><div><p><b>{stepTitle(s.text)}</b>{stepRest(s.text) && <> {stepRest(s.text)}</>}</p>{s.uses?.length>0 && <p class="uses">{s.uses.join(', ')}</p>}{s.tip && <div class="tip"><svg width="16" height="16" viewBox="0 0 24 24" fill="#D99B0C" aria-hidden="true" style="vertical-align:-2px"><path d="M9 21h6v-1H9v1zm3-19a7 7 0 0 0-4 12.7c.6.5 1 1.4 1 2.3h6c0-.9.4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg> <b>Cook's Tip:</b> {s.tip}</div>}</div></div>))}
+{r.steps.map((s,idx)=>(<div class="step"><span class="num">{idx+1}</span><div><p><b>{stepTitle(s.text)}</b>{stepRest(s.text) && <>{' '}{stepRest(s.text)}</>}</p>{s.uses?.length>0 && <p class="uses">{s.uses.join(', ')}</p>}{s.tip && <div class="tip"><svg width="16" height="16" viewBox="0 0 24 24" fill="#D99B0C" aria-hidden="true" style="vertical-align:-2px"><path d="M9 21h6v-1H9v1zm3-19a7 7 0 0 0-4 12.7c.6.5 1 1.4 1 2.3h6c0-.9.4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg> <b>Cook's Tip:</b> {s.tip}</div>}</div></div>))}
 <p><button class="btn ghost" type="button" id="cookMode">Cook Mode</button></p>
 </div>
 </div>
@@ -84,11 +84,11 @@ const schema = [
 </div>
 <aside class="side">
 <form class="side-search" action="/recipes/" method="get"><input name="q" type="search" placeholder="Search recipes..." aria-label="Search recipes" /><button type="submit" aria-label="Search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button></form>
-<div class="side-box side-author-box"><div class="row"><img class="square" src="/images/izabela.webp" alt="Izabela, recipe developer at Easy Chicken Recipes" width="600" height="600" />
+<div class="side-box side-author-box"><div class="row"><img class="square" src="/images/izabela-portrait.webp" alt="Izabela, recipe developer at Easy Chicken Recipes" width="600" height="750" />
 <div><h3 style="margin:0 0 6px">Hi, I'm Izabela!</h3>
 <p style="margin:0">I share easy, family-friendly chicken recipes made with simple ingredients.</p></div></div>
 <p style="margin:16px 0 0"><a class="btn" href="/author/izabela/">More About Me</a></p></div>
-<div class="side-box"><h3>You May Also Like</h3><div class="rel">{related.map(x=>(<a href={`/${x.slug}/`}><span class="thumbwrap"><img src={img(x,'card')} alt={x.alt} width="800" height="600" loading="lazy" /><span class="tbadge">{x.prep+x.cook} mins</span></span><span><b>{x.title}</b><span class="meta">{x.prep+x.cook} mins · {ingCount(x)} ingredients · {x.difficulty}</span></span></a>))}</div></div>
+<div class="side-box"><h3>You May Also Like</h3><div class="rel">{related.map(x=>(<a href={`/${x.slug}/`}><span class="thumbwrap"><img src={img(x,'card')} alt={x.alt} width="800" height="600" loading="lazy" /><span class="tbadge">{fmtTime(x.prep+x.cook)}</span></span><span><b>{x.title}</b><span class="meta">{fmtTime(x.prep+x.cook)} · {ingCount(x)} ingredients · {x.difficulty}</span></span></a>))}</div></div>
 <div class="side-box cream"><span class="nl-ico" style="margin:0 auto 12px;width:56px;height:56px;border-radius:50%;background:#fff;border:2px dashed var(--yellow);display:flex;align-items:center;justify-content:center;color:var(--yellow-d)" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></span><h3>Get New Recipes</h3><p>Get easy chicken dinner ideas delivered to your inbox, plus the free printable meal planner.</p>
 <form class="newsletter-form" style="display:grid;gap:10px"><input type="email" required placeholder="Your email address" aria-label="Email address" style="padding:12px 14px;border-radius:10px;border:1px solid var(--border);font-size:15px" /><button class="btn" type="submit" style="justify-content:center">Subscribe</button></form>
 <p class="meta">No spam. Unsubscribe anytime.</p></div>

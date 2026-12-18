@@ -433,3 +433,34 @@ table.chart tr:nth-child(even) td{background:#fffdf6}
 .rc-head{grid-template-columns:minmax(0,1fr) auto}
 @media(max-width:900px){.grid5{grid-template-columns:repeat(3,1fr)}.rc-head{grid-template-columns:1fr}}
 @media(max-width:520px){.grid5{grid-template-columns:repeat(2,1fr);gap:16px}.hero-float{display:none}.author-card .portrait img{width:190px;height:230px}}
+
+/* ===== Visual defect fixes ===== */
+html{scroll-padding-top:112px}
+[id]{scroll-margin-top:112px}
+#recipe-card{scroll-margin-top:118px}
+.btn.pin,.pin{background:#C8232C;color:#fff;box-shadow:0 6px 16px rgba(200,35,44,.38)}
+.btn.pin:hover,.pin:hover{background:#A81D25;color:#fff}
+footer.site .foot-bar{align-items:center;padding:14px 0;flex-wrap:nowrap}
+footer.site .foot-bar>span:last-child{white-space:nowrap}
+footer.site .foot-bar a{display:inline-block;padding:0 0 0 20px}
+.card{display:flex}
+.card>a{display:flex;flex-direction:column;flex:1;min-width:0}
+.card .pad{display:flex;flex-direction:column;flex:1}
+.card .meta{margin-top:auto}
+#grid>div{display:flex}
+#grid .card{flex:1}
+.author-card .portrait img{width:238px;height:298px;aspect-ratio:4/5;object-fit:cover;object-position:50% 14%}
+.side-author-box img.square{width:86px;height:108px;aspect-ratio:4/5;object-fit:cover;object-position:50% 12%}
+img.avatar.sm{object-fit:cover;object-position:50% 12%}
+@media(min-width:901px){
+.shop-by{flex-wrap:nowrap;gap:7px;font-size:13px}
+.shop-by>span{white-space:nowrap}
+.shop-by .pill{padding:6px 12px;font-size:12.5px;white-space:nowrap}
+.trust{flex-wrap:nowrap;gap:8px}
+.trust span{padding:7px 11px;font-size:12.5px;white-space:nowrap}
+}
+@media(max-width:640px){
+footer.site .foot-bar{flex-wrap:wrap}
+footer.site .foot-bar a:first-child{padding-left:0}
+.author-card .portrait img{width:210px;height:263px}
+}

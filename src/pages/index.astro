@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Card from '../components/Card.astro';
-import { recipes, img, ingCount, catUrl } from '../data/site.js';
+import { recipes, img, ingCount, catUrl, fmtTime } from '../data/site.js';
 const featured = recipes.find(r=>r.slug==='tuscan-chicken-and-orzo') || recipes[0];
 const byTag = t => recipes.filter(r=>r.tags?.includes(t));
 const pick = (arr,n,fb) => (arr.length>=n?arr:fb).slice(0,n);
@@ -33,8 +33,8 @@ const schema = {"@context":"https://schema.org","@type":"WebSite","name":"Easy C
 </div>
 <a class="hero-photo" href={`/${featured.slug}/`}><img src={img(featured,'hero')} alt={featured.alt} width="1280" height="720" />
 <span class="hero-badge">This Week's Favorite</span>
-<span class="hero-float"><span class="fi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2.5h6"/></svg></span><span>{featured.prep + featured.cook} minutes<small>Pan to table, one skillet</small></span></span>
-<span class="hero-chip"><span class="chip-stars">10 INGREDIENTS OR LESS</span>{featured.title}<small>{featured.prep + featured.cook} mins · {ingCount(featured)} ingredients · {featured.difficulty}</small></span></a>
+<span class="hero-float"><span class="fi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2.5h6"/></svg></span><span>{fmtTime(featured.prep + featured.cook)}<small>Pan to table, one skillet</small></span></span>
+<span class="hero-chip"><span class="chip-stars">10 INGREDIENTS OR LESS</span>{featured.title}<small>{fmtTime(featured.prep + featured.cook)} · {ingCount(featured)} ingredients · {featured.difficulty}</small></span></a>
 </div></section>
 
 <div class="wrap stats-strip"><div class="stats-card">

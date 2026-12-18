@@ -3,6 +3,7 @@ export { recipes };
 export const slugify = s => s.toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 export const ingCount = r => r.ingredientGroups.reduce((n,g)=>n+g.items.length,0);
 export const totalTime = r => r.prep + r.cook;
+export const fmtTime = m => { if (m < 60) return `${m} mins`; const h = Math.floor(m/60), rem = m % 60; const hr = `${h} ${h===1?'hr':'hrs'}`; return rem ? `${hr} ${rem} ${rem===1?'min':'mins'}` : hr; };
 export const img = (r,kind) => `/images/recipes/${r.slug}-${kind}.webp`;
 export const categories = () => {
   const map = new Map();
