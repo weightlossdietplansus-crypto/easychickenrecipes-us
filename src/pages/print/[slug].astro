@@ -7,7 +7,7 @@ const fmtQty = q => q===null?'':({0.25:'1/4',0.5:'1/2',0.75:'3/4'}[q] ?? String(
 ---
 <!doctype html><html lang="en-US"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Print: {r.title} | Easy Chicken Recipes</title><meta name="robots" content="noindex" />
-<style>body{max-width:820px;margin:0 auto;padding:20px}.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--cream);border:1px solid var(--border);border-radius:14px;padding:14px;margin-bottom:20px}.toolbar label{font-size:14px;font-weight:600}@media print{.toolbar{display:none}}</style>
+<style>body{max-width:820px;margin:0 auto;padding:20px}.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--cream);border:1px solid var(--border);border-radius:14px;padding:14px;margin-bottom:20px}.toolbar label{font-size:14px;font-weight:600}#p-image{width:100%;height:auto;aspect-ratio:16/9;max-height:320px;object-fit:cover;border-radius:14px}#p-steps-img img{width:100%;max-width:420px;height:auto;aspect-ratio:4/3;max-height:315px;object-fit:cover;border-radius:14px}@media print{.toolbar{display:none}#p-image{max-height:260px}#p-steps-img img{max-height:240px}}</style>
 </head><body>
 <div class="toolbar">
 <a class="btn ghost" href={`/${r.slug}/`}>Go Back</a>
@@ -24,12 +24,12 @@ const fmtQty = q => q===null?'':({0.25:'1/4',0.5:'1/2',0.75:'3/4'}[q] ?? String(
 <main id="printMain">
 <h1>{r.title}</h1><p>{r.description}</p>
 <p class="meta">Prep {fmtTime(r.prep)} · Cook {fmtTime(r.cook)} · Total {fmtTime(r.prep+r.cook)} · {r.course} · {r.cuisine} · By Izabela</p>
-<img id="p-image" src={img(r,'top')} alt={r.alt} width="1200" height="800" style="border-radius:14px;width:100%" />
+<img id="p-image" src={img(r,'hero')} alt={r.alt} width="1280" height="720" />
 <div id="p-equipment"><h2>Equipment</h2><ul>{r.equipment.map(e=>(<li>{e}</li>))}</ul></div>
 <h2>Ingredients</h2>
 {r.ingredientGroups.map(g=>(<div><h3>{g.name}</h3><ul>{g.items.map(i=>(<li><span class="qty" data-qty={i.qty ?? ''}>{fmtQty(i.qty)}</span> {i.unit} {i.name}</li>))}</ul></div>))}
 <h2>Instructions</h2>
-<div id="p-steps-img"><img src={img(r,'card')} alt={r.alt} width="800" height="600" style="border-radius:14px;max-width:420px" loading="lazy" /></div>
+<div id="p-steps-img"><img src={img(r,'card')} alt={r.alt} width="800" height="600" loading="lazy" /></div>
 <ol>{r.steps.map(s=>(<li style="margin:12px 0">{s.text}{s.uses?.length>0 && <div class="meta">Uses: {s.uses.join(', ')}</div>}{s.tip && <div class="tip"><b>Tip:</b> {s.tip}</div>}</li>))}</ol>
 <div id="p-notes"><h2>Notes</h2><p>{r.notes}</p><p>{r.storage}</p></div>
 <div id="p-nutrition"><h2>Nutrition Label</h2><p>Nutrition values are not listed for this recipe yet. We only publish calories when they have been calculated for the exact ingredients.</p></div>
