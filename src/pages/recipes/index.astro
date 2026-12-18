@@ -6,10 +6,14 @@ const uniq = k => [...new Set(recipes.flatMap(r=>Array.isArray(r[k])?r[k]:[r[k]]
 const data = recipes.map(r=>({slug:r.slug,title:r.title,course:r.course,methods:r.methods,type:r.type,cut:r.cut,cuisine:r.cuisine,difficulty:r.difficulty,ing:ingCount(r),time:totalTime(r)}));
 ---
 <Base title="Recipe Index | Easy Chicken Recipes" description="Browse easy chicken recipes by course, method, type, cut, cuisine, difficulty and ingredient count, with live filters and instant search.">
-<section class="block"><div class="wrap">
+<section class="page-hero"><div class="wrap">
 <p class="crumbs"><a href="/">Home</a> / Recipe Index</p>
+<p class="eyebrow" style="margin-top:18px">All {recipes.length} Recipes</p>
 <h1>Recipe Index</h1>
-<p>Browse our favorite easy chicken recipes by course, method, type, cut of chicken and cuisine. Use the filters to narrow things down, or search by name. We have something for everyone, so stay a while and get hungry.</p>
+<p class="lede">Browse our favorite easy chicken recipes by course, method, type, cut of chicken and cuisine. Use the filters to narrow things down, or search by name. We have something for everyone, so stay a while and get hungry.</p>
+<div class="hero-stats"><span><b>{recipes.length}</b> recipes</span><span><b>{recipes.filter(r=>ingCount(r)<=5).length}</b> with 5 ingredients or less</span><span><b>9</b> cooking methods</span></div>
+</div></section>
+<section class="block" style="padding-top:8px"><div class="wrap">
 <div class="filters">
 <input id="q" type="search" placeholder="Search recipes..." aria-label="Search recipes" />
 <select id="f-course" aria-label="Course"><option value="">All Courses</option>{uniq('course').map(v=>(<option>{v}</option>))}</select>

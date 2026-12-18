@@ -31,7 +31,7 @@ const searchData = recipes.map(r=>({t:r.title,s:r.slug}));
 <body>
 <div class="adslot" aria-hidden="true"></div>
 <div class="utility"><div class="wrap">
-<div class="util-links"><a href="/about-us/" style="margin:0 18px 0 0">About</a><a href="/contact-us/" style="margin:0 18px 0 0">Contact</a><a href="/privacy-policy/" style="margin:0">Privacy Policy</a></div>
+<div class="util-links"><a href="/about-us/" style="margin:0 18px 0 0">About</a><a href="/contact-us/" style="margin:0 18px 0 0">Contact</a><a href="/privacy-policy/" style="margin:0 18px 0 0">Privacy Policy</a><a href="/contact-us/" style="margin:0">Work With Me</a></div>
 <div class="socials">
 <a href="https://www.facebook.com/" aria-label="Facebook"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a>
 <a href="https://www.instagram.com/" aria-label="Instagram"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor"/></svg></a>
@@ -41,7 +41,7 @@ const searchData = recipes.map(r=>({t:r.title,s:r.slug}));
 <div class="util-links" style="display:flex;align-items:center"><span style="margin-right:6px">Fresh recipes every week for busy home cooks</span></div>
 </div></div>
 <header class="site"><div class="headrow">
-<a class="logo" href="/"><svg class="mark" width="44" height="44" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#F4B41A"/><path d="M14 32c-2-6 1-13 7-16-1-3 1-6 4-6 2 0 3 1 4 2 3 1 5 4 5 7 0 6-5 11-11 11-3 0-6-1-8-3l-1 5z" fill="#1F2421"/><circle cx="27" cy="16" r="1.6" fill="#F4B41A"/><path d="M12 36c4 2 9 3 14 2" stroke="#1F2421" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg><span><span class="word">Easy Chicken <span class="y">Recipes</span></span><small>SIMPLE · TASTY · EVERYDAY</small></span></a>
+<a class="logo" href="/"><svg class="mark" width="52" height="52" viewBox="0 0 64 64" fill="none" stroke="#D99B0C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 50c-4-2-7-6-7-11 0-6 4-10 9-12-1-4 1-8 5-10 1-3 4-5 7-4 3 0 5 2 6 4 4 1 7 5 7 10 0 9-8 16-18 16-3 0-6-1-9-3z"/><path d="M20 27c-3 2-5 5-5 9 3 1 7 0 10-3"/><path d="M27 43c4 2 10 1 13-3"/><circle cx="34" cy="19" r="1.7" fill="#D99B0C" stroke="none"/><path d="M41 21l6 2-6 3"/><path d="M25 14c0-3 2-5 5-5M31 13c1-3 4-4 6-3"/><path d="M14 54c6 3 14 4 22 2" stroke="#F4B41A"/></svg><span><span class="word">Easy Chicken <span class="y">Recipes</span></span><small>SIMPLE · TASTY · EVERYDAY</small></span></a>
 <nav class="main">
 <span class="mega"><a href="/recipes/" aria-haspopup="true">Recipes ▾</a>
 <span class="megapanel">{mega.map(([h,items])=>(<span><h4>{h}</h4>{items.map(i=>(<a href={i==='Beginner'?'/recipe-difficulty/beginner/':catUrl(i)}>{i}</a>))}</span>))}</span></span>
@@ -49,7 +49,6 @@ const searchData = recipes.map(r=>({t:r.title,s:r.slug}));
 <a href={catUrl('30 Minutes or Less')}>30-Min Meals</a>
 <a href="/recipe-category/oven-baked/">Oven Baked</a>
 <a href="/recipe-difficulty/beginner/">Beginner</a>
-<a href={catUrl('Dinners')}>Dinners</a>
 <a href={catUrl('Game Day')}>Game Day</a>
 </nav>
 <button class="btn searchbtn" id="searchToggle" type="button"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg> Search</button>
@@ -62,7 +61,7 @@ const searchData = recipes.map(r=>({t:r.title,s:r.slug}));
 <main><slot /></main>
 <footer class="site"><div class="wrap">
 <div class="cols">
-<div><a class="logo" href="/"><svg class="mark" width="44" height="44" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#F4B41A"/><path d="M14 32c-2-6 1-13 7-16-1-3 1-6 4-6 2 0 3 1 4 2 3 1 5 4 5 7 0 6-5 11-11 11-3 0-6-1-8-3l-1 5z" fill="#1F2421"/><circle cx="27" cy="16" r="1.6" fill="#F4B41A"/><path d="M12 36c4 2 9 3 14 2" stroke="#1F2421" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg><span><span class="word">Easy Chicken <span class="y">Recipes</span></span><small>SIMPLE · TASTY · EVERYDAY</small></span></a>
+<div><a class="logo" href="/"><svg class="mark" width="52" height="52" viewBox="0 0 64 64" fill="none" stroke="#D99B0C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 50c-4-2-7-6-7-11 0-6 4-10 9-12-1-4 1-8 5-10 1-3 4-5 7-4 3 0 5 2 6 4 4 1 7 5 7 10 0 9-8 16-18 16-3 0-6-1-9-3z"/><path d="M20 27c-3 2-5 5-5 9 3 1 7 0 10-3"/><path d="M27 43c4 2 10 1 13-3"/><circle cx="34" cy="19" r="1.7" fill="#D99B0C" stroke="none"/><path d="M41 21l6 2-6 3"/><path d="M25 14c0-3 2-5 5-5M31 13c1-3 4-4 6-3"/><path d="M14 54c6 3 14 4 22 2" stroke="#F4B41A"/></svg><span><span class="word">Easy Chicken <span class="y">Recipes</span></span><small>SIMPLE · TASTY · EVERYDAY</small></span></a>
 <p style="color:#c9cec9;margin:16px 0 0;max-width:300px">Simple, tasty chicken recipes made with 10 ingredients or less, for busy families across the U.S.</p>
 <div class="foot-social">
 <a href="https://www.facebook.com/" aria-label="Facebook"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a>
@@ -76,7 +75,7 @@ const searchData = recipes.map(r=>({t:r.title,s:r.slug}));
 <form class="newsletter-form foot-news"><input type="email" required placeholder="Email address" aria-label="Email address" /><button type="submit" aria-label="Subscribe">→</button></form>
 <p style="color:#aeb4ae;font-size:13px">Join our community of home cooks.</p></div>
 </div>
-<div class="foot-bar"><span>© 2026 Easy Chicken Recipes. All rights reserved.</span><span><a href="/terms-and-conditions/">Terms</a><a href="/privacy-policy/">Privacy</a><a href="/contact-us/">Contact</a></span></div>
+<div class="foot-bar"><span>© 2026 Easy Chicken Recipes. All rights reserved.</span><span><a href="/terms-and-conditions/">Terms</a><a href="/privacy-policy/">Privacy</a><a href="/contact-us/">Contact</a><a href="/privacy-policy/">Disclosure</a></span></div>
 </div></footer>
 <script define:vars={{ searchData }}>
 const bar=document.getElementById('searchBar'),input=document.getElementById('siteSearch'),res=document.getElementById('searchResults');

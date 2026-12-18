@@ -10,10 +10,13 @@ const faq=[
 const schema={"@context":"https://schema.org","@type":"FAQPage","mainEntity":faq.map(f=>({"@type":"Question","name":f.q,"acceptedAnswer":{"@type":"Answer","text":f.a}}))};
 ---
 <Base title="How Long to Cook Chicken | Easy Chicken Recipes" description="Master chicken cooking times chart for oven, air fryer, slow cooker, Instant Pot and grill, with the safe 165°F internal temperature." schema={schema}>
-<section class="block"><div class="wrap" style="max-width:900px">
+<section class="page-hero"><div class="wrap">
 <p class="crumbs"><a href="/">Home</a> / Guides / How Long to Cook Chicken</p>
-<h1>How Long to Cook Chicken</h1>
-<p>Use this chart as your starting point, then confirm with a thermometer. Chicken is done at <b>165°F</b> in the thickest part, every time, no guessing.</p>
+<p class="eyebrow" style="margin-top:18px">Featured Guide</p><h1>How Long to Cook Chicken</h1>
+<p class="lede">Use this chart as your starting point, then confirm with a thermometer. Chicken is done at <b>165°F</b> in the thickest part, every time, no guessing.</p>
+<div class="hero-stats"><span>Oven</span><span>Air Fryer</span><span>Slow Cooker</span><span>Instant Pot</span><span>Grill</span></div>
+</div></section>
+<section class="block" style="padding-top:36px"><div class="wrap" style="max-width:900px"><div class="prose-card">
 <h2>Oven Baked at 400°F</h2>
 <table class="chart"><tr><th>Cut</th><th>Time</th><th>Notes</th></tr>
 <tr><td>Boneless breasts</td><td>20 to 25 minutes</td><td>Pound to even thickness for best results</td></tr>
@@ -44,7 +47,7 @@ const schema={"@context":"https://schema.org","@type":"FAQPage","mainEntity":faq
 <tr><td>Drumsticks</td><td>25 to 30 minutes total</td><td>Turn often, finish over indirect heat</td></tr></table>
 <h2>Frequently Asked Questions</h2>
 {faq.map(f=>(<details class="faq"><summary>{f.q}</summary><p>{f.a}</p></details>))}
-<h2>Put It Into Practice</h2>
+</div><h2 style="margin-top:44px">Put It Into Practice</h2>
 <div class="grid4">{recipes.slice(0,4).map(r=>(<Card r={r} />))}</div>
 </div></section>
 </Base>
