@@ -6,11 +6,18 @@ Prepared 2026-12-18 for David.
 - Pinterest account: personal account, username `easychickenrecipesus`
 - Author shown on the site: Izabela Jan
 - Starting point: 120 recipes, each with a 1000 x 1500 pin image in `public/images/recipes/<slug>-pin.webp`
-- First queue: `qa-audit/pinterest-queue.csv`, 60 pins, 2 per day for 30 days
+- First queue: `qa-audit/pinterest-queue.csv`, originally 60 pins; after the first 5 were published on 2026-12-18 it holds the remaining 55, resequenced at 2 per day
 
 This plan uses David's personal Pinterest account. Do not create a separate company or business Pinterest account for this work. The aim is steady, useful daily publishing that sends interested cooks to recipe pages, not bulk posting or repeated copies of the same pin.
 
 No traffic, follower, save, or click results are promised in this document. The posting windows and content order below are a starting test to be judged from the account's own Pinterest Analytics and website analytics.
+
+## Live status, 2026-12-18
+
+Done in David's browser on his personal account (not converted to business): bio saved, easychickenrecipes.us claimed via the HTML tag, and 8 public boards created with these exact names: Easy Chicken Dinners; Air Fryer Chicken Recipes; Sheet Pan Chicken Recipes; Slow Cooker Chicken Recipes; One Pot Chicken Dinners; 30 Minute Chicken Recipes; Chicken Wings and Game Day; Healthy Chicken Recipes. The website header, footer and Follow on Pinterest links point to https://www.pinterest.com/easychickenrecipesus/ and are live.
+
+First 5 pins published, each linking to its recipe: Tuscan Chicken and Orzo (One Pot), Marry Me Chicken (Easy Chicken Dinners), Air Fryer Lemon Pepper Wings (Air Fryer), Sheet Pan Fajita Chicken Bowls (Sheet Pan), Crockpot Ranch Chicken (Slow Cooker). Note: Pinterest Save from URL pulled the author photo, so use each recipe page's own Pin It link, which carries the dedicated pin image. The queue CSV has been reconciled to the exact board names above, those 5 removed so they are not re-pinned, and the remaining 55 resequenced. Queue entries planned for a Cozy Soups board go to Easy Chicken Dinners, since that board was not created; Healthy Chicken Recipes exists but has no queue entries yet. Daily addition (2 pins/day from the queue) was offered to David on 2026-12-18 and is awaiting his answer; do not start it without his yes.
+
 
 ## 1. Profile setup
 
