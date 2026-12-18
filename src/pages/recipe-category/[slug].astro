@@ -6,7 +6,7 @@ export function getStaticPaths(){ return categories().map(c=>({params:{slug:c.sl
 const { cat } = Astro.props;
 const schema={"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://easychickenrecipes.us/"},{"@type":"ListItem","position":2,"name":cat.label,"item":`https://easychickenrecipes.us/recipe-category/${cat.slug}/`}]};
 ---
-<Base title={`${cat.label} Chicken Recipes | Easy Chicken Recipes`} description={`Easy ${cat.label.toLowerCase()} chicken recipes with short ingredient lists, clear steps and real photos.`} schema={schema}>
+<Base title={cat.label.includes('Ingredients or Less') ? `${cat.label} Chicken Recipes | Easy Recipes` : `${cat.label} Chicken Recipes | Easy Chicken Recipes`} description={`Easy ${cat.label.toLowerCase()} chicken recipes with short ingredient lists, clear steps and real photos.`} schema={schema}>
 <section class="page-hero"><div class="wrap">
 <p class="crumbs"><a href="/">Home</a> / <a href="/recipes/">Recipes</a> / {cat.label}</p>
 <p class="eyebrow" style="margin-top:18px">Recipe Collection</p>
@@ -15,6 +15,6 @@ const schema={"@context":"https://schema.org","@type":"BreadcrumbList","itemList
 <div class="hero-stats"><span><b>{cat.items.length}</b> recipes</span><span>Short ingredient lists</span><span>Clear steps, real photos</span></div>
 </div></section>
 <section class="block" style="padding-top:30px"><div class="wrap">
-<div class="grid4">{cat.items.map(r=>(<Card r={r} />))}</div>
+<div class="grid4">{cat.items.map(r=>(<Card r={r} heading="h2" />))}</div>
 </div></section>
 </Base>

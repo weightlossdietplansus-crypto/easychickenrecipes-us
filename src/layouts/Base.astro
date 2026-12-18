@@ -1,7 +1,8 @@
 ---
 import '../styles/global.css';
 import { recipes, catUrl } from '../data/site.js';
-const { title, description, canonical, ogImage, schema } = Astro.props;
+const { title, description, canonical, schema } = Astro.props;
+const ogImage = Astro.props.ogImage || '/images/recipes/tuscan-chicken-and-orzo-hero.webp';
 const url = canonical || new URL(Astro.url.pathname, 'https://easychickenrecipes.us').href;
 const mega = [
  ['Course',['Appetizers','Dinners','Lunch']],
@@ -24,11 +25,11 @@ const searchData = recipes.map(r=>({t:r.title,s:r.slug}));
 <meta property="og:type" content="website" />
 <meta property="og:locale" content="en_US" />
 <meta property="og:url" content={url} />
-{ogImage && <meta property="og:image" content={new URL(ogImage,'https://easychickenrecipes.us').href} />}
+<meta property="og:image" content={new URL(ogImage,'https://easychickenrecipes.us').href} />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content={title} />
 <meta name="twitter:description" content={description} />
-{ogImage && <meta name="twitter:image" content={new URL(ogImage,'https://easychickenrecipes.us').href} />}
+<meta name="twitter:image" content={new URL(ogImage,'https://easychickenrecipes.us').href} />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 {schema && <script type="application/ld+json" set:html={JSON.stringify(schema)} />}
 </head>
@@ -48,7 +49,7 @@ const searchData = recipes.map(r=>({t:r.title,s:r.slug}));
 <a class="logo" href="/"><svg class="mark" width="52" height="52" viewBox="0 0 64 64" fill="none" stroke="#D99B0C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 50c-4-2-7-6-7-11 0-6 4-10 9-12-1-4 1-8 5-10 1-3 4-5 7-4 3 0 5 2 6 4 4 1 7 5 7 10 0 9-8 16-18 16-3 0-6-1-9-3z"/><path d="M20 27c-3 2-5 5-5 9 3 1 7 0 10-3"/><path d="M27 43c4 2 10 1 13-3"/><circle cx="34" cy="19" r="1.7" fill="#D99B0C" stroke="none"/><path d="M41 21l6 2-6 3"/><path d="M25 14c0-3 2-5 5-5M31 13c1-3 4-4 6-3"/><path d="M14 54c6 3 14 4 22 2" stroke="#F4B41A"/></svg><span><span class="word">Easy Chicken <span class="y">Recipes</span></span><small>SIMPLE · TASTY · EVERYDAY</small></span></a>
 <nav class="main">
 <span class="mega"><a href="/recipes/" aria-haspopup="true">Recipes ▾</a>
-<span class="megapanel">{mega.map(([h,items])=>(<span><h4>{h}</h4>{items.map(i=>(<a href={i==='Beginner'?'/recipe-difficulty/beginner/':catUrl(i)}>{i}</a>))}</span>))}</span></span>
+<span class="megapanel">{mega.map(([h,items])=>(<span><p class="mega-h">{h}</p>{items.map(i=>(<a href={i==='Beginner'?'/recipe-difficulty/beginner/':catUrl(i)}>{i}</a>))}</span>))}</span></span>
 <a href="/recipes/">Recipe Index</a>
 <a href={catUrl('30 Minutes or Less')}>30-Min Meals</a>
 <a href="/recipe-category/oven-baked/">Oven Baked</a>
@@ -73,9 +74,9 @@ const searchData = recipes.map(r=>({t:r.title,s:r.slug}));
 <a href="https://www.pinterest.com/" aria-label="Pinterest"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3a9 9 0 0 0-3.3 17.4c-.1-.8-.2-2 .1-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.4 1.8-2.4.9 0 1.3.6 1.3 1.4 0 .9-.6 2.2-.9 3.4-.2 1 .5 1.9 1.6 1.9 1.9 0 3.3-2 3.3-4.8 0-2.5-1.8-4.3-4.4-4.3a4.6 4.6 0 0 0-4.7 4.6c0 .9.3 1.9.8 2.4l-.3 1.2c-.1.4-.3.5-.7.3-1.2-.6-2-2.3-2-3.8 0-3.1 2.2-5.9 6.5-5.9 3.4 0 6 2.4 6 5.7 0 3.4-2.1 6.1-5.1 6.1-1 0-1.9-.5-2.3-1.1l-.6 2.4c-.2.9-.8 2-1.2 2.6A9 9 0 1 0 12 3z"/></svg></a>
 <a href="https://www.youtube.com/" aria-label="YouTube"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 8.2a2.8 2.8 0 0 0-2-2C18.3 5.8 12 5.8 12 5.8s-6.3 0-8 .4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1.6 12 29 29 0 0 0 2 15.8a2.8 2.8 0 0 0 2 2c1.7.4 8 .4 8 .4s6.3 0 8-.4a2.8 2.8 0 0 0 2-2 29 29 0 0 0 .4-3.8 29 29 0 0 0-.4-3.8zM9.8 15.3V8.7L15.5 12z"/></svg></a>
 </div></div>
-<div><h4>Popular Recipes</h4><a href="/recipe-category/30-minutes-or-less/">30-Min Meals</a><a href="/recipe-category/oven-baked/">Oven Baked</a><a href="/recipe-category/air-fryer/">Air Fryer</a><a href="/recipe-category/one-pot/">One Pot Dinners</a><a href="/recipe-category/game-day/">Game Day Favorites</a></div>
-<div><h4>Quick Links</h4><a href="/recipes/">Recipe Index</a><a href="/about-us/">About Me</a><a href="/contact-us/">Contact</a><a href="/how-long-to-cook-chicken/">Chicken Cooking Times</a><a href="/privacy-policy/">Privacy Policy</a></div>
-<div><h4>Never Miss a Recipe</h4><p style="color:#c9cec9;margin:0">New chicken dinners every week, plus the free printable meal planner.</p>
+<div><p class="foot-h">Popular Recipes</p><a href="/recipe-category/30-minutes-or-less/">30-Min Meals</a><a href="/recipe-category/oven-baked/">Oven Baked</a><a href="/recipe-category/air-fryer/">Air Fryer</a><a href="/recipe-category/one-pot/">One Pot Dinners</a><a href="/recipe-category/game-day/">Game Day Favorites</a></div>
+<div><p class="foot-h">Quick Links</p><a href="/recipes/">Recipe Index</a><a href="/about-us/">About Me</a><a href="/contact-us/">Contact</a><a href="/how-long-to-cook-chicken/">Chicken Cooking Times</a><a href="/privacy-policy/">Privacy Policy</a></div>
+<div><p class="foot-h">Never Miss a Recipe</p><p style="color:#c9cec9;margin:0">New chicken dinners every week, plus the free printable meal planner.</p>
 <form class="newsletter-form foot-news"><input type="email" required placeholder="Email address" aria-label="Email address" /><button type="submit" aria-label="Subscribe">→</button></form>
 <p style="color:#aeb4ae;font-size:13px">Join our community of home cooks.</p></div>
 </div>

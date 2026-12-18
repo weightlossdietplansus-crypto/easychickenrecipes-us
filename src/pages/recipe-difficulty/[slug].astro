@@ -16,6 +16,6 @@ const { label, items } = Astro.props;
 <div class="hero-stats"><span><b>{items.length}</b> recipes</span><span>Clear steps</span><span>Honest timing</span></div>
 </div></section>
 <section class="block" style="padding-top:30px"><div class="wrap">
-<div class="grid4">{items.map(r=>(<Card r={r} />))}</div>
+<div class="grid4">{items.map(r=>(<Card r={r} heading="h2" />))}</div>
 </div></section>
 </Base>

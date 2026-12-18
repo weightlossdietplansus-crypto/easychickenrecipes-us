@@ -29,7 +29,7 @@ const catCount = label => recipes.filter(r=>r.type===label||r.methods.includes(l
 const fiveCount = recipes.filter(r=>ingCount(r)<=5).length;
 const schema = {"@context":"https://schema.org","@type":"WebSite","name":"Easy Chicken Recipes","url":"https://easychickenrecipes.us/","potentialAction":{"@type":"SearchAction","target":"https://easychickenrecipes.us/recipes/?q={search_term_string}","query-input":"required name=search_term_string"}};
 ---
-<Base title="Easy Chicken Recipes | Simple Chicken Dinners with 10 Ingredients or Less" description="Simple chicken recipes made with 10 ingredients or less. Easy US weeknight dinners, wings, soups, pasta and more with clear steps and real photos." ogImage={img(featured,'hero')} schema={schema}>
+<Base title="Easy Chicken Recipes | Simple 10-Ingredient Dinners" description="Simple chicken recipes made with 10 ingredients or less. Easy US weeknight dinners, wings, soups, pasta and more with clear steps and real photos." ogImage={img(featured,'hero')} schema={schema}>
 <section class="hero"><div class="hero-dots" aria-hidden="true"></div><div class="wrap">
 <div><p class="eyebrow">Weeknight Dinners, Made Easy</p>
 <h1>Simple Chicken Recipes Made with <span class="u">10 Ingredients</span> or Less</h1>
