@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Card from '../components/Card.astro';
-import { recipes, img, ingCount, catUrl, fmtTime } from '../data/site.js';
+import { recipes, img, ingCount, catUrl, fmtTime, totalTime } from '../data/site.js';
 const featured = recipes.find(r=>r.slug==='tuscan-chicken-and-orzo') || recipes[0];
 const byTag = t => recipes.filter(r=>r.tags?.includes(t));
 // Strict homepage dedupe: every recipe appears at most once across all
@@ -29,19 +29,19 @@ const catCount = label => recipes.filter(r=>r.type===label||r.methods.includes(l
 const fiveCount = recipes.filter(r=>ingCount(r)<=5).length;
 const schema = {"@context":"https://schema.org","@type":"WebSite","name":"Easy Chicken Recipes","url":"https://easychickenrecipes.us/","potentialAction":{"@type":"SearchAction","target":"https://easychickenrecipes.us/recipes/?q={search_term_string}","query-input":"required name=search_term_string"}};
 ---
-<Base title="Easy Chicken Recipes | Simple 10-Ingredient Dinners" description="Simple chicken recipes made with 10 ingredients or less. Easy US weeknight dinners, wings, soups, pasta and more with clear steps and real photos." ogImage={img(featured,'hero')} schema={schema}>
+<Base title="Easy Chicken Recipes | Simple 10-Ingredient Dinners" description="Most recipes use 10 ingredients or fewer, excluding pantry staples. Easy US weeknight dinners, wings, soups, pasta and more with clear steps and real photos." ogImage={img(featured,'hero')} schema={schema}>
 <section class="hero"><div class="hero-dots" aria-hidden="true"></div><div class="wrap">
 <div><p class="eyebrow">Weeknight Dinners, Made Easy</p>
-<h1>Simple Chicken Recipes Made with <span class="u">10 Ingredients</span> or Less</h1>
-<p class="lede">Real-food chicken dinners your family will love, tested in a home kitchen, with short ingredient lists and clear steps.</p>
+<h1>Simple Chicken Recipes, Mostly <span class="u">10 Ingredients</span> or Fewer</h1>
+<p class="lede">Most recipes use 10 ingredients or fewer, excluding pantry staples. Real-food chicken dinners your family will love, tested in a home kitchen, with short ingredient lists and clear steps.</p>
 <form class="hero-search" action="/recipes/" method="get"><input name="q" type="search" placeholder='Search recipes... try "creamy pasta"' aria-label="Search recipes" /><button class="btn" type="submit">Find a Recipe</button></form>
 <div class="browse-by"><span>Browse by ingredients:</span><a class="pill" href={catUrl('5 Ingredients or Less')}>5 Ingredients</a><a class="pill on" href={catUrl('7 Ingredients or Less')}>7 Ingredients</a><a class="pill" href={catUrl('10 Ingredients or Less')}>10 Ingredients or Less</a></div>
 <div class="trust"><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#D99B0C" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>Tested in a home kitchen</span><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#D99B0C" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Family-approved timing</span><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#D99B0C" stroke-width="2.2" aria-hidden="true"><path d="M12 20.5C7 16.5 3.5 13.3 3.5 9.6 3.5 7 5.4 5 7.9 5c1.7 0 3.2.9 4.1 2.3C12.9 5.9 14.4 5 16.1 5c2.5 0 4.4 2 4.4 4.6 0 3.7-3.5 6.9-8.5 10.9z"/></svg>No fancy equipment</span></div>
 </div>
 <a class="hero-photo" href={`/${featured.slug}/`}><img src={img(featured,'hero')} alt={featured.alt} width="1280" height="720" />
 <span class="hero-badge">This Week's Favorite</span>
-<span class="hero-float"><span class="fi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2.5h6"/></svg></span><span>{fmtTime(featured.prep + featured.cook)}<small>Pan to table, one skillet</small></span></span>
-<span class="hero-chip"><span class="chip-stars">10 INGREDIENTS OR LESS</span>{featured.title}<small>{fmtTime(featured.prep + featured.cook)} · {ingCount(featured)} ingredients · {featured.difficulty}</small></span></a>
+<span class="hero-float"><span class="fi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2.5h6"/></svg></span><span>{fmtTime(totalTime(featured))}<small>Pan to table, one skillet</small></span></span>
+<span class="hero-chip"><span class="chip-stars">MOSTLY 10 INGREDIENTS OR FEWER</span>{featured.title}<small>{fmtTime(totalTime(featured))} · {ingCount(featured)} ingredients · {featured.difficulty}</small></span></a>
 </div></section>
 
 <div class="wrap stats-strip"><div class="stats-card">

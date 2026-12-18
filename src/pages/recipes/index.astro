@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Card from '../../components/Card.astro';
-import { recipes, ingCount, totalTime, catUrl } from '../../data/site.js';
+import { recipes, ingCount, totalTime, catUrl, cutCategory } from '../../data/site.js';
 const uniq = k => [...new Set(recipes.flatMap(r=>Array.isArray(r[k])?r[k]:[r[k]]))].sort();
 const data = recipes.map(r=>({slug:r.slug,title:r.title,course:r.course,methods:r.methods,type:r.type,cut:r.cut,cuisine:r.cuisine,difficulty:r.difficulty,ing:ingCount(r),time:totalTime(r)}));
 ---
@@ -25,7 +25,7 @@ const data = recipes.map(r=>({slug:r.slug,title:r.title,course:r.course,methods:
 <select id="f-ing" aria-label="Ingredients"><option value="">Any Ingredients</option><option value="5">5 or Less</option><option value="7">7 or Less</option><option value="10">10 or Less</option></select>
 </div>
 <p class="meta" style="margin:14px 0 8px"><b>By Cut:</b></p>
-<div style="display:flex;flex-wrap:wrap;gap:9px;margin:0 0 6px">{uniq('cut').map(c=>(<a class="pill" href={catUrl(c+' Chicken')}>{c} Chicken</a>))}</div>
+<div style="display:flex;flex-wrap:wrap;gap:9px;margin:0 0 6px">{uniq('cut').map(c=>(<a class="pill" href={`/recipe-category/${cutCategory(c).slug}/`}>{cutCategory(c).label} Recipes</a>))}</div>
 <p class="meta" id="count"></p>
 <div class="grid4" id="grid">{recipes.map(r=>(<div data-slug={r.slug}><Card r={r} heading="h2" /></div>))}</div>
 <p id="empty" style="display:none">No recipes match those filters yet. Try clearing one filter.</p>

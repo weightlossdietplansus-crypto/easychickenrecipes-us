@@ -507,7 +507,7 @@
     "tip": null
    },
    {
-    "text": "Cover and cook on low for 4 to 5 hours, or on high for 2.5 to 3 hours, until the chicken is cooked through and shreds easily.",
+    "text": "Cover and cook on low for 4 to 5 hours, or on high for 2.5 to 3 hours, until the chicken is cooked through and shreds easily. Check with a thermometer and cook until the internal temperature reaches 165°F at the thickest part before shredding.",
     "uses": [],
     "tip": "Chicken should reach 165°F before shredding."
    },
@@ -533,7 +533,7 @@
    }
   ],
   "notes": "For a thicker chili, mash a cup of the beans with a fork before returning the chicken. For more heat, stir in diced jalapeno with the onion.",
-  "storage": "Refrigerate for up to 4 days or freeze for up to 3 months. Thaw overnight in the fridge and reheat on the stove over medium low heat.",
+  "storage": "Refrigerate within 2 hours and use within 3 to 4 days, or freeze for up to 3 months. Thaw overnight in the fridge and reheat on the stove to 165°F.",
   "faq": [
    {
     "q": "Can I use chicken thighs in white chicken chili?",
@@ -5085,7 +5085,9 @@
   "alt": "Grilled honey lime chicken breasts with caramelized edges",
   "photo": "https://easychickenrecipes.com/wp-content/uploads/2022/11/grilled-honey-lime-chicken-recipe-1-2.jpg",
   "datePublished": "2026-12-18",
-  "dateModified": "2026-12-18"
+  "dateModified": "2026-12-18",
+  "inactive": 30,
+  "inactiveLabel": "Marinade Time"
  },
  {
   "slug": "crockpot-chicken-and-dumplings",
@@ -6180,7 +6182,7 @@
    }
   ],
   "notes": "Stir in a can of diced green chiles for extra flavor. A squeeze of lime in each bowl wakes everything up.",
-  "storage": "Keeps 5 days in the fridge and freezes beautifully up to 3 months. Reheat on the stove with a splash of broth if it thickens.",
+  "storage": "Refrigerate within 2 hours and use within 3 to 4 days; reheat to 165°F. It also freezes beautifully for up to 3 months. Reheat on the stove with a splash of broth if it thickens.",
   "faq": [
    {
     "q": "Can I make it in a slow cooker?",
@@ -6459,9 +6461,9 @@
   "description": "Classic chicken salad with crisp apples, celery, grapes, and toasted walnuts in a creamy lemon dressing.",
   "intro": "Waldorf salad has been around forever for a reason. The sweet grapes, crunchy apples and celery, and toasty walnuts make every bite interesting.\n\nI serve it in croissants for lunch with friends, or over butter lettuce when I want something lighter. It is even better after an hour in the fridge, so it is perfect for making ahead.",
   "course": "Lunch",
-  "method": "30 Minutes or Less",
+  "method": "No Cook",
   "methods": [
-   "30 Minutes or Less"
+   "No Cook"
   ],
   "type": "Salads",
   "cut": "Breast",
@@ -6599,7 +6601,9 @@
   "alt": "Waldorf chicken salad with apples, grapes, and walnuts",
   "photo": "https://easychickenrecipes.com/wp-content/uploads/2024/10/waldorf-chicken-salad-recipe-1.jpg",
   "datePublished": "2026-12-18",
-  "dateModified": "2026-12-18"
+  "dateModified": "2026-12-18",
+  "inactive": 30,
+  "inactiveLabel": "Chill Time"
  },
  {
   "slug": "crockpot-bbq-pulled-chicken",
@@ -6690,7 +6694,7 @@
    }
   ],
   "notes": "Coleslaw and dill pickle chips are the classic toppings. The chicken is also great on baked potatoes, nachos, or pizza.",
-  "storage": "Store the chicken in its sauce up to 5 days in the fridge. Freeze up to 3 months and thaw overnight. Reheat gently on the stove or in the slow cooker on low.",
+  "storage": "Refrigerate within 2 hours and use within 3 to 4 days max in the fridge. Freeze up to 3 months and thaw overnight in the fridge. Reheat quickly on the stovetop, in the microwave, or in the oven to 165°F.",
   "faq": [
    {
     "q": "Can I use chicken thighs?",
@@ -13081,9 +13085,9 @@
   "description": "Spicy buffalo chicken and creamy cheese rolled in soft tortillas and sliced into party ready pinwheels. No cooking, all flavor.",
   "intro": "Every party spread needs something people can grab with one hand, and these pinwheels are always the first tray to empty. They have that buffalo wing flavor without the mess.\n\nBest of all, there is no cooking if you start with rotisserie chicken. Roll, chill, slice, and you are the hero of the snack table.",
   "course": "Appetizers",
-  "method": "30 Minutes or Less",
+  "method": "No Cook",
   "methods": [
-   "30 Minutes or Less"
+   "No Cook"
   ],
   "type": "Main Dish",
   "cut": "Breast",
@@ -13192,7 +13196,9 @@
   "alt": "Buffalo chicken pinwheels sliced and arranged on a platter",
   "photo": "https://easychickenrecipes.com/wp-content/uploads/2020/12/buffalo-chicken-pinwheels-recipe-5.jpg",
   "datePublished": "2026-12-18",
-  "dateModified": "2026-12-18"
+  "dateModified": "2026-12-18",
+  "inactive": 30,
+  "inactiveLabel": "Chill Time"
  },
  {
   "slug": "air-fryer-chicken-nuggets",
@@ -15202,9 +15208,11 @@
   "photo": "https://easychickenrecipes.com/wp-content/uploads/2026/05/grilled-bbq-chicken-1.jpg",
   "datePublished": "2026-12-18",
   "dateModified": "2026-12-18",
-  "metaDescription": "Juicy grilled BBQ chicken thighs with a smoky brown sugar rub and glossy barbecue sauce glaze, ready in about 30 minutes total.",
+  "metaDescription": "Juicy grilled BBQ chicken thighs with a smoky brown sugar rub and glossy barbecue sauce glaze, ready in 27 minutes total.",
   "cardSummary": "Boneless thighs with a smoky rub, grilled fast and glazed with barbecue sauce at the end.",
-  "seoTitle": "Juicy Grilled BBQ Chicken Thighs (30 Mins)"
+  "seoTitle": "Juicy Grilled BBQ Chicken Thighs (27 Mins)",
+  "inactive": 5,
+  "inactiveLabel": "Rest Time"
  },
  {
   "slug": "grilled-cilantro-lime-chicken-breast",

@@ -1,9 +1,8 @@
 ---
-import { recipes, img, fmtTime } from '../../data/site.js';
+import { recipes, img, fmtTime, totalTime, fmtQty } from '../../data/site.js';
 import '../../styles/global.css';
 export function getStaticPaths(){ return recipes.map(r=>({params:{slug:r.slug},props:{r}})); }
 const { r } = Astro.props;
-const fmtQty = q => q===null?'':({0.25:'1/4',0.5:'1/2',0.75:'3/4'}[q] ?? String(q));
 ---
 <!doctype html><html lang="en-US"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Print: {r.title} | Easy Chicken Recipes</title><meta name="robots" content="noindex" />
@@ -23,11 +22,11 @@ const fmtQty = q => q===null?'':({0.25:'1/4',0.5:'1/2',0.75:'3/4'}[q] ?? String(
 </div>
 <main id="printMain">
 <h1>{r.title}</h1><p>{r.description}</p>
-<p class="meta">Prep {fmtTime(r.prep)} · {r.cook>0?`Cook ${fmtTime(r.cook)}`:'No cooking'} · Total {fmtTime(r.prep+r.cook)} · {r.course} · {r.cuisine} · By Izabela Jan</p>
+<p class="meta">Prep {fmtTime(r.prep)} · {r.cook>0?`Cook ${fmtTime(r.cook)}`:'No cooking'} · {r.inactive>0 && <>{r.inactiveLabel || 'Inactive'} {fmtTime(r.inactive)} · </>}Total {fmtTime(totalTime(r))} · {r.course} · {r.cuisine} · By Izabela Jan</p>
 <img id="p-image" src={img(r,'hero')} alt={r.alt} width="1280" height="720" />
 <div id="p-equipment"><h2>Equipment</h2><ul>{r.equipment.map(e=>(<li>{e}</li>))}</ul></div>
-<h2>Ingredients</h2>
-{r.ingredientGroups.map(g=>(<div><h3>{g.name}</h3><ul>{g.items.map(i=>(<li><span class="qty" data-qty={i.qty ?? ''}>{fmtQty(i.qty)}</span> {i.unit} {i.name}</li>))}</ul></div>))}
+<h2>Ingredients</h2><p class="meta">Scaling changes ingredient amounts and piece counts. Cooking times do not scale linearly, so use the 165°F temperature as your guide.</p>
+{r.ingredientGroups.map(g=>(<div><h3>{g.name}</h3><ul>{g.items.map(i=>(<li><span class="qty" data-qty={i.qty ?? ''}>{fmtQty(i.qty)}</span> {i.unit} {i.name.replace(/, about \d+ pieces$/, '')}{i.name.match(/about (\d+) pieces/) && <span class="pieces" data-pieces={i.name.match(/about (\d+) pieces/)[1]}>, about {i.name.match(/about (\d+) pieces/)[1]} pieces</span>}</li>))}</ul></div>))}
 <h2>Instructions</h2>
 <div id="p-steps-img"><img src={img(r,'card')} alt={r.alt} width="800" height="600" loading="lazy" /></div>
 <ol>{r.steps.map(s=>(<li style="margin:12px 0">{s.text}{s.uses?.length>0 && <div class="meta">Uses: {s.uses.join(', ')}</div>}{s.tip && <div class="tip"><b>Tip:</b> {s.tip}</div>}</li>))}</ol>
@@ -37,9 +36,9 @@ const fmtQty = q => q===null?'':({0.25:'1/4',0.5:'1/2',0.75:'3/4'}[q] ?? String(
 </main>
 <script define:vars={{ baseServings: r.servings }}>
 let servings=baseServings;
-const frac={0.25:'1/4',0.5:'1/2',0.75:'3/4'};
+const frac={0.25:'1/4',0.33:'1/3',0.5:'1/2',0.67:'2/3',0.75:'3/4'};
 function fmt(q){const w=Math.floor(q);const rem=Math.round((q-w)*100)/100;return frac[rem]?(w?w+' '+frac[rem]:frac[rem]):String(Math.round(q*100)/100);}
-function render(){document.getElementById('servLabel').textContent=servings+' servings';document.querySelectorAll('.qty').forEach(el=>{const q=parseFloat(el.dataset.qty);if(!isNaN(q))el.textContent=fmt(q*servings/baseServings);});}
+function render(){document.getElementById('servLabel').textContent=servings+' servings';document.querySelectorAll('.qty').forEach(el=>{const q=parseFloat(el.dataset.qty);if(!isNaN(q))el.textContent=fmt(q*servings/baseServings);});document.querySelectorAll('.pieces').forEach(el=>{const n=parseFloat(el.dataset.pieces);el.textContent=', about '+Math.max(1,Math.round(n*servings/baseServings))+' pieces';});}
 document.getElementById('up').addEventListener('click',()=>{servings=Math.min(24,servings+1);render();});
 document.getElementById('down').addEventListener('click',()=>{servings=Math.max(1,servings-1);render();});
 document.querySelectorAll('[data-toggle]').forEach(cb=>cb.addEventListener('change',()=>{document.getElementById(cb.dataset.toggle).style.display=cb.checked?'':'none';}));

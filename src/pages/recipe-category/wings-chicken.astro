@@ -1,0 +1,21 @@
+---
+// Retired duplicate wings hub. True 301 needs this Nginx rule in the
+// CloudPanel vhost at deploy time:
+//   location = /recipe-category/wings-chicken/ { return 301 /recipe-category/wings/; }
+// Until then this page meta-refreshes and is excluded from the sitemap.
+const target = '/recipe-category/wings/';
+---
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8" />
+<title>Chicken Wing Recipes | Easy Chicken Recipes</title>
+<meta name="robots" content="noindex" />
+<link rel="canonical" href="https://easychickenrecipes.us/recipe-category/wings/" />
+<meta http-equiv="refresh" content={`0; url=${target}`} />
+</head>
+<body>
+<p>This collection moved to <a href={target}>Chicken Wing Recipes</a>.</p>
+<script define:vars={{ target }}>location.replace(target);</script>
+</body>
+</html>
