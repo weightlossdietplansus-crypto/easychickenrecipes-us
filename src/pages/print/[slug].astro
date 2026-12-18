@@ -23,7 +23,7 @@ const fmtQty = q => q===null?'':({0.25:'1/4',0.5:'1/2',0.75:'3/4'}[q] ?? String(
 </div>
 <main id="printMain">
 <h1>{r.title}</h1><p>{r.description}</p>
-<p class="meta">Prep {fmtTime(r.prep)} · Cook {fmtTime(r.cook)} · Total {fmtTime(r.prep+r.cook)} · {r.course} · {r.cuisine} · By Izabela</p>
+<p class="meta">Prep {fmtTime(r.prep)} · {r.cook>0?`Cook ${fmtTime(r.cook)}`:'No cooking'} · Total {fmtTime(r.prep+r.cook)} · {r.course} · {r.cuisine} · By Izabela</p>
 <img id="p-image" src={img(r,'hero')} alt={r.alt} width="1280" height="720" />
 <div id="p-equipment"><h2>Equipment</h2><ul>{r.equipment.map(e=>(<li>{e}</li>))}</ul></div>
 <h2>Ingredients</h2>

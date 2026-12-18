@@ -218,6 +218,11 @@
       "qty": 1.5,
       "unit": "cups",
       "name": "shredded Mexican blend cheese"
+     },
+     {
+      "qty": null,
+      "unit": null,
+      "name": "cooking spray, optional"
      }
     ]
    }
@@ -248,7 +253,9 @@
    },
    {
     "text": "Fold each tortilla over and set it on the baking sheet. Lightly spray the tops with cooking spray if you have it.",
-    "uses": [],
+    "uses": [
+     "cooking spray, optional"
+    ],
     "tip": "Place them seam side down so they stay closed."
    },
    {
@@ -689,8 +696,7 @@
   "course": "Dinners",
   "method": "One Pot",
   "methods": [
-   "One Pot",
-   "30 Minutes or Less"
+   "One Pot"
   ],
   "type": "Skillet",
   "cut": "Breast",
@@ -794,9 +800,10 @@
     "tip": null
    },
    {
-    "text": "Whisk in the Parmesan until it melts and the sauce thickens slightly, about 2 minutes.",
+    "text": "Whisk in the Parmesan until it melts and the sauce thickens slightly, about 2 minutes. Add a pinch of red pepper flakes if you like a gentle kick.",
     "uses": [
-     "0.5 cup Parmesan"
+     "0.5 cup Parmesan",
+     "pinch red pepper flakes, optional"
     ],
     "tip": "Keep the heat gentle so the cheese does not clump."
    },
@@ -1148,6 +1155,11 @@
       "qty": 4,
       "unit": "tbsp",
       "name": "unsalted butter, melted"
+     },
+     {
+      "qty": null,
+      "unit": null,
+      "name": "cooking spray, for the pan"
      }
     ]
    }
@@ -1155,7 +1167,9 @@
   "steps": [
    {
     "text": "Heat the oven to 425\u00b0F. Set a wire rack on a large baking sheet and spray the rack with cooking spray.",
-    "uses": [],
+    "uses": [
+     "cooking spray"
+    ],
     "tip": "The rack lets hot air reach every side of the wings."
    },
    {
@@ -2280,14 +2294,15 @@
   ],
   "steps": [
    {
-    "text": "Pat the chicken dry and season with salt and pepper. Stir the honey, soy sauce, and garlic together in a small bowl.",
+    "text": "Pat the chicken dry and season with salt and pepper. Stir the honey, soy sauce, and garlic together in a small bowl, adding a pinch of red pepper flakes if you like gentle heat.",
     "uses": [
      "1.5 lb chicken breasts",
      "0.33 cup honey",
      "3 tbsp soy sauce",
      "4 cloves garlic",
      "1/2 tsp kosher salt",
-     "1/4 tsp black pepper"
+     "1/4 tsp black pepper",
+     "pinch red pepper flakes, optional"
     ],
     "tip": null
    },
@@ -2346,8 +2361,7 @@
   "course": "Dinners",
   "method": "One Pot",
   "methods": [
-   "One Pot",
-   "30 Minutes or Less"
+   "One Pot"
   ],
   "type": "Tacos",
   "cut": "Thighs",
@@ -2819,6 +2833,11 @@
       "qty": 0.25,
       "unit": "tsp",
       "name": "black pepper"
+     },
+     {
+      "qty": null,
+      "unit": null,
+      "name": "cooking spray, for the pan"
      }
     ]
    }
@@ -2856,9 +2875,10 @@
     "tip": null
    },
    {
-    "text": "Spread the mixture in the baking dish and sprinkle the panko evenly over the top.",
+    "text": "Spread the mixture in the baking dish, sprinkle the panko evenly over the top, and give it a light spray of cooking spray.",
     "uses": [
-     "0.75 cup panko breadcrumbs"
+     "0.75 cup panko breadcrumbs",
+     "cooking spray"
     ],
     "tip": "A light spray of cooking spray helps the crumbs brown."
    },
@@ -3094,6 +3114,11 @@
       "qty": null,
       "unit": "pinch",
       "name": "red pepper flakes, optional"
+     },
+     {
+      "qty": null,
+      "unit": null,
+      "name": "cooking spray, for the pan"
      }
     ]
    }
@@ -3101,7 +3126,9 @@
   "steps": [
    {
     "text": "Heat the oven to 425\u00b0F. Set a wire rack on a large baking sheet and spray the rack with cooking spray.",
-    "uses": [],
+    "uses": [
+     "cooking spray"
+    ],
     "tip": null
    },
    {
@@ -3131,9 +3158,10 @@
     "tip": null
    },
    {
-    "text": "Sprinkle the Parmesan over the wings, toss once more, and serve right away.",
+    "text": "Sprinkle the Parmesan over the wings, add a pinch of red pepper flakes if you like a little heat, toss once more, and serve right away.",
     "uses": [
-     "0.5 cup Parmesan"
+     "0.5 cup Parmesan",
+     "pinch red pepper flakes, optional"
     ],
     "tip": "Chopped parsley on top adds a fresh finish if you have it."
    }
@@ -3232,6 +3260,11 @@
       "qty": 0.25,
       "unit": "tsp",
       "name": "black pepper"
+     },
+     {
+      "qty": 1,
+      "unit": "tbsp",
+      "name": "olive oil"
      }
     ]
    }
@@ -3242,7 +3275,8 @@
     "uses": [
      "1.25 lb chicken breast pieces",
      "1/2 tsp kosher salt",
-     "1/4 tsp black pepper"
+     "1/4 tsp black pepper",
+     "1 tbsp olive oil"
     ],
     "tip": null
    },
@@ -3923,7 +3957,7 @@
    }
   ],
   "notes": "Rotisserie chicken works great here. Add pickled jalapenos or chopped cilantro if your crowd likes a kick. If you cook the chicken fresh for this recipe, cook it to 165\u00b0F in the thickest part before shredding or chopping. Leftover cooked chicken just needs reheating until steaming hot.",
-  "storage": "Quesadillas are best fresh. Keep cooked ones warm in a 200\u00b0F oven for up to 30 minutes. Reheat leftovers in a dry skillet to bring back the crisp edges.",
+  "storage": "Quesadillas are best fresh. Keep cooked ones warm in a 200\u00b0F oven for up to 30 minutes. Leftovers keep up to 3 days in the fridge and reheat in a dry skillet to bring back the crisp edges.",
   "faq": [
    {
     "q": "Can I bake these instead?",
@@ -4220,9 +4254,9 @@
   "description": "Skillet chicken with sweet peppers and onions, folded into tortillas with plenty of cheese and toasted until crisp.",
   "intro": "Fajitas and quesadillas are two of our most requested dinners, so putting them together was only a matter of time. The peppers get sweet and a little charred, and the cheese pulls everything together.\n\nIt is a great Friday night meal because everyone can customize their filling. I put out salsa, guacamole, and sour cream and let the table go to town.",
   "course": "Dinners",
-  "method": "30 Minutes or Less",
+  "method": "One Pot",
   "methods": [
-   "30 Minutes or Less"
+   "One Pot"
   ],
   "type": "Sandwiches",
   "cut": "Breast",
@@ -4333,7 +4367,7 @@
    }
   ],
   "notes": "Add mushrooms or zucchini to the pepper mix if you like. Pepper Jack cheese gives a nice kick.",
-  "storage": "Store the filling separately from tortillas for up to 4 days and assemble fresh. Cooked quesadillas reheat best in a dry skillet over medium heat.",
+  "storage": "Store the filling separately from tortillas in the fridge for up to 4 days and assemble fresh. Cooked quesadillas reheat best in a dry skillet over medium heat.",
   "faq": [
    {
     "q": "Can I use chicken thighs?",
@@ -4996,12 +5030,13 @@
   ],
   "steps": [
    {
-    "text": "Whisk the honey, lime juice, soy sauce, and garlic together in a zip-top bag or shallow dish.",
+    "text": "Whisk the honey, lime juice, soy sauce, and garlic together in a zip-top bag or shallow dish, adding a pinch of red pepper flakes if you like a little heat.",
     "uses": [
      "0.25 cup honey",
      "0.25 cup lime juice",
      "2 tbsp soy sauce",
-     "3 cloves garlic"
+     "3 cloves garlic",
+     "pinch red pepper flakes, optional"
     ],
     "tip": null
    },
@@ -5318,7 +5353,7 @@
    }
   ],
   "notes": "Angel hair pasta, mashed potatoes, or crusty bread all love this sauce. Rinse the capers if you prefer a milder brine.",
-  "storage": "Best served fresh. Leftovers keep 3 days; reheat gently in a skillet with a splash of broth so the sauce does not break.",
+  "storage": "Best served fresh. Leftovers keep 3 days in the fridge; reheat gently in a skillet with a splash of broth so the sauce does not break.",
   "faq": [
    {
     "q": "What if I do not like capers?",
@@ -5347,8 +5382,7 @@
   "course": "Appetizers",
   "method": "Oven Baked",
   "methods": [
-   "Oven Baked",
-   "30 Minutes or Less"
+   "Oven Baked"
   ],
   "type": "Dip",
   "cut": "Breast",
@@ -5730,7 +5764,7 @@
    }
   ],
   "notes": "A squeeze of lemon at the end brightens the whole pot. Bone-in thighs add richness; cook 12 minutes under pressure.",
-  "storage": "Store up to 4 days. The noodles absorb broth as they sit, so add extra broth when reheating. Freeze without noodles up to 3 months and cook fresh noodles when serving.",
+  "storage": "Store in the fridge up to 4 days. The noodles absorb broth as they sit, so add extra broth when reheating. Freeze without noodles up to 3 months and cook fresh noodles when serving.",
   "faq": [
    {
     "q": "Can I use frozen chicken?",
@@ -6029,8 +6063,7 @@
   "course": "Dinners",
   "method": "One Pot",
   "methods": [
-   "One Pot",
-   "30 Minutes or Less"
+   "One Pot"
   ],
   "type": "Soups",
   "cut": "Breast",
@@ -6179,8 +6212,7 @@
   "course": "Dinners",
   "method": "Air Fryer",
   "methods": [
-   "Air Fryer",
-   "30 Minutes or Less"
+   "Air Fryer"
   ],
   "type": "Main Dish",
   "cut": "Thighs",
@@ -6266,7 +6298,7 @@
    }
   ],
   "notes": "Smoked paprika adds a deeper flavor. A squeeze of lemon or a drizzle of hot honey over the top is wonderful.",
-  "storage": "Leftovers keep 4 days. Reheat in the air fryer at 375\u00b0F for 5 minutes to bring back the crisp skin.",
+  "storage": "Leftovers keep 4 days in the fridge. Reheat in the air fryer at 375\u00b0F for 5 minutes to bring back the crisp skin.",
   "faq": [
    {
     "q": "Can I use boneless thighs?",
@@ -6398,7 +6430,7 @@
    }
   ],
   "notes": "Top with cilantro, diced avocado, and sour cream. Green enchilada sauce works just as well as red.",
-  "storage": "Leftovers keep 4 days and reheat in a skillet or microwave. The tortillas soften more over time, which many people love.",
+  "storage": "Leftovers keep 4 days in the fridge and reheat in a skillet or microwave. The tortillas soften more over time, which many people love.",
   "faq": [
    {
     "q": "Can I use rotisserie chicken?",
@@ -6957,9 +6989,10 @@
     "tip": "Keep it at a gentle simmer so the cream stays smooth."
    },
    {
-    "text": "Stir in most of the cilantro, return the chicken and any juices to the pan, and spoon sauce over the top. Simmer 2 minutes more.",
+    "text": "Stir in most of the cilantro, return the chicken and any juices to the pan, and spoon sauce over the top. Add a pinch of red pepper flakes if you like a little heat, then simmer 2 minutes more.",
     "uses": [
-     "0.5 cup cilantro"
+     "0.5 cup cilantro",
+     "pinch red pepper flakes, optional"
     ],
     "tip": null
    },
@@ -7889,12 +7922,13 @@
     "tip": null
    },
    {
-    "text": "Stir in the rice, diced tomatoes with their juices, chicken broth, and remaining Cajun seasoning. Return the chicken and sausage to the pot.",
+    "text": "Stir in the rice, diced tomatoes with their juices, chicken broth, kosher salt, and remaining Cajun seasoning. Return the chicken and sausage to the pot.",
     "uses": [
      "1.5 cups rice",
      "14.5 oz diced tomatoes",
      "3 cups chicken broth",
-     "1 tsp Cajun seasoning"
+     "1 tsp Cajun seasoning",
+     "1/2 tsp kosher salt"
     ],
     "tip": null
    },
@@ -9027,10 +9061,11 @@
     "tip": null
    },
    {
-    "text": "Whisk the hot honey and melted butter together in a large bowl.",
+    "text": "Whisk the hot honey and melted butter together in a large bowl, adding a pinch of red pepper flakes if you want extra heat.",
     "uses": [
      "0.33 cup hot honey",
-     "2 tbsp butter"
+     "2 tbsp butter",
+     "pinch red pepper flakes, optional"
     ],
     "tip": null
    },
@@ -10043,7 +10078,7 @@
    }
   ],
   "notes": "Crispy chicken tenders sliced into strips make an extra crunchy version. Blue cheese dressing can swap in for ranch if that is your team. If you cook the chicken fresh for this recipe, cook it to 165\u00b0F in the thickest part before shredding or chopping. Leftover cooked chicken just needs reheating until steaming hot.",
-  "storage": "Best eaten right after rolling. If packing ahead, keep the filling and tortillas separate and assemble at lunch.",
+  "storage": "Best eaten right after rolling. If packing ahead, keep the filling and tortillas separate in the fridge for up to 3 days and assemble at lunch.",
   "faq": [
    {
     "q": "Can I use rotisserie chicken?",
@@ -10174,6 +10209,7 @@
     "uses": [
      "3 cups chicken",
      "1 cup mozzarella",
+     "0.25 cup Parmesan",
      "1 tsp Italian seasoning"
     ],
     "tip": null
@@ -10216,7 +10252,7 @@
   "photo": "https://easychickenrecipes.com/wp-content/uploads/2021/02/chicken-tetrazzini-recipe-3.jpg",
   "datePublished": "2026-12-18",
   "dateModified": "2026-12-18",
-  "metaDescription": "Tender chicken and spaghetti baked in a creamy mushroom sauce under a golden, cheesy crumb topping. A family casserole that disappears fast."
+  "metaDescription": "Chicken Tetrazzini with spaghetti, mushrooms and a creamy sauce, baked under a golden Parmesan crumb. An easy family casserole for busy nights."
  },
  {
   "slug": "crockpot-sesame-chicken",
@@ -10288,12 +10324,13 @@
   ],
   "steps": [
    {
-    "text": "Whisk the soy sauce, honey, ketchup, and sesame oil together in the slow cooker.",
+    "text": "Whisk the soy sauce, honey, ketchup, and sesame oil together in the slow cooker, adding a pinch of red pepper flakes if you like a little heat.",
     "uses": [
      "0.5 cup soy sauce",
      "0.33 cup honey",
      "2 tbsp ketchup",
-     "1 tbsp sesame oil"
+     "1 tbsp sesame oil",
+     "pinch red pepper flakes, optional"
     ],
     "tip": null
    },
@@ -10361,8 +10398,7 @@
   "course": "Dinners",
   "method": "One Pot",
   "methods": [
-   "One Pot",
-   "30 Minutes or Less"
+   "One Pot"
   ],
   "type": "Soups",
   "cut": "Breast",
@@ -10801,8 +10837,7 @@
   "course": "Appetizers",
   "method": "Air Fryer",
   "methods": [
-   "Air Fryer",
-   "30 Minutes or Less"
+   "Air Fryer"
   ],
   "type": "Wings",
   "cut": "Wings",
@@ -11396,6 +11431,11 @@
       "qty": 0.5,
       "unit": "tsp",
       "name": "kosher salt"
+     },
+     {
+      "qty": 0.25,
+      "unit": "tsp",
+      "name": "black pepper"
      }
     ]
    }
@@ -11422,7 +11462,9 @@
     "uses": [
      "1 cup tomato sauce",
      "0.25 cup ketchup",
-     "2 tbsp brown sugar"
+     "2 tbsp brown sugar",
+     "1/2 tsp kosher salt",
+     "1/4 tsp black pepper"
     ],
     "tip": null
    },
@@ -11681,7 +11723,7 @@
    }
   ],
   "notes": "Black beans or corn make a hearty addition. A drizzle of ranch over the top is a very good idea. If you cook the chicken fresh for this recipe, cook it to 165\u00b0F in the thickest part before shredding or chopping. Leftover cooked chicken just needs reheating until steaming hot.",
-  "storage": "Nachos do not keep well once assembled. Store leftover chicken separately for up to 3 days and build a fresh pan.",
+  "storage": "Nachos do not keep well once assembled. Store leftover chicken separately in the fridge for up to 3 days and build a fresh pan.",
   "faq": [
    {
     "q": "What chips work best?",
@@ -12176,11 +12218,12 @@
   ],
   "steps": [
    {
-    "text": "Whisk the orange marmalade, barbecue sauce, and soy sauce together in the slow cooker.",
+    "text": "Whisk the orange marmalade, barbecue sauce, and soy sauce together in the slow cooker, adding a pinch of red pepper flakes if you like a little heat.",
     "uses": [
      "0.75 cup marmalade",
      "0.5 cup barbecue sauce",
-     "2 tbsp soy sauce"
+     "2 tbsp soy sauce",
+     "pinch red pepper flakes, optional"
     ],
     "tip": null
    },
@@ -12348,7 +12391,7 @@
    }
   ],
   "notes": "Chicken cutlets from the store save the pounding step. A few basil leaves in each sandwich add a fresh note.",
-  "storage": "Store cooked chicken and rolls separately for up to 3 days. Reheat the chicken at 400\u00b0F to crisp the coating before assembling.",
+  "storage": "Store cooked chicken and rolls separately in the fridge for up to 3 days. Reheat the chicken at 400\u00b0F to crisp the coating before assembling.",
   "faq": [
    {
     "q": "Can I bake the chicken?",
@@ -12640,8 +12683,7 @@
   "course": "Dinners",
   "method": "Oven Baked",
   "methods": [
-   "Oven Baked",
-   "30 Minutes or Less"
+   "Oven Baked"
   ],
   "type": "Main Dish",
   "cut": "Breast",
@@ -12836,7 +12878,7 @@
     "tip": null
    },
    {
-    "text": "Combine the ground chicken, feta, spinach, panko, egg, garlic, and oregano in a large bowl. Mix gently with your hands until just combined.",
+    "text": "Combine the ground chicken, feta, spinach, panko, egg, garlic, oregano, and kosher salt in a large bowl. Mix gently with your hands until just combined.",
     "uses": [
      "1.5 lb ground chicken",
      "0.5 cup feta",
@@ -12844,7 +12886,8 @@
      "0.5 cup panko",
      "1 egg",
      "2 cloves garlic",
-     "1 tsp oregano"
+     "1 tsp oregano",
+     "1/2 tsp kosher salt"
     ],
     "tip": "Mixing gently keeps the meatballs tender instead of dense."
    },
@@ -13211,6 +13254,11 @@
       "qty": 0.25,
       "unit": "tsp",
       "name": "black pepper"
+     },
+     {
+      "qty": null,
+      "unit": null,
+      "name": "cooking spray, for the pan"
      }
     ]
    }
@@ -13237,7 +13285,9 @@
    },
    {
     "text": "Arrange the nuggets in a single layer in the air fryer basket and spritz lightly with cooking spray.",
-    "uses": [],
+    "uses": [
+     "cooking spray"
+    ],
     "tip": null
    },
    {
