@@ -1,0 +1,1370 @@
+{
+ "homepage_img_tags": 61,
+ "homepage_unique_imgs": 41,
+ "homepage_imgs": [
+  "/images/recipes/tuscan-chicken-and-orzo-hero.webp",
+  "/images/recipes/baked-chicken-tacos-tile.webp",
+  "/images/recipes/marry-me-chicken-tile.webp",
+  "/images/recipes/air-fryer-chicken-breast-tile.webp",
+  "/images/recipes/cajun-chicken-alfredo-tile.webp",
+  "/images/recipes/homemade-chicken-nuggets-tile.webp",
+  "/images/izabela-portrait.webp",
+  "/images/fresh-chicken-ingredients.webp",
+  "/images/recipes/tuscan-chicken-and-orzo-card.webp",
+  "/images/recipes/baked-chicken-tacos-card.webp",
+  "/images/recipes/air-fryer-chicken-breast-card.webp",
+  "/images/recipes/slow-cooker-white-chicken-chili-card.webp",
+  "/images/recipes/chicken-broccoli-rice-casserole-card.webp",
+  "/images/recipes/marry-me-chicken-card.webp",
+  "/images/recipes/crockpot-chicken-fajitas-card.webp",
+  "/images/recipes/homemade-chicken-nuggets-card.webp",
+  "/images/recipes/chicken-pot-pie-card.webp",
+  "/images/recipes/white-chicken-chili-card.webp",
+  "/images/recipes/grilled-honey-lime-chicken-card.webp",
+  "/images/recipes/crockpot-chicken-and-dumplings-card.webp",
+  "/images/recipes/instant-pot-chicken-noodle-soup-card.webp",
+  "/images/recipes/honey-mustard-roast-chicken-card.webp",
+  "/images/recipes/waldorf-chicken-salad-card.webp",
+  "/images/recipes/chicken-parmesan-card.webp",
+  "/images/recipes/cajun-chicken-alfredo-card.webp",
+  "/images/recipes/crockpot-buffalo-chicken-dip-card.webp",
+  "/images/recipes/buffalo-wings-card.webp",
+  "/images/recipes/grilled-chicken-breast-card.webp",
+  "/images/recipes/air-fryer-chicken-tenders-card.webp",
+  "/images/recipes/buffalo-chicken-dip-with-blue-cheese-card.webp",
+  "/images/recipes/chicken-taco-soup-card.webp",
+  "/images/recipes/bbq-chicken-quesadilla-hero.webp",
+  "/images/recipes/spicy-chicken-sandwich-card.webp",
+  "/images/recipes/garlic-parmesan-wings-card.webp",
+  "/images/one-pot-chicken-jambalaya-banner.webp",
+  "/images/recipes/chicken-broccoli-rice-casserole-tile.webp",
+  "/images/recipes/honey-garlic-chicken-breasts-tile.webp",
+  "/images/recipes/sheet-pan-greek-chicken-chickpeas-tile.webp",
+  "/images/recipes/chicken-caesar-salad-tile.webp",
+  "/images/recipes/slow-cooker-white-chicken-chili-tile.webp",
+  "/images/recipes/air-fryer-chicken-tenders-tile.webp"
+ ],
+ "image_files": 505,
+ "image_total_mb": 54.63,
+ "largest_images": [
+  [
+   "public/images/recipes/baked-honey-mustard-chicken-thighs-pin.webp",
+   377
+  ],
+  [
+   "public/images/recipes/baked-chicken-thighs-pin.webp",
+   312
+  ],
+  [
+   "public/images/recipes/sheet-pan-greek-chicken-chickpeas-pin.webp",
+   283
+  ],
+  [
+   "public/images/recipes/tuscan-chicken-and-orzo-pin.webp",
+   281
+  ],
+  [
+   "public/images/recipes/crockpot-chicken-fajitas-pin.webp",
+   268
+  ],
+  [
+   "public/images/recipes/baked-honey-mustard-chicken-thighs-top.webp",
+   259
+  ],
+  [
+   "public/images/recipes/grilled-chicken-breast-pin.webp",
+   258
+  ],
+  [
+   "public/images/recipes/air-fryer-chicken-tenders-pin.webp",
+   247
+  ],
+  [
+   "public/images/recipes/baked-honey-mustard-chicken-thighs-hero.webp",
+   245
+  ],
+  [
+   "public/images/recipes/creamy-chicken-orzo-pin.webp",
+   241
+  ],
+  [
+   "public/images/recipes/chicken-jambalaya-pin.webp",
+   232
+  ],
+  [
+   "public/images/recipes/instant-pot-chicken-thighs-pin.webp",
+   231
+  ],
+  [
+   "public/images/recipes/baked-chicken-thighs-top.webp",
+   230
+  ],
+  [
+   "public/images/recipes/chicken-margherita-pizza-pin.webp",
+   225
+  ],
+  [
+   "public/images/recipes/instant-pot-whole-chicken-lemon-herb-pin.webp",
+   223
+  ]
+ ],
+ "dims": {
+  "(600, 600)": 101,
+  "(800, 600)": 100,
+  "(1280, 720)": 100,
+  "(1000, 1500)": 100,
+  "(1200, 800)": 100,
+  "(1000, 800)": 1,
+  "(1200, 900)": 1,
+  "(600, 850)": 1,
+  "(1440, 720)": 1
+ },
+ "exact_duplicate_files": [],
+ "missing_crops": [],
+ "wrong_dims": [],
+ "similar_card_pairs_ahash_le18": [],
+ "ing_dist": {
+  "<=5": 27,
+  "<=7": 59,
+  "<=10": 99,
+  "max": 12,
+  "over10": [
+   [
+    "chicken-birria-tacos",
+    12
+   ]
+  ]
+ },
+ "course": {
+  "Dinners": 82,
+  "Appetizers": 10,
+  "Lunch": 8
+ },
+ "method": {
+  "Oven Baked": 30,
+  "One Pot": 18,
+  "30 Minutes or Less": 15,
+  "Slow Cooker": 13,
+  "Air Fryer": 6,
+  "Fried": 5,
+  "Grilled": 5,
+  "Instant Pot": 5,
+  "Sheet Pan": 3
+ },
+ "type": {
+  "Main Dish": 28,
+  "Soups": 10,
+  "Skillet": 10,
+  "Bake": 10,
+  "Sandwiches": 10,
+  "Pasta": 8,
+  "Casseroles": 7,
+  "Tacos": 6,
+  "Wings": 5,
+  "Salads": 4,
+  "Dip": 2
+ },
+ "cut": {
+  "Breast": 70,
+  "Thighs": 17,
+  "Wings": 5,
+  "Ground": 4,
+  "Drumsticks": 2,
+  "Whole": 2
+ },
+ "cuisine": {
+  "American": 53,
+  "Italian": 17,
+  "Tex-Mex": 8,
+  "Mexican": 8,
+  "Asian": 6,
+  "Japanese": 3,
+  "Cajun": 2,
+  "Greek": 2,
+  "Mediterranean": 1
+ },
+ "difficulty": {
+  "Beginner": 83,
+  "Intermediate": 17
+ },
+ "methods_multi": {
+  "30 Minutes or Less": 42,
+  "Oven Baked": 31,
+  "One Pot": 24,
+  "Slow Cooker": 13,
+  "Air Fryer": 6,
+  "Fried": 5,
+  "Grilled": 5,
+  "Instant Pot": 5,
+  "Sheet Pan": 3
+ },
+ "tags": {
+  "reader-favorite": 48,
+  "most-popular": 43,
+  "game-day": 23,
+  "seasonal": 19,
+  "pinned": 16
+ },
+ "incomplete_recipes": [
+  [
+   "tuscan-chicken-and-orzo",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "baked-chicken-tacos",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "air-fryer-chicken-breast",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "slow-cooker-white-chicken-chili",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-broccoli-rice-casserole",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "marry-me-chicken",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "crockpot-chicken-fajitas",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "homemade-chicken-nuggets",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "buffalo-wings",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-caesar-salad",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "grilled-chicken-breast",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-parmesan",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "cajun-chicken-alfredo",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "crockpot-buffalo-chicken-dip",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "sheet-pan-greek-chicken-chickpeas",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-pot-pie",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "honey-garlic-chicken-breasts",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-tinga-tacos",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "instant-pot-chicken-alfredo",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "baked-teriyaki-chicken-drumsticks",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-noodle-casserole",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "spicy-chicken-sandwich",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "garlic-parmesan-wings",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "creamy-chicken-orzo",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-stuffed-peppers",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "crockpot-ranch-chicken",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "lemon-chicken-pasta",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-egg-roll-in-a-bowl",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "bbq-chicken-quesadilla",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-tortilla-casserole",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "air-fryer-chicken-tenders",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-fajita-quesadillas",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "white-chicken-chili",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-bacon-ranch-sliders",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "baked-chicken-and-rice",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-alfredo-stuffed-shells",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "grilled-honey-lime-chicken",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "crockpot-chicken-and-dumplings",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-piccata",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "buffalo-chicken-dip-with-blue-cheese",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-cheesesteak",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "instant-pot-chicken-noodle-soup",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-parmesan-casserole",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "honey-mustard-roast-chicken",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-taco-soup",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "air-fryer-chicken-thighs",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-enchilada-skillet",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "waldorf-chicken-salad",
+   [
+    "cook",
+    "faqs"
+   ]
+  ],
+  [
+   "crockpot-bbq-pulled-chicken",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-birria-tacos",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "creamy-cilantro-lime-chicken",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "sheet-pan-chicken-and-veggies-healthy",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-katsu",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "buffalo-chicken-mac-and-cheese",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "crockpot-lemon-chicken",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-caesar-pasta-salad",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "baked-honey-mustard-chicken-thighs",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-jambalaya",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "instant-pot-chicken-fajitas",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "garlic-butter-chicken-bites",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-divan",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "crockpot-chicken-tacos",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "lemon-pepper-wings",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-stroganoff",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "pesto-chicken-sandwich",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-and-mushroom-risotto",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "air-fryer-hot-honey-chicken-wings",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "crockpot-mississippi-chicken",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-cordon-bleu",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "southwest-chicken-soup",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "grilled-chicken-tenders",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-alfredo-crescent-ring",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "baked-salsa-chicken",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "instant-pot-whole-chicken-lemon-herb",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "buffalo-chicken-wraps",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-tetrazzini",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "crockpot-sesame-chicken",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-potato-soup",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "crispy-orange-chicken",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-bacon-ranch-pasta-bake",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "air-fryer-garlic-parmesan-wings",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-pozole-rojo",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "caprese-chicken",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "crockpot-chicken-and-rice",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-sloppy-joes",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "baked-chicken-thighs",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "bbq-chicken-nachos",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "instant-pot-chicken-thighs",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-margherita-pizza",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "cobb-salad",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "crockpot-orange-chicken",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-parmesan-sandwich",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "honey-soy-chicken-drumsticks",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "chicken-wild-rice-soup",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "baked-lemon-chicken",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "greek-chicken-meatballs",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "crockpot-chicken-wild-rice-soup",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "buffalo-chicken-pinwheels",
+   [
+    "cook",
+    "faqs"
+   ]
+  ],
+  [
+   "air-fryer-chicken-nuggets",
+   [
+    "faqs"
+   ]
+  ],
+  [
+   "teriyaki-chicken-thighs",
+   [
+    "faqs"
+   ]
+  ]
+ ],
+ "keys_union": [
+  "alt",
+  "cook",
+  "course",
+  "cuisine",
+  "cut",
+  "description",
+  "difficulty",
+  "equipment",
+  "faq",
+  "ingredientGroups",
+  "intro",
+  "method",
+  "methods",
+  "notes",
+  "photo",
+  "prep",
+  "servings",
+  "slug",
+  "steps",
+  "storage",
+  "tags",
+  "title",
+  "type"
+ ],
+ "prep_range": [
+  5,
+  30
+ ],
+ "cook_range": [
+  0,
+  360
+ ],
+ "total_max": [
+  [
+   "crockpot-chicken-wild-rice-soup",
+   375
+  ],
+  [
+   "crockpot-chicken-and-dumplings",
+   315
+  ],
+  [
+   "crockpot-mississippi-chicken",
+   305
+  ],
+  [
+   "slow-cooker-white-chicken-chili",
+   255
+  ],
+  [
+   "crockpot-chicken-fajitas",
+   250
+  ]
+ ],
+ "servings": {
+  "4": 58,
+  "6": 34,
+  "10": 2,
+  "8": 5,
+  "12": 1
+ },
+ "steps_range": [
+  5,
+  6
+ ],
+ "faq_range": [
+  0,
+  0
+ ],
+ "no_165": [
+  "crockpot-buffalo-chicken-dip",
+  "chicken-pot-pie",
+  "chicken-noodle-casserole",
+  "bbq-chicken-quesadilla",
+  "chicken-tortilla-casserole",
+  "chicken-bacon-ranch-sliders",
+  "chicken-alfredo-stuffed-shells",
+  "buffalo-chicken-dip-with-blue-cheese",
+  "waldorf-chicken-salad",
+  "buffalo-chicken-mac-and-cheese",
+  "chicken-caesar-pasta-salad",
+  "chicken-divan",
+  "chicken-alfredo-crescent-ring",
+  "buffalo-chicken-wraps",
+  "chicken-tetrazzini",
+  "chicken-bacon-ranch-pasta-bake",
+  "bbq-chicken-nachos",
+  "chicken-margherita-pizza",
+  "cobb-salad",
+  "buffalo-chicken-pinwheels"
+ ],
+ "dup_slugs": [],
+ "dup_titles": [],
+ "html_files": 253,
+ "broken_internal": [
+  [
+   "dist/404.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/about-us/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/air-fryer-chicken-breast/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/air-fryer-chicken-nuggets/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/air-fryer-chicken-tenders/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/air-fryer-chicken-thighs/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/air-fryer-garlic-parmesan-wings/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/air-fryer-hot-honey-chicken-wings/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/author/izabela/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/baked-chicken-and-rice/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/baked-chicken-tacos/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/baked-chicken-thighs/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/baked-honey-mustard-chicken-thighs/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/baked-lemon-chicken/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/baked-salsa-chicken/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/baked-teriyaki-chicken-drumsticks/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/bbq-chicken-nachos/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/bbq-chicken-quesadilla/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/buffalo-chicken-dip-with-blue-cheese/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/buffalo-chicken-mac-and-cheese/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/buffalo-chicken-pinwheels/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/buffalo-chicken-wraps/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/buffalo-wings/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/cajun-chicken-alfredo/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/caprese-chicken/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-alfredo-crescent-ring/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-alfredo-stuffed-shells/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-and-mushroom-risotto/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-bacon-ranch-pasta-bake/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-bacon-ranch-sliders/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-birria-tacos/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-broccoli-rice-casserole/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-caesar-pasta-salad/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-caesar-salad/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-cheesesteak/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-cordon-bleu/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-divan/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-egg-roll-in-a-bowl/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-enchilada-skillet/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-fajita-quesadillas/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-jambalaya/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-katsu/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-margherita-pizza/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-noodle-casserole/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-parmesan-casserole/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-parmesan-sandwich/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-parmesan/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-piccata/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-pot-pie/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-potato-soup/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-pozole-rojo/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-sloppy-joes/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-stroganoff/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-stuffed-peppers/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-taco-soup/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-tetrazzini/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-tinga-tacos/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-tortilla-casserole/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/chicken-wild-rice-soup/index.html",
+   "/${r.s}/"
+  ],
+  [
+   "dist/cobb-salad/index.html",
+   "/${r.s}/"
+  ]
+ ],
+ "broken_internal_count": 153,
+ "external_domains": {
+  "www.pinterest.com": 508,
+  "www.facebook.com": 406,
+  "www.instagram.com": 306,
+  "www.youtube.com": 306,
+  "easychickenrecipes.us": 153,
+  "twitter.com": 100
+ },
+ "img_no_alt_count": 0,
+ "img_no_alt_sample": [],
+ "img_no_dims_count": 0,
+ "img_no_dims_sample": [],
+ "schema_types": {
+  "WebSite": 1,
+  "SearchAction": 1,
+  "Recipe": 100,
+  "Person": 101,
+  "HowToStep": 550,
+  "BreadcrumbList": 142,
+  "ListItem": 384,
+  "FAQPage": 101,
+  "Question": 303,
+  "Answer": 303,
+  "Organization": 1
+ },
+ "bad_jsonld": [],
+ "no_canonical": [
+  "dist/print/tuscan-chicken-and-orzo/index.html",
+  "dist/print/baked-chicken-tacos/index.html",
+  "dist/print/air-fryer-chicken-breast/index.html",
+  "dist/print/slow-cooker-white-chicken-chili/index.html",
+  "dist/print/chicken-broccoli-rice-casserole/index.html",
+  "dist/print/marry-me-chicken/index.html",
+  "dist/print/crockpot-chicken-fajitas/index.html",
+  "dist/print/homemade-chicken-nuggets/index.html",
+  "dist/print/buffalo-wings/index.html",
+  "dist/print/chicken-caesar-salad/index.html",
+  "dist/print/grilled-chicken-breast/index.html",
+  "dist/print/chicken-parmesan/index.html",
+  "dist/print/cajun-chicken-alfredo/index.html",
+  "dist/print/crockpot-buffalo-chicken-dip/index.html",
+  "dist/print/sheet-pan-greek-chicken-chickpeas/index.html",
+  "dist/print/chicken-pot-pie/index.html",
+  "dist/print/honey-garlic-chicken-breasts/index.html",
+  "dist/print/chicken-tinga-tacos/index.html",
+  "dist/print/instant-pot-chicken-alfredo/index.html",
+  "dist/print/baked-teriyaki-chicken-drumsticks/index.html",
+  "dist/print/chicken-noodle-casserole/index.html",
+  "dist/print/spicy-chicken-sandwich/index.html",
+  "dist/print/garlic-parmesan-wings/index.html",
+  "dist/print/creamy-chicken-orzo/index.html",
+  "dist/print/chicken-stuffed-peppers/index.html",
+  "dist/print/crockpot-ranch-chicken/index.html",
+  "dist/print/lemon-chicken-pasta/index.html",
+  "dist/print/chicken-egg-roll-in-a-bowl/index.html",
+  "dist/print/bbq-chicken-quesadilla/index.html",
+  "dist/print/chicken-tortilla-casserole/index.html",
+  "dist/print/air-fryer-chicken-tenders/index.html",
+  "dist/print/chicken-fajita-quesadillas/index.html",
+  "dist/print/white-chicken-chili/index.html",
+  "dist/print/chicken-bacon-ranch-sliders/index.html",
+  "dist/print/baked-chicken-and-rice/index.html",
+  "dist/print/chicken-alfredo-stuffed-shells/index.html",
+  "dist/print/grilled-honey-lime-chicken/index.html",
+  "dist/print/crockpot-chicken-and-dumplings/index.html",
+  "dist/print/chicken-piccata/index.html",
+  "dist/print/buffalo-chicken-dip-with-blue-cheese/index.html",
+  "dist/print/chicken-cheesesteak/index.html",
+  "dist/print/instant-pot-chicken-noodle-soup/index.html",
+  "dist/print/chicken-parmesan-casserole/index.html",
+  "dist/print/honey-mustard-roast-chicken/index.html",
+  "dist/print/chicken-taco-soup/index.html",
+  "dist/print/air-fryer-chicken-thighs/index.html",
+  "dist/print/chicken-enchilada-skillet/index.html",
+  "dist/print/waldorf-chicken-salad/index.html",
+  "dist/print/crockpot-bbq-pulled-chicken/index.html",
+  "dist/print/chicken-birria-tacos/index.html",
+  "dist/print/creamy-cilantro-lime-chicken/index.html",
+  "dist/print/sheet-pan-chicken-and-veggies-healthy/index.html",
+  "dist/print/chicken-katsu/index.html",
+  "dist/print/buffalo-chicken-mac-and-cheese/index.html",
+  "dist/print/crockpot-lemon-chicken/index.html",
+  "dist/print/chicken-caesar-pasta-salad/index.html",
+  "dist/print/baked-honey-mustard-chicken-thighs/index.html",
+  "dist/print/chicken-jambalaya/index.html",
+  "dist/print/instant-pot-chicken-fajitas/index.html",
+  "dist/print/garlic-butter-chicken-bites/index.html",
+  "dist/print/chicken-divan/index.html",
+  "dist/print/crockpot-chicken-tacos/index.html",
+  "dist/print/lemon-pepper-wings/index.html",
+  "dist/print/chicken-stroganoff/index.html",
+  "dist/print/pesto-chicken-sandwich/index.html",
+  "dist/print/chicken-and-mushroom-risotto/index.html",
+  "dist/print/air-fryer-hot-honey-chicken-wings/index.html",
+  "dist/print/crockpot-mississippi-chicken/index.html",
+  "dist/print/chicken-cordon-bleu/index.html",
+  "dist/print/southwest-chicken-soup/index.html",
+  "dist/print/grilled-chicken-tenders/index.html",
+  "dist/print/chicken-alfredo-crescent-ring/index.html",
+  "dist/print/baked-salsa-chicken/index.html",
+  "dist/print/instant-pot-whole-chicken-lemon-herb/index.html",
+  "dist/print/buffalo-chicken-wraps/index.html",
+  "dist/print/chicken-tetrazzini/index.html",
+  "dist/print/crockpot-sesame-chicken/index.html",
+  "dist/print/chicken-potato-soup/index.html",
+  "dist/print/crispy-orange-chicken/index.html",
+  "dist/print/chicken-bacon-ranch-pasta-bake/index.html",
+  "dist/print/air-fryer-garlic-parmesan-wings/index.html",
+  "dist/print/chicken-pozole-rojo/index.html",
+  "dist/print/caprese-chicken/index.html",
+  "dist/print/crockpot-chicken-and-rice/index.html",
+  "dist/print/chicken-sloppy-joes/index.html",
+  "dist/print/baked-chicken-thighs/index.html",
+  "dist/print/bbq-chicken-nachos/index.html",
+  "dist/print/instant-pot-chicken-thighs/index.html",
+  "dist/print/chicken-margherita-pizza/index.html",
+  "dist/print/cobb-salad/index.html",
+  "dist/print/crockpot-orange-chicken/index.html",
+  "dist/print/chicken-parmesan-sandwich/index.html",
+  "dist/print/honey-soy-chicken-drumsticks/index.html",
+  "dist/print/chicken-wild-rice-soup/index.html",
+  "dist/print/baked-lemon-chicken/index.html",
+  "dist/print/greek-chicken-meatballs/index.html",
+  "dist/print/crockpot-chicken-wild-rice-soup/index.html",
+  "dist/print/buffalo-chicken-pinwheels/index.html",
+  "dist/print/air-fryer-chicken-nuggets/index.html",
+  "dist/print/teriyaki-chicken-thighs/index.html"
+ ],
+ "no_og_title_count": 100,
+ "no_og_sample": [
+  "dist/print/tuscan-chicken-and-orzo/index.html",
+  "dist/print/baked-chicken-tacos/index.html",
+  "dist/print/air-fryer-chicken-breast/index.html",
+  "dist/print/slow-cooker-white-chicken-chili/index.html",
+  "dist/print/chicken-broccoli-rice-casserole/index.html",
+  "dist/print/marry-me-chicken/index.html",
+  "dist/print/crockpot-chicken-fajitas/index.html",
+  "dist/print/homemade-chicken-nuggets/index.html",
+  "dist/print/buffalo-wings/index.html",
+  "dist/print/chicken-caesar-salad/index.html"
+ ],
+ "fake_pattern_hits": [],
+ "sitemap_urls": 153,
+ "sitemap_print": 0,
+ "robots": "User-agent: *\nAllow: /\nSitemap: https://easychickenrecipes.us/sitemap-index.xml\n",
+ "protected": {
+  "/": true,
+  "/recipes/": true,
+  "/tuscan-chicken-and-orzo/": true,
+  "/recipe-category/oven-baked/": true,
+  "/recipe-difficulty/beginner/": true,
+  "/author/izabela/": true,
+  "/about-us/": true,
+  "/contact-us/": true,
+  "/terms-and-conditions/": true,
+  "/privacy-policy/": true
+ },
+ "dist_mb": 62.61,
+ "largest_dist": [
+  [
+   "dist/images/recipes/baked-honey-mustard-chicken-thighs-pin.webp",
+   377
+  ],
+  [
+   "dist/images/recipes/baked-chicken-thighs-pin.webp",
+   312
+  ],
+  [
+   "dist/images/recipes/sheet-pan-greek-chicken-chickpeas-pin.webp",
+   283
+  ],
+  [
+   "dist/images/recipes/tuscan-chicken-and-orzo-pin.webp",
+   281
+  ],
+  [
+   "dist/images/recipes/crockpot-chicken-fajitas-pin.webp",
+   268
+  ],
+  [
+   "dist/images/recipes/baked-honey-mustard-chicken-thighs-top.webp",
+   259
+  ],
+  [
+   "dist/images/recipes/grilled-chicken-breast-pin.webp",
+   258
+  ],
+  [
+   "dist/images/recipes/air-fryer-chicken-tenders-pin.webp",
+   247
+  ],
+  [
+   "dist/images/recipes/baked-honey-mustard-chicken-thighs-hero.webp",
+   245
+  ],
+  [
+   "dist/images/recipes/creamy-chicken-orzo-pin.webp",
+   241
+  ],
+  [
+   "dist/images/recipes/chicken-jambalaya-pin.webp",
+   232
+  ],
+  [
+   "dist/images/recipes/instant-pot-chicken-thighs-pin.webp",
+   231
+  ],
+  [
+   "dist/images/recipes/baked-chicken-thighs-top.webp",
+   230
+  ],
+  [
+   "dist/images/recipes/chicken-margherita-pizza-pin.webp",
+   225
+  ],
+  [
+   "dist/images/recipes/instant-pot-whole-chicken-lemon-herb-pin.webp",
+   223
+  ]
+ ]
+}
