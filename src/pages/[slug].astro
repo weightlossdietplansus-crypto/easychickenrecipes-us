@@ -16,7 +16,7 @@ const schema = [
  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":r.faq.map(f=>({"@type":"Question","name":f.q,"acceptedAnswer":{"@type":"Answer","text":f.a}}))}
 ];
 ---
-<Base title={`${r.title} | Easy Chicken Recipes`} description={r.metaDescription || r.description} ogImage={img(r,'top')} schema={schema}>
+<Base title={r.seoTitle || `${r.title} | Easy Chicken Recipes`} description={r.metaDescription || r.description} ogImage={img(r,'top')} schema={schema}>
 <div class="wrap recipe-head">
 <p class="crumbs"><a href="/">Home</a> &nbsp;›&nbsp; <a href="/recipes/">Chicken Recipes</a> &nbsp;›&nbsp; <a href={crumbUrl}>{crumbCat}</a> &nbsp;›&nbsp; {r.title}</p>
 <div class="recipe-layout"><div class="recipe-main">
