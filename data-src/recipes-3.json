@@ -1,0 +1,3158 @@
+[
+ {
+  "slug": "creamy-cilantro-lime-chicken",
+  "title": "Creamy Cilantro Lime Chicken",
+  "description": "Golden chicken simmered in a tangy cilantro lime cream sauce that comes together in one skillet. It is bright, rich, and perfect spooned over rice.",
+  "intro": "Some weeknights call for something a little brighter than the usual chicken dinner, and this skillet checks that box without making a big production of it. The lime wakes everything up while the cream keeps the sauce silky and comforting.\n\nYou will sear the chicken first so it gets those nice golden edges, then let it finish right in the sauce. Serve it over rice, cauliflower rice, or warm tortillas and do not forget extra cilantro on top.",
+  "course": "Dinners",
+  "method": "One Pot",
+  "methods": [
+   "One Pot",
+   "30 Minutes or Less"
+  ],
+  "type": "Skillet",
+  "cut": "Breast",
+  "cuisine": "Mexican",
+  "difficulty": "Beginner",
+  "prep": 10,
+  "cook": 20,
+  "servings": 4,
+  "equipment": [
+   "Large 12-inch skillet",
+   "Tongs",
+   "Citrus juicer"
+  ],
+  "ingredientGroups": [
+   {
+    "name": "For the Chicken",
+    "items": [
+     {
+      "qty": 1.5,
+      "unit": "lb",
+      "name": "boneless skinless chicken breasts"
+     },
+     {
+      "qty": 1,
+      "unit": "tbsp",
+      "name": "olive oil"
+     },
+     {
+      "qty": 1,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "black pepper"
+     }
+    ]
+   },
+   {
+    "name": "For the Sauce",
+    "items": [
+     {
+      "qty": 3,
+      "unit": "cloves",
+      "name": "garlic, minced"
+     },
+     {
+      "qty": 1,
+      "unit": "cup",
+      "name": "heavy cream"
+     },
+     {
+      "qty": 2,
+      "unit": "tbsp",
+      "name": "fresh lime juice"
+     },
+     {
+      "qty": 0.5,
+      "unit": "cup",
+      "name": "chopped fresh cilantro"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "text": "Pat the chicken dry and season both sides with the salt and pepper. If the breasts are thick, slice them in half horizontally so they cook evenly.",
+    "uses": [
+     "1.5 lb chicken breasts",
+     "1 tsp kosher salt",
+     "0.5 tsp black pepper"
+    ],
+    "tip": "Dry chicken browns much better than damp chicken."
+   },
+   {
+    "text": "Heat the olive oil in a large skillet over medium-high heat. Add the chicken and cook for 5 to 6 minutes per side until golden and the internal temperature reaches 165°F.",
+    "uses": [
+     "1 tbsp olive oil"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Move the chicken to a plate. Lower the heat to medium, add the garlic to the same skillet, and stir for 30 seconds until fragrant.",
+    "uses": [
+     "3 cloves garlic"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Pour in the heavy cream and lime juice, scraping up the browned bits from the bottom. Simmer gently for 3 to 4 minutes until the sauce thickens a bit.",
+    "uses": [
+     "1 cup heavy cream",
+     "2 tbsp lime juice"
+    ],
+    "tip": "Keep it at a gentle simmer so the cream stays smooth."
+   },
+   {
+    "text": "Stir in most of the cilantro, return the chicken and any juices to the pan, and spoon sauce over the top. Simmer 2 minutes more.",
+    "uses": [
+     "0.5 cup cilantro"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Sprinkle with the remaining cilantro and serve warm with extra lime wedges if you like.",
+    "uses": [],
+    "tip": null
+   }
+  ],
+  "notes": "Chicken thighs work well here too and stay extra juicy. Add a pinch of red pepper flakes if your crew likes a little heat.",
+  "storage": "Refrigerate leftovers in an airtight container for up to 3 days. Rewarm gently on the stove over low heat with a splash of cream or water so the sauce loosens up.",
+  "faq": [
+   {
+    "q": "Can I use chicken thighs instead?",
+    "a": "Yes. Boneless skinless thighs need about 6 to 7 minutes per side and should reach 165°F inside."
+   },
+   {
+    "q": "What should I serve with it?",
+    "a": "Cilantro lime rice, roasted potatoes, or a simple green salad all work nicely."
+   },
+   {
+    "q": "Can I make the sauce lighter?",
+    "a": "Half and half works, though the sauce will be thinner. Simmer it a minute or two longer to help it thicken."
+   }
+  ],
+  "tags": [
+   "reader-favorite"
+  ],
+  "alt": "Sliced chicken breast in creamy cilantro lime sauce in a skillet",
+  "photo": "https://easychickenrecipes.com/wp-content/uploads/2025/11/creamy-cilantro-lime-chicken-recipe-9.jpg"
+ },
+ {
+  "slug": "sheet-pan-chicken-and-veggies-healthy",
+  "title": "Sheet Pan Chicken and Veggies",
+  "description": "Juicy chicken thighs roasted with potatoes, carrots, and broccoli on one pan for an easy, balanced dinner with almost no cleanup.",
+  "intro": "There is a special kind of relief that comes from a dinner that cooks on one pan. You chop, toss, slide it in the oven, and let the heat do the heavy lifting while you set the table.\n\nThe potatoes get crisp edges, the carrots turn sweet, and the chicken stays juicy under a simple seasoning blend. It is the kind of meal you can make on repeat and tweak with whatever vegetables are hanging out in your fridge.",
+  "course": "Dinners",
+  "method": "Sheet Pan",
+  "methods": [
+   "Sheet Pan",
+   "Oven Baked"
+  ],
+  "type": "Bake",
+  "cut": "Thighs",
+  "cuisine": "American",
+  "difficulty": "Beginner",
+  "prep": 15,
+  "cook": 35,
+  "servings": 4,
+  "equipment": [
+   "Large rimmed sheet pan",
+   "Parchment paper",
+   "Large mixing bowl"
+  ],
+  "ingredientGroups": [
+   {
+    "name": "For the Sheet Pan",
+    "items": [
+     {
+      "qty": 1.5,
+      "unit": "lb",
+      "name": "boneless skinless chicken thighs"
+     },
+     {
+      "qty": 1,
+      "unit": "lb",
+      "name": "baby potatoes, halved"
+     },
+     {
+      "qty": 3,
+      "unit": "medium",
+      "name": "carrots, cut into 1-inch pieces"
+     },
+     {
+      "qty": 3,
+      "unit": "cups",
+      "name": "broccoli florets"
+     },
+     {
+      "qty": 2,
+      "unit": "tbsp",
+      "name": "olive oil"
+     },
+     {
+      "qty": 2,
+      "unit": "tsp",
+      "name": "Italian seasoning"
+     },
+     {
+      "qty": 1,
+      "unit": "tsp",
+      "name": "kosher salt"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "text": "Heat the oven to 425°F and line a large rimmed sheet pan with parchment paper.",
+    "uses": [],
+    "tip": null
+   },
+   {
+    "text": "Add the potatoes and carrots to a large bowl with half the olive oil, half the Italian seasoning, and half the salt. Toss well and spread them on the pan.",
+    "uses": [
+     "1 lb baby potatoes",
+     "3 carrots",
+     "1 tbsp olive oil",
+     "1 tsp Italian seasoning",
+     "0.5 tsp kosher salt"
+    ],
+    "tip": "Give everything a little breathing room so it roasts instead of steaming."
+   },
+   {
+    "text": "Roast the potatoes and carrots for 15 minutes while you season the chicken with the remaining oil, seasoning, and salt.",
+    "uses": [
+     "1.5 lb chicken thighs",
+     "1 tbsp olive oil",
+     "1 tsp Italian seasoning",
+     "0.5 tsp kosher salt"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Pull the pan out, add the chicken and broccoli, and return it to the oven for 18 to 20 minutes.",
+    "uses": [
+     "3 cups broccoli florets"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Check that the chicken reaches 165°F inside and the potatoes are tender when pierced with a fork. Rest 5 minutes before serving.",
+    "uses": [],
+    "tip": null
+   }
+  ],
+  "notes": "Swap in sweet potatoes, zucchini, or green beans depending on the season. Just keep the pieces about the same size so they finish together.",
+  "storage": "Store leftovers in the fridge for up to 3 days. Reheat on a sheet pan at 375°F for about 10 minutes to bring back some crispness.",
+  "faq": [
+   {
+    "q": "Can I use chicken breasts?",
+    "a": "Yes, but they cook faster. Add them with the broccoli and check early so they do not dry out, pulling them at 165°F."
+   },
+   {
+    "q": "Why roast the potatoes first?",
+    "a": "Potatoes and carrots need a head start. That extra time keeps them from being underdone when the chicken is ready."
+   },
+   {
+    "q": "Can I prep this ahead?",
+    "a": "You can chop the vegetables and season the chicken a few hours ahead. Keep them separate in the fridge until roasting time."
+   }
+  ],
+  "tags": [
+   "most-popular"
+  ],
+  "alt": "Sheet pan with roasted chicken thighs potatoes carrots and broccoli",
+  "photo": "https://easychickenrecipes.com/wp-content/uploads/2022/07/Sheet-Pan-Chicken-and-Veggies-Healthy-cover.jpg"
+ },
+ {
+  "slug": "chicken-katsu",
+  "title": "Crispy Chicken Katsu",
+  "description": "Panko crusted chicken cutlets fried until deeply golden and crisp, ready to slice and serve with rice and a tangy sauce.",
+  "intro": "Chicken katsu is proof that a short ingredient list can still deliver a seriously satisfying crunch. The panko coating fries up light and shattery, while the chicken inside stays tender.\n\nSet up a simple breading station, keep one hand dry, and you will be through the batch in no time. Slice it over steamed rice with shredded cabbage on the side for that classic plate lunch feel at home.",
+  "course": "Dinners",
+  "method": "Fried",
+  "methods": [
+   "Fried"
+  ],
+  "type": "Main Dish",
+  "cut": "Breast",
+  "cuisine": "Japanese",
+  "difficulty": "Intermediate",
+  "prep": 15,
+  "cook": 12,
+  "servings": 4,
+  "equipment": [
+   "Large heavy skillet",
+   "Three shallow dishes",
+   "Wire rack",
+   "Tongs"
+  ],
+  "ingredientGroups": [
+   {
+    "name": "For the Chicken",
+    "items": [
+     {
+      "qty": 1.5,
+      "unit": "lb",
+      "name": "boneless skinless chicken breasts"
+     },
+     {
+      "qty": 1,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "black pepper"
+     }
+    ]
+   },
+   {
+    "name": "For Breading and Frying",
+    "items": [
+     {
+      "qty": 0.5,
+      "unit": "cup",
+      "name": "all-purpose flour"
+     },
+     {
+      "qty": 2,
+      "unit": "large",
+      "name": "eggs, beaten"
+     },
+     {
+      "qty": 1.5,
+      "unit": "cups",
+      "name": "panko breadcrumbs"
+     },
+     {
+      "qty": 0.5,
+      "unit": "cup",
+      "name": "neutral oil for frying"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "text": "Slice each chicken breast in half horizontally and pound gently to an even 0.5 inch thickness. Season with salt and pepper.",
+    "uses": [
+     "1.5 lb chicken breasts",
+     "1 tsp kosher salt",
+     "0.5 tsp black pepper"
+    ],
+    "tip": "Even thickness means every piece finishes at the same time."
+   },
+   {
+    "text": "Set out three shallow dishes with the flour, beaten eggs, and panko. Coat each cutlet in flour, dip in egg, then press firmly into the panko on both sides.",
+    "uses": [
+     "0.5 cup flour",
+     "2 eggs",
+     "1.5 cups panko"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Heat the oil in a large heavy skillet over medium-high heat until it shimmers, about 350°F if you use a thermometer.",
+    "uses": [
+     "0.5 cup oil"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Fry the cutlets in batches for 3 to 4 minutes per side until deep golden and the chicken reaches 165°F inside.",
+    "uses": [],
+    "tip": "Do not crowd the pan or the coating will steam instead of crisp."
+   },
+   {
+    "text": "Drain on a wire rack for a few minutes, then slice into strips and serve right away.",
+    "uses": [],
+    "tip": null
+   }
+  ],
+  "notes": "A quick sauce of ketchup, Worcestershire sauce, and a little sugar makes a fine stand-in for bottled tonkatsu sauce. Leftovers make a great sandwich the next day.",
+  "storage": "Best eaten fresh. Refrigerate leftovers up to 2 days and re-crisp in a 400°F oven or air fryer for 5 to 6 minutes.",
+  "faq": [
+   {
+    "q": "Can I bake chicken katsu instead?",
+    "a": "Yes. Bake on a rack at 425°F for 18 to 20 minutes, flipping once, until it reaches 165°F. It will be a bit less crisp than fried."
+   },
+   {
+    "q": "What is panko?",
+    "a": "Panko is a Japanese breadcrumb with larger, flakier pieces. It fries up lighter and crunchier than regular breadcrumbs."
+   },
+   {
+    "q": "Can I use chicken thighs?",
+    "a": "Boneless thighs work and stay juicy. Pound them a little flatter and add a minute per side if needed."
+   }
+  ],
+  "tags": [
+   "reader-favorite"
+  ],
+  "alt": "Sliced crispy panko chicken katsu served over rice",
+  "photo": "https://easychickenrecipes.com/wp-content/uploads/2022/04/Featured-Chicken-Katsu-1.jpg"
+ },
+ {
+  "slug": "buffalo-chicken-mac-and-cheese",
+  "title": "Buffalo Chicken Mac and Cheese",
+  "description": "Creamy mac and cheese loaded with shredded chicken and buffalo sauce, finished with a golden cheesy top. Game day comfort in a baking dish.",
+  "intro": "If buffalo wings and mac and cheese had a weeknight baby, this would be it. You get the tangy heat you crave wrapped up in a creamy, cheesy pasta that feeds a crowd without much fuss.\n\nUse leftover or rotisserie chicken to keep things moving, and taste the sauce before baking so the heat lands right where your people like it. A drizzle of ranch on top never hurt anybody.",
+  "course": "Dinners",
+  "method": "Oven Baked",
+  "methods": [
+   "Oven Baked"
+  ],
+  "type": "Pasta",
+  "cut": "Breast",
+  "cuisine": "American",
+  "difficulty": "Beginner",
+  "prep": 15,
+  "cook": 25,
+  "servings": 6,
+  "equipment": [
+   "Large pot",
+   "9x13-inch baking dish",
+   "Whisk"
+  ],
+  "ingredientGroups": [
+   {
+    "name": "For the Pasta",
+    "items": [
+     {
+      "qty": 12,
+      "unit": "oz",
+      "name": "elbow macaroni"
+     },
+     {
+      "qty": 2,
+      "unit": "cups",
+      "name": "shredded cooked chicken"
+     },
+     {
+      "qty": 0.5,
+      "unit": "cup",
+      "name": "buffalo wing sauce"
+     }
+    ]
+   },
+   {
+    "name": "For the Cheese Sauce",
+    "items": [
+     {
+      "qty": 3,
+      "unit": "tbsp",
+      "name": "butter"
+     },
+     {
+      "qty": 3,
+      "unit": "tbsp",
+      "name": "all-purpose flour"
+     },
+     {
+      "qty": 2.5,
+      "unit": "cups",
+      "name": "whole milk"
+     },
+     {
+      "qty": 2,
+      "unit": "cups",
+      "name": "shredded sharp cheddar cheese"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "garlic powder"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "text": "Heat the oven to 375°F. Cook the macaroni in salted water until just shy of tender, then drain.",
+    "uses": [
+     "12 oz elbow macaroni"
+    ],
+    "tip": "Slightly firm pasta holds up better in the oven."
+   },
+   {
+    "text": "Melt the butter in the same pot over medium heat, whisk in the flour, and cook for 1 minute. Slowly whisk in the milk and simmer until it thickens enough to coat a spoon.",
+    "uses": [
+     "3 tbsp butter",
+     "3 tbsp flour",
+     "2.5 cups milk"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Take the pot off the heat and stir in most of the cheddar and the garlic powder until melted and smooth.",
+    "uses": [
+     "1.5 cups cheddar",
+     "0.5 tsp garlic powder"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Fold in the pasta, shredded chicken, and buffalo sauce. Taste and add more sauce if you want extra kick.",
+    "uses": [
+     "2 cups shredded chicken",
+     "0.5 cup buffalo sauce"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Spread into a greased 9x13-inch baking dish, top with the remaining cheddar, and bake for 18 to 20 minutes until bubbly.",
+    "uses": [
+     "0.5 cup cheddar"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Rest 5 minutes before scooping. Serve with ranch or blue cheese dressing on the side.",
+    "uses": [],
+    "tip": null
+   }
+  ],
+  "notes": "Pepper jack swapped for half the cheddar adds another layer of heat. Celery sticks on the side keep that wing night feeling going.",
+  "storage": "Refrigerate up to 3 days. Reheat covered at 350°F with a splash of milk stirred in to keep it creamy.",
+  "faq": [
+   {
+    "q": "How spicy is this?",
+    "a": "It lands at a friendly medium. Use less buffalo sauce for mild or add a few dashes of hot sauce for more fire."
+   },
+   {
+    "q": "Can I use rotisserie chicken?",
+    "a": "Absolutely. It is the fastest route and the flavor works great here."
+   },
+   {
+    "q": "Can I make it ahead?",
+    "a": "Assemble it a day ahead, cover, and refrigerate. Add about 10 extra minutes of bake time since it starts cold."
+   }
+  ],
+  "tags": [
+   "game-day",
+   "most-popular"
+  ],
+  "alt": "Baking dish of buffalo chicken mac and cheese with melted cheddar",
+  "photo": "https://easychickenrecipes.com/wp-content/uploads/2025/01/buffalo-chicken-macaroni-and-cheese-1-12.jpg"
+ },
+ {
+  "slug": "crockpot-lemon-chicken",
+  "title": "Crockpot Lemon Chicken",
+  "description": "Tender slow cooker chicken in a buttery lemon garlic sauce that practically makes itself. Just add rice or potatoes to soak up every drop.",
+  "intro": "This is the kind of recipe you toss together in the morning and feel smug about all day. The slow cooker turns simple ingredients into chicken so tender it nearly falls apart when you look at it.\n\nThe lemon keeps the sauce bright instead of heavy, and the butter rounds it all out. Spoon it over rice, mashed potatoes, or buttered noodles and call dinner done.",
+  "course": "Dinners",
+  "method": "Slow Cooker",
+  "methods": [
+   "Slow Cooker"
+  ],
+  "type": "Main Dish",
+  "cut": "Thighs",
+  "cuisine": "American",
+  "difficulty": "Beginner",
+  "prep": 10,
+  "cook": 240,
+  "servings": 4,
+  "equipment": [
+   "6-quart slow cooker",
+   "Small bowl"
+  ],
+  "ingredientGroups": [
+   {
+    "name": "For the Slow Cooker",
+    "items": [
+     {
+      "qty": 2,
+      "unit": "lb",
+      "name": "boneless skinless chicken thighs"
+     },
+     {
+      "qty": 0.5,
+      "unit": "cup",
+      "name": "chicken broth"
+     },
+     {
+      "qty": 4,
+      "unit": "tbsp",
+      "name": "butter, melted"
+     },
+     {
+      "qty": 3,
+      "unit": "tbsp",
+      "name": "fresh lemon juice"
+     },
+     {
+      "qty": 3,
+      "unit": "cloves",
+      "name": "garlic, minced"
+     },
+     {
+      "qty": 1,
+      "unit": "tsp",
+      "name": "Italian seasoning"
+     },
+     {
+      "qty": 1,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "black pepper"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "text": "Place the chicken thighs in the bottom of a 6-quart slow cooker in a mostly even layer.",
+    "uses": [
+     "2 lb chicken thighs"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Whisk the broth, melted butter, lemon juice, garlic, Italian seasoning, salt, and pepper in a small bowl.",
+    "uses": [
+     "0.5 cup chicken broth",
+     "4 tbsp butter",
+     "3 tbsp lemon juice",
+     "3 cloves garlic",
+     "1 tsp Italian seasoning",
+     "1 tsp kosher salt",
+     "0.5 tsp black pepper"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Pour the mixture over the chicken, cover, and cook on low for 4 to 5 hours or on high for 2 to 3 hours.",
+    "uses": [],
+    "tip": "Low and slow gives you the most tender result."
+   },
+   {
+    "text": "Check that the chicken reaches at least 165°F and pulls apart easily with a fork.",
+    "uses": [],
+    "tip": null
+   },
+   {
+    "text": "Spoon the sauce over the chicken and serve with lemon slices and chopped parsley if you have them.",
+    "uses": [],
+    "tip": null
+   }
+  ],
+  "notes": "For a thicker sauce, whisk 1 tablespoon of cornstarch with 1 tablespoon of cold water and stir it in during the last 20 minutes.",
+  "storage": "Refrigerate leftovers in their sauce for up to 3 days, or freeze for up to 2 months. Thaw overnight in the fridge before reheating.",
+  "faq": [
+   {
+    "q": "Can I use chicken breasts?",
+    "a": "Yes, but check them earlier. Breasts can dry out, so start checking at 3 hours on low and pull them at 165°F."
+   },
+   {
+    "q": "Can I add vegetables?",
+    "a": "Baby potatoes or carrot chunks can go in at the start. Add green beans in the last 30 minutes so they stay bright."
+   },
+   {
+    "q": "Why is my sauce thin?",
+    "a": "Slow cookers trap moisture, so a thinner sauce is normal. The cornstarch trick in the notes fixes it fast."
+   }
+  ],
+  "tags": [
+   "reader-favorite"
+  ],
+  "alt": "Slow cooker lemon chicken thighs in buttery garlic sauce",
+  "photo": "https://easychickenrecipes.com/wp-content/uploads/2026/02/crockpot-lemon-chicken-recipe-1-2-square.jpg"
+ },
+ {
+  "slug": "chicken-caesar-pasta-salad",
+  "title": "Chicken Caesar Pasta Salad",
+  "description": "All the flavors of a Caesar salad tossed with pasta, juicy chicken, and crunchy croutons. It travels well and disappears fast at potlucks.",
+  "intro": "Caesar salad already has a loyal fan club, so folding it into a pasta salad just makes it more of a meal. Every bite gets a little crunch, a little tang, and plenty of parmesan.\n\nIt is a smart one to make ahead for lunches or cookouts since the flavors settle in as it chills. Just hold the croutons until serving so they keep their snap.",
+  "course": "Lunch",
+  "method": "30 Minutes or Less",
+  "methods": [
+   "30 Minutes or Less"
+  ],
+  "type": "Salads",
+  "cut": "Breast",
+  "cuisine": "American",
+  "difficulty": "Beginner",
+  "prep": 15,
+  "cook": 10,
+  "servings": 6,
+  "equipment": [
+   "Large pot",
+   "Large mixing bowl",
+   "Colander"
+  ],
+  "ingredientGroups": [
+   {
+    "name": "For the Salad",
+    "items": [
+     {
+      "qty": 12,
+      "unit": "oz",
+      "name": "rotini pasta"
+     },
+     {
+      "qty": 2,
+      "unit": "cups",
+      "name": "chopped cooked chicken"
+     },
+     {
+      "qty": 4,
+      "unit": "cups",
+      "name": "chopped romaine lettuce"
+     },
+     {
+      "qty": 1,
+      "unit": "cup",
+      "name": "halved cherry tomatoes"
+     },
+     {
+      "qty": 0.75,
+      "unit": "cup",
+      "name": "Caesar dressing"
+     },
+     {
+      "qty": 0.5,
+      "unit": "cup",
+      "name": "shredded parmesan cheese"
+     },
+     {
+      "qty": 1,
+      "unit": "cup",
+      "name": "croutons"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "text": "Cook the rotini in salted water according to the package directions until tender. Drain and rinse under cold water to stop the cooking.",
+    "uses": [
+     "12 oz rotini pasta"
+    ],
+    "tip": "Rinsing keeps the pasta from clumping in a cold salad."
+   },
+   {
+    "text": "Add the cooled pasta to a large bowl with the chicken, romaine, and cherry tomatoes.",
+    "uses": [
+     "2 cups chopped chicken",
+     "4 cups romaine",
+     "1 cup cherry tomatoes"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Pour the Caesar dressing over everything and toss until well coated.",
+    "uses": [
+     "0.75 cup Caesar dressing"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Fold in the parmesan, saving a little for the top.",
+    "uses": [
+     "0.5 cup parmesan"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Chill for at least 30 minutes if you have time, then add the croutons right before serving so they stay crunchy.",
+    "uses": [
+     "1 cup croutons"
+    ],
+    "tip": null
+   }
+  ],
+  "notes": "Grilled chicken adds a nice smoky note, but rotisserie chicken keeps it weeknight easy. A squeeze of lemon over the top brightens the whole bowl.",
+  "storage": "Refrigerate up to 2 days without the croutons. The lettuce softens over time, so it is best the day it is made.",
+  "faq": [
+   {
+    "q": "Can I make this ahead for a party?",
+    "a": "Yes. Toss everything except the romaine and croutons, then fold those in just before serving."
+   },
+   {
+    "q": "What pasta shape works best?",
+    "a": "Rotini and bow ties both grab dressing well. Penne is a fine backup."
+   },
+   {
+    "q": "Can I add bacon?",
+    "a": "Crumbled bacon is a great addition. Stir in about half a cup for a smoky twist."
+   }
+  ],
+  "tags": [
+   "seasonal"
+  ],
+  "alt": "Bowl of chicken Caesar pasta salad with romaine and parmesan",
+  "photo": "https://easychickenrecipes.com/wp-content/uploads/2023/03/Chicken-Caesar-pasta-1.jpg"
+ },
+ {
+  "slug": "baked-honey-mustard-chicken-thighs",
+  "title": "Baked Honey Mustard Chicken Thighs",
+  "description": "Sweet and tangy honey mustard glazed chicken thighs baked until caramelized at the edges. Six ingredients and big payoff.",
+  "intro": "Honey mustard is one of those sauces that feels like it should take more effort than it does. Whisk two pantry staples together and you have a glaze that turns plain chicken thighs into something folks ask about.\n\nBaking them at a fairly high heat helps the glaze set and catch those sticky, caramelized edges. Pair them with roasted potatoes or a simple slaw and dinner is handled.",
+  "course": "Dinners",
+  "method": "Oven Baked",
+  "methods": [
+   "Oven Baked"
+  ],
+  "type": "Bake",
+  "cut": "Thighs",
+  "cuisine": "American",
+  "difficulty": "Beginner",
+  "prep": 10,
+  "cook": 35,
+  "servings": 4,
+  "equipment": [
+   "9x13-inch baking dish",
+   "Small bowl",
+   "Whisk"
+  ],
+  "ingredientGroups": [
+   {
+    "name": "For the Chicken",
+    "items": [
+     {
+      "qty": 2,
+      "unit": "lb",
+      "name": "bone-in skin-on chicken thighs"
+     },
+     {
+      "qty": 1,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "black pepper"
+     }
+    ]
+   },
+   {
+    "name": "For the Glaze",
+    "items": [
+     {
+      "qty": 0.33,
+      "unit": "cup",
+      "name": "honey"
+     },
+     {
+      "qty": 0.25,
+      "unit": "cup",
+      "name": "Dijon mustard"
+     },
+     {
+      "qty": 2,
+      "unit": "cloves",
+      "name": "garlic, minced"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "text": "Heat the oven to 400°F. Pat the chicken thighs dry and season with salt and pepper.",
+    "uses": [
+     "2 lb chicken thighs",
+     "1 tsp kosher salt",
+     "0.5 tsp black pepper"
+    ],
+    "tip": "Dry skin crisps and browns far better."
+   },
+   {
+    "text": "Whisk the honey, Dijon mustard, and garlic together in a small bowl.",
+    "uses": [
+     "0.33 cup honey",
+     "0.25 cup Dijon mustard",
+     "2 cloves garlic"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Arrange the thighs skin side up in a baking dish and spoon about two thirds of the glaze over them.",
+    "uses": [],
+    "tip": null
+   },
+   {
+    "text": "Bake for 25 minutes, then brush with the remaining glaze and bake 10 to 12 minutes more.",
+    "uses": [],
+    "tip": "Adding the last of the glaze late keeps it from scorching."
+   },
+   {
+    "text": "Confirm the chicken reaches 165°F near the bone, rest 5 minutes, and spoon pan juices over the top before serving.",
+    "uses": [],
+    "tip": null
+   }
+  ],
+  "notes": "Boneless thighs work too and finish about 10 minutes sooner. A spoonful of whole grain mustard in the glaze adds nice texture.",
+  "storage": "Refrigerate up to 3 days. Reheat in a 350°F oven for 12 to 15 minutes until warmed through.",
+  "faq": [
+   {
+    "q": "Can I use yellow mustard?",
+    "a": "Yes, though the flavor will be milder and a bit more tangy than Dijon."
+   },
+   {
+    "q": "How do I keep the glaze from burning?",
+    "a": "Bake at 400°F rather than higher, and save part of the glaze for the last stretch of cooking."
+   },
+   {
+    "q": "What sides go well?",
+    "a": "Roasted sweet potatoes, green beans, or a crunchy coleslaw all balance the sweet glaze."
+   }
+  ],
+  "tags": [
+   "reader-favorite",
+   "pinned"
+  ],
+  "alt": "Baked honey mustard chicken thighs with caramelized glaze",
+  "photo": "https://easychickenrecipes.com/wp-content/uploads/2020/11/baked-honey-mustard-chicken-thighs-recipe-1-7.jpg"
+ },
+ {
+  "slug": "chicken-jambalaya",
+  "title": "Chicken Jambalaya",
+  "description": "A hearty one pot jambalaya with chicken, smoky sausage, rice, and the classic trio of onion, bell pepper, and celery in a spiced tomato broth.",
+  "intro": "Jambalaya is comfort food with a little swagger. It fills the kitchen with the smell of smoked sausage and spices, and everything cooks together so the rice soaks up all that flavor.\n\nDo not rush the first step of browning the sausage and chicken. Those browned bits on the bottom of the pot are where a lot of the depth comes from, and the vegetables will help lift them right up.",
+  "course": "Dinners",
+  "method": "One Pot",
+  "methods": [
+   "One Pot"
+  ],
+  "type": "Main Dish",
+  "cut": "Thighs",
+  "cuisine": "Cajun",
+  "difficulty": "Intermediate",
+  "prep": 15,
+  "cook": 40,
+  "servings": 6,
+  "equipment": [
+   "Large Dutch oven",
+   "Wooden spoon"
+  ],
+  "ingredientGroups": [
+   {
+    "name": "For the Jambalaya",
+    "items": [
+     {
+      "qty": 1.5,
+      "unit": "lb",
+      "name": "boneless skinless chicken thighs, cut into chunks"
+     },
+     {
+      "qty": 12,
+      "unit": "oz",
+      "name": "smoked andouille sausage, sliced"
+     },
+     {
+      "qty": 1,
+      "unit": "medium",
+      "name": "yellow onion, diced"
+     },
+     {
+      "qty": 1,
+      "unit": "medium",
+      "name": "green bell pepper, diced"
+     },
+     {
+      "qty": 2,
+      "unit": "stalks",
+      "name": "celery, diced"
+     },
+     {
+      "qty": 3,
+      "unit": "cloves",
+      "name": "garlic, minced"
+     },
+     {
+      "qty": 1.5,
+      "unit": "cups",
+      "name": "long grain white rice"
+     },
+     {
+      "qty": 14.5,
+      "unit": "oz",
+      "name": "canned diced tomatoes"
+     },
+     {
+      "qty": 3,
+      "unit": "cups",
+      "name": "chicken broth"
+     },
+     {
+      "qty": 2,
+      "unit": "tsp",
+      "name": "Cajun seasoning"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "text": "Heat a large Dutch oven over medium-high heat and brown the sausage slices for about 4 minutes. Scoop them out, leaving the drippings behind.",
+    "uses": [
+     "12 oz andouille sausage"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Season the chicken chunks with half the Cajun seasoning and brown them in the drippings for 5 to 6 minutes. Set aside with the sausage.",
+    "uses": [
+     "1.5 lb chicken thighs",
+     "1 tsp Cajun seasoning"
+    ],
+    "tip": "Work in batches if needed so the chicken browns instead of steaming."
+   },
+   {
+    "text": "Add the onion, bell pepper, and celery to the pot and cook for 5 minutes, scraping the bottom as they soften. Stir in the garlic for 30 seconds.",
+    "uses": [
+     "1 onion",
+     "1 bell pepper",
+     "2 stalks celery",
+     "3 cloves garlic"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Stir in the rice, diced tomatoes with their juices, chicken broth, and remaining Cajun seasoning. Return the chicken and sausage to the pot.",
+    "uses": [
+     "1.5 cups rice",
+     "14.5 oz diced tomatoes",
+     "3 cups chicken broth",
+     "1 tsp Cajun seasoning"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Bring to a boil, cover, and simmer on low for 20 to 22 minutes until the rice is tender and the chicken reaches 165°F.",
+    "uses": [],
+    "tip": null
+   },
+   {
+    "text": "Rest off the heat for 5 minutes, fluff with a fork, and serve with sliced green onions if you like.",
+    "uses": [],
+    "tip": null
+   }
+  ],
+  "notes": "Taste your Cajun seasoning before adding extra salt since blends vary a lot. Shrimp can join in the last 5 minutes if you want to dress it up.",
+  "storage": "Refrigerate up to 3 days. Reheat with a splash of broth on the stove so the rice does not dry out.",
+  "faq": [
+   {
+    "q": "Can I use brown rice?",
+    "a": "Brown rice needs more liquid and about 40 minutes of simmering, so white rice is the easier choice here."
+   },
+   {
+    "q": "How spicy is jambalaya?",
+    "a": "That depends on your seasoning and sausage. Start with the amount listed and add hot sauce at the table."
+   },
+   {
+    "q": "Can I freeze leftovers?",
+    "a": "Yes, up to 2 months. The rice softens a little after thawing but the flavor holds up well."
+   }
+  ],
+  "tags": [
+   "reader-favorite"
+  ],
+  "alt": "Dutch oven of chicken jambalaya with sausage peppers and rice",
+  "photo": "https://easychickenrecipes.com/wp-content/uploads/2020/02/chicken-jambalaya-recipe-4-of-5.jpg"
+ },
+ {
+  "slug": "instant-pot-chicken-fajitas",
+  "title": "Instant Pot Chicken Fajitas",
+  "description": "Tender seasoned chicken with peppers and onions cooked fast in the Instant Pot, ready to pile into warm tortillas with your favorite toppings.",
+  "intro": "Fajita night usually means a hot skillet and a fair amount of splatter. The Instant Pot version skips the mess and still gives you juicy, well seasoned chicken with sweet peppers and onions.\n\nThe trick is a short pressure cook and a quick release so the vegetables keep a little bite. Set out tortillas and toppings and let everyone build their own.",
+  "course": "Dinners",
+  "method": "Instant Pot",
+  "methods": [
+   "Instant Pot",
+   "30 Minutes or Less"
+  ],
+  "type": "Tacos",
+  "cut": "Breast",
+  "cuisine": "Tex-Mex",
+  "difficulty": "Beginner",
+  "prep": 10,
+  "cook": 15,
+  "servings": 4,
+  "equipment": [
+   "6-quart Instant Pot",
+   "Tongs"
+  ],
+  "ingredientGroups": [
+   {
+    "name": "For the Fajitas",
+    "items": [
+     {
+      "qty": 1.5,
+      "unit": "lb",
+      "name": "boneless skinless chicken breasts"
+     },
+     {
+      "qty": 2,
+      "unit": "medium",
+      "name": "bell peppers, sliced"
+     },
+     {
+      "qty": 1,
+      "unit": "large",
+      "name": "yellow onion, sliced"
+     },
+     {
+      "qty": 2,
+      "unit": "tbsp",
+      "name": "fajita seasoning"
+     },
+     {
+      "qty": 0.5,
+      "unit": "cup",
+      "name": "salsa"
+     },
+     {
+      "qty": 8,
+      "unit": "small",
+      "name": "flour tortillas"
+     },
+     {
+      "qty": 1,
+      "unit": "medium",
+      "name": "lime, cut into wedges"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "text": "Place the chicken breasts in the Instant Pot and sprinkle with the fajita seasoning on both sides.",
+    "uses": [
+     "1.5 lb chicken breasts",
+     "2 tbsp fajita seasoning"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Scatter the bell peppers and onion over the chicken and spoon the salsa on top. Do not stir.",
+    "uses": [
+     "2 bell peppers",
+     "1 onion",
+     "0.5 cup salsa"
+    ],
+    "tip": "Layering keeps the vegetables from turning to mush."
+   },
+   {
+    "text": "Seal the lid and cook on high pressure for 8 minutes, then quick release the pressure.",
+    "uses": [],
+    "tip": null
+   },
+   {
+    "text": "Check that the chicken reaches 165°F, then slice or shred it and toss it back through the peppers, onions, and juices.",
+    "uses": [],
+    "tip": null
+   },
+   {
+    "text": "Warm the tortillas, fill them with the chicken mixture, and serve with lime wedges and your favorite toppings.",
+    "uses": [
+     "8 flour tortillas",
+     "1 lime"
+    ],
+    "tip": null
+   }
+  ],
+  "notes": "Chicken thighs work beautifully and forgive an extra minute of cooking. Leftovers are great over rice bowls the next day.",
+  "storage": "Refrigerate the filling up to 3 days. Reheat in a skillet over medium heat until steaming.",
+  "faq": [
+   {
+    "q": "Why did my peppers get too soft?",
+    "a": "They may have sat during a natural release. A quick release right at the end keeps them firmer."
+   },
+   {
+    "q": "Can I use frozen chicken?",
+    "a": "Yes. Add 4 minutes to the pressure time and confirm the center reaches 165°F."
+   },
+   {
+    "q": "What toppings do you suggest?",
+    "a": "Sour cream, shredded cheese, guacamole, and extra salsa are all classic choices."
+   }
+  ],
+  "tags": [
+   "most-popular"
+  ],
+  "alt": "Instant Pot chicken fajitas with peppers and onions in tortillas",
+  "photo": "https://easychickenrecipes.com/wp-content/uploads/2021/02/instant-pot-chicken-fajitas-recipe-4.jpg"
+ },
+ {
+  "slug": "garlic-butter-chicken-bites",
+  "title": "Garlic Butter Chicken Bites",
+  "description": "Bite-size chicken pieces seared until golden and tossed in a simple garlic butter sauce. Five ingredients, one skillet, zero leftovers.",
+  "intro": "These little bites are the kind of thing you make as a side and then watch become the main event. The edges get golden in the hot pan and the garlic butter clings to every piece.\n\nThey are quick enough for a busy Tuesday and snackable enough for a party platter with toothpicks. Either way, make a little extra because they go fast.",
+  "course": "Dinners",
+  "method": "30 Minutes or Less",
+  "methods": [
+   "30 Minutes or Less",
+   "One Pot"
+  ],
+  "type": "Skillet",
+  "cut": "Breast",
+  "cuisine": "American",
+  "difficulty": "Beginner",
+  "prep": 10,
+  "cook": 10,
+  "servings": 4,
+  "equipment": [
+   "Large 12-inch skillet",
+   "Tongs"
+  ],
+  "ingredientGroups": [
+   {
+    "name": "For the Bites",
+    "items": [
+     {
+      "qty": 1.5,
+      "unit": "lb",
+      "name": "boneless skinless chicken breasts, cut into 1-inch pieces"
+     },
+     {
+      "qty": 1,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "black pepper"
+     },
+     {
+      "qty": 3,
+      "unit": "tbsp",
+      "name": "butter"
+     },
+     {
+      "qty": 4,
+      "unit": "cloves",
+      "name": "garlic, minced"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "text": "Pat the chicken pieces dry and toss them with the salt and pepper.",
+    "uses": [
+     "1.5 lb chicken breast pieces",
+     "1 tsp kosher salt",
+     "0.5 tsp black pepper"
+    ],
+    "tip": "Dry pieces sear instead of steam."
+   },
+   {
+    "text": "Melt 1 tablespoon of the butter in a large skillet over medium-high heat. Add the chicken in a single layer.",
+    "uses": [
+     "1 tbsp butter"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Cook without moving for 3 minutes so a golden crust forms, then stir and cook 3 to 4 minutes more until the chicken reaches 165°F.",
+    "uses": [],
+    "tip": null
+   },
+   {
+    "text": "Lower the heat, add the remaining butter and the garlic, and toss for 1 minute until fragrant and glossy.",
+    "uses": [
+     "2 tbsp butter",
+     "4 cloves garlic"
+    ],
+    "tip": "Garlic burns fast, so keep the heat gentle here."
+   },
+   {
+    "text": "Serve right away over rice, pasta, or mashed potatoes with the pan butter spooned over.",
+    "uses": [],
+    "tip": null
+   }
+  ],
+  "notes": "A squeeze of lemon or a sprinkle of parmesan at the end takes these in a fun direction. Thigh pieces work too and stay extra juicy.",
+  "storage": "Refrigerate up to 3 days. Rewarm in a skillet over medium-low heat with a small knob of butter.",
+  "faq": [
+   {
+    "q": "Can I use chicken thighs?",
+    "a": "Yes. Cut them into similar size pieces and cook until they reach 165°F."
+   },
+   {
+    "q": "How do I get a good sear?",
+    "a": "Use a hot pan, dry chicken, and resist stirring for the first few minutes."
+   },
+   {
+    "q": "What can I serve these with?",
+    "a": "Rice, buttered noodles, roasted vegetables, or a big salad all pair well."
+   }
+  ],
+  "tags": [
+   "most-popular",
+   "pinned"
+  ],
+  "alt": "Golden garlic butter chicken bites in a skillet",
+  "photo": "https://easychickenrecipes.com/wp-content/uploads/2025/11/garlic-butter-chicken-bites-1-8.jpg"
+ },
+ {
+  "slug": "chicken-divan",
+  "title": "Chicken Divan",
+  "description": "A cozy casserole of chicken and broccoli under a creamy cheddar sauce with a buttery crumb topping. Old school comfort that still earns its place.",
+  "intro": "Chicken divan has been showing up at family tables for generations, and one bite explains why. Tender chicken, broccoli, and a creamy cheese sauce under a crisp topping is hard to argue with.\n\nUsing cooked chicken keeps the assembly quick, so it is a smart way to use up leftovers. Serve it over rice or egg noodles to catch every bit of sauce.",
+  "course": "Dinners",
+  "method": "Oven Baked",
+  "methods": [
+   "Oven Baked"
+  ],
+  "type": "Casseroles",
+  "cut": "Breast",
+  "cuisine": "American",
+  "difficulty": "Beginner",
+  "prep": 15,
+  "cook": 30,
+  "servings": 6,
+  "equipment": [
+   "9x13-inch baking dish",
+   "Large bowl",
+   "Small saucepan"
+  ],
+  "ingredientGroups": [
+   {
+    "name": "For the Casserole",
+    "items": [
+     {
+      "qty": 3,
+      "unit": "cups",
+      "name": "chopped cooked chicken"
+     },
+     {
+      "qty": 4,
+      "unit": "cups",
+      "name": "broccoli florets"
+     },
+     {
+      "qty": 1,
+      "unit": "cup",
+      "name": "mayonnaise"
+     },
+     {
+      "qty": 0.5,
+      "unit": "cup",
+      "name": "sour cream"
+     },
+     {
+      "qty": 1,
+      "unit": "tbsp",
+      "name": "fresh lemon juice"
+     },
+     {
+      "qty": 1,
+      "unit": "tsp",
+      "name": "curry powder"
+     },
+     {
+      "qty": 1.5,
+      "unit": "cups",
+      "name": "shredded cheddar cheese"
+     },
+     {
+      "qty": 1,
+      "unit": "cup",
+      "name": "crushed buttery crackers"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "text": "Heat the oven to 350°F. Steam or blanch the broccoli for 2 minutes until bright green, then drain well.",
+    "uses": [
+     "4 cups broccoli florets"
+    ],
+    "tip": "Draining well keeps the casserole from getting watery."
+   },
+   {
+    "text": "Whisk the mayonnaise, sour cream, lemon juice, and curry powder in a large bowl.",
+    "uses": [
+     "1 cup mayonnaise",
+     "0.5 cup sour cream",
+     "1 tbsp lemon juice",
+     "1 tsp curry powder"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Fold the chicken and broccoli into the sauce until everything is coated.",
+    "uses": [
+     "3 cups chopped chicken"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Spread the mixture in a greased 9x13-inch baking dish and sprinkle the cheddar over the top.",
+    "uses": [
+     "1.5 cups cheddar"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Scatter the crushed crackers over the cheese and bake for 25 to 30 minutes until bubbly and golden.",
+    "uses": [
+     "1 cup crushed crackers"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Rest 5 minutes before serving so the sauce settles.",
+    "uses": [],
+    "tip": null
+   }
+  ],
+  "notes": "The small amount of curry powder is the classic divan touch. It adds warmth without making the dish taste like curry.",
+  "storage": "Refrigerate up to 3 days. Reheat covered at 350°F for about 20 minutes. The topping softens, so a few minutes uncovered at the end helps.",
+  "faq": [
+   {
+    "q": "Can I use frozen broccoli?",
+    "a": "Yes. Thaw it first and squeeze out extra moisture so the sauce stays creamy."
+   },
+   {
+    "q": "Can I make it ahead?",
+    "a": "Assemble it up to a day ahead without the cracker topping, then add the topping right before baking."
+   },
+   {
+    "q": "What chicken works best?",
+    "a": "Rotisserie chicken or leftover roasted chicken both work great."
+   }
+  ],
+  "tags": [
+   "reader-favorite"
+  ],
+  "alt": "Chicken divan casserole with broccoli cheddar and crumb topping",
+  "photo": "https://easychickenrecipes.com/wp-content/uploads/2022/09/Featured-chicken-divan-01.jpg"
+ },
+ {
+  "slug": "crockpot-chicken-tacos",
+  "title": "Crockpot Chicken Tacos",
+  "description": "Five ingredient slow cooker chicken that shreds into juicy taco filling with almost no effort. Taco Tuesday just got a lot easier.",
+  "intro": "Some recipes earn a permanent spot in the rotation because they ask almost nothing of you. This is one of those. Chicken, salsa, and seasoning go in the slow cooker and come out ready for tortillas.\n\nSet out a few toppings and let everyone build their own, and suddenly a regular weeknight feels a little festive. The leftovers are just as good in quesadillas or over nachos.",
+  "course": "Dinners",
+  "method": "Slow Cooker",
+  "methods": [
+   "Slow Cooker"
+  ],
+  "type": "Tacos",
+  "cut": "Breast",
+  "cuisine": "Mexican",
+  "difficulty": "Beginner",
+  "prep": 5,
+  "cook": 240,
+  "servings": 6,
+  "equipment": [
+   "6-quart slow cooker",
+   "Two forks"
+  ],
+  "ingredientGroups": [
+   {
+    "name": "For the Tacos",
+    "items": [
+     {
+      "qty": 2,
+      "unit": "lb",
+      "name": "boneless skinless chicken breasts"
+     },
+     {
+      "qty": 1,
+      "unit": "cup",
+      "name": "salsa"
+     },
+     {
+      "qty": 2,
+      "unit": "tbsp",
+      "name": "taco seasoning"
+     },
+     {
+      "qty": 12,
+      "unit": "small",
+      "name": "corn or flour tortillas"
+     },
+     {
+      "qty": 1,
+      "unit": "cup",
+      "name": "shredded Mexican blend cheese"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "text": "Place the chicken breasts in the slow cooker and sprinkle the taco seasoning over both sides.",
+    "uses": [
+     "2 lb chicken breasts",
+     "2 tbsp taco seasoning"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Pour the salsa over the top, cover, and cook on low for 4 to 5 hours or on high for 2 to 3 hours.",
+    "uses": [
+     "1 cup salsa"
+    ],
+    "tip": "Chicken thighs can go a little longer without drying out."
+   },
+   {
+    "text": "Check that the chicken reaches 165°F, then shred it right in the slow cooker with two forks.",
+    "uses": [],
+    "tip": null
+   },
+   {
+    "text": "Stir the shredded chicken through the juices and let it sit on warm for 10 minutes to soak up flavor.",
+    "uses": [],
+    "tip": null
+   },
+   {
+    "text": "Warm the tortillas, fill with chicken, and top with shredded cheese plus whatever else you like.",
+    "uses": [
+     "12 tortillas",
+     "1 cup shredded cheese"
+    ],
+    "tip": null
+   }
+  ],
+  "notes": "A jar of salsa verde makes a tangy green version. Add a drained can of black beans to the shredded chicken to stretch it further.",
+  "storage": "Refrigerate the filling up to 4 days or freeze up to 3 months. Reheat gently on the stove with a splash of water.",
+  "faq": [
+   {
+    "q": "Can I use chicken thighs?",
+    "a": "Yes, and they stay especially juicy. Cook until they shred easily and reach 165°F."
+   },
+   {
+    "q": "Is the filling spicy?",
+    "a": "It depends on your salsa and seasoning. Choose mild versions for kids and add hot sauce at the table."
+   },
+   {
+    "q": "What else can I make with leftovers?",
+    "a": "Quesadillas, burrito bowls, nachos, and enchiladas are all great uses."
+   }
+  ],
+  "tags": [
+   "most-popular",
+   "pinned"
+  ],
+  "alt": "Crockpot shredded chicken tacos with cheese in warm tortillas",
+  "photo": "https://easychickenrecipes.com/wp-content/uploads/2026/04/crockpot-chicken-tacos-square.jpg"
+ },
+ {
+  "slug": "lemon-pepper-wings",
+  "title": "Lemon Pepper Wings",
+  "description": "Crispy baked wings tossed in buttery lemon pepper seasoning with a fresh squeeze of lemon. Bright, peppery, and made for sharing.",
+  "intro": "Lemon pepper wings have a way of vanishing from the platter before you sit down. The seasoning is bright and punchy, and a little melted butter helps it cling to every crispy edge.\n\nBaking them on a rack at high heat gives you crisp skin without a pot of frying oil. Toss them while they are hot and serve with plenty of napkins.",
+  "course": "Appetizers",
+  "method": "Oven Baked",
+  "methods": [
+   "Oven Baked"
+  ],
+  "type": "Wings",
+  "cut": "Wings",
+  "cuisine": "American",
+  "difficulty": "Beginner",
+  "prep": 10,
+  "cook": 45,
+  "servings": 4,
+  "equipment": [
+   "Rimmed sheet pan",
+   "Wire rack",
+   "Large bowl"
+  ],
+  "ingredientGroups": [
+   {
+    "name": "For the Wings",
+    "items": [
+     {
+      "qty": 2,
+      "unit": "lb",
+      "name": "chicken wings, split at the joint"
+     },
+     {
+      "qty": 1,
+      "unit": "tbsp",
+      "name": "olive oil"
+     },
+     {
+      "qty": 2,
+      "unit": "tbsp",
+      "name": "lemon pepper seasoning"
+     },
+     {
+      "qty": 3,
+      "unit": "tbsp",
+      "name": "butter, melted"
+     },
+     {
+      "qty": 1,
+      "unit": "medium",
+      "name": "lemon, half juiced and half cut into wedges"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "text": "Heat the oven to 425°F and set a wire rack over a rimmed sheet pan.",
+    "uses": [],
+    "tip": null
+   },
+   {
+    "text": "Pat the wings very dry, then toss them with the olive oil and half the lemon pepper seasoning.",
+    "uses": [
+     "2 lb chicken wings",
+     "1 tbsp olive oil",
+     "1 tbsp lemon pepper seasoning"
+    ],
+    "tip": "Dry wings are the secret to crisp skin."
+   },
+   {
+    "text": "Arrange the wings on the rack with space between them and bake for 40 to 45 minutes, flipping halfway, until crisp and 165°F inside.",
+    "uses": [],
+    "tip": null
+   },
+   {
+    "text": "Whisk the melted butter, lemon juice, and remaining seasoning in a large bowl.",
+    "uses": [
+     "3 tbsp butter",
+     "juice of half a lemon",
+     "1 tbsp lemon pepper seasoning"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Toss the hot wings in the butter mixture until coated and serve with lemon wedges.",
+    "uses": [],
+    "tip": null
+   }
+  ],
+  "notes": "Check your seasoning blend for salt before adding more, since some brands run salty. A pinch of garlic powder in the toss is a nice touch.",
+  "storage": "Best fresh, but leftovers keep 3 days in the fridge. Re-crisp at 400°F for 8 to 10 minutes.",
+  "faq": [
+   {
+    "q": "Can I air fry these?",
+    "a": "Yes. Cook at 400°F for about 22 to 25 minutes, shaking the basket halfway, until crisp and 165°F."
+   },
+   {
+    "q": "Fresh lemon or bottled juice?",
+    "a": "Fresh lemon tastes brighter here and the wedges are nice for serving."
+   },
+   {
+    "q": "What dip goes with lemon pepper wings?",
+    "a": "Ranch cools the pepper nicely, though plenty of folks eat them plain."
+   }
+  ],
+  "tags": [
+   "game-day"
+  ],
+  "alt": "Crispy lemon pepper chicken wings with lemon wedges",
+  "photo": "https://easychickenrecipes.com/wp-content/uploads/2023/02/Lemon-Pepper-Wings-7.jpg"
+ },
+ {
+  "slug": "chicken-stroganoff",
+  "title": "Chicken Stroganoff",
+  "description": "Tender chicken and mushrooms in a creamy, tangy sauce served over egg noodles. A lighter spin on the classic that still feels indulgent.",
+  "intro": "Beef stroganoff gets most of the glory, but chicken makes a weeknight version that is just as cozy. The mushrooms bring the savory depth and the sour cream gives the sauce its signature tang.\n\nEverything happens in one skillet while the noodles cook, so dinner lands on the table in about half an hour. A sprinkle of parsley at the end makes it look like you fussed more than you did.",
+  "course": "Dinners",
+  "method": "One Pot",
+  "methods": [
+   "One Pot",
+   "30 Minutes or Less"
+  ],
+  "type": "Skillet",
+  "cut": "Breast",
+  "cuisine": "American",
+  "difficulty": "Beginner",
+  "prep": 10,
+  "cook": 20,
+  "servings": 4,
+  "equipment": [
+   "Large 12-inch skillet",
+   "Large pot"
+  ],
+  "ingredientGroups": [
+   {
+    "name": "For the Stroganoff",
+    "items": [
+     {
+      "qty": 1.5,
+      "unit": "lb",
+      "name": "boneless skinless chicken breasts, sliced into strips"
+     },
+     {
+      "qty": 8,
+      "unit": "oz",
+      "name": "cremini mushrooms, sliced"
+     },
+     {
+      "qty": 1,
+      "unit": "medium",
+      "name": "yellow onion, diced"
+     },
+     {
+      "qty": 2,
+      "unit": "cloves",
+      "name": "garlic, minced"
+     },
+     {
+      "qty": 2,
+      "unit": "tbsp",
+      "name": "butter"
+     },
+     {
+      "qty": 1.5,
+      "unit": "cups",
+      "name": "chicken broth"
+     },
+     {
+      "qty": 1,
+      "unit": "tbsp",
+      "name": "Dijon mustard"
+     },
+     {
+      "qty": 0.75,
+      "unit": "cup",
+      "name": "sour cream"
+     },
+     {
+      "qty": 12,
+      "unit": "oz",
+      "name": "egg noodles"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "text": "Cook the egg noodles in salted water according to the package, drain, and set aside.",
+    "uses": [
+     "12 oz egg noodles"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Melt the butter in a large skillet over medium-high heat. Cook the chicken strips for 5 to 6 minutes until golden and 165°F inside, then set aside.",
+    "uses": [
+     "2 tbsp butter",
+     "1.5 lb chicken strips"
+    ],
+    "tip": "Let the chicken sit undisturbed a bit so it browns."
+   },
+   {
+    "text": "Add the mushrooms and onion to the same skillet and cook for 5 minutes until softened and golden at the edges. Stir in the garlic for 30 seconds.",
+    "uses": [
+     "8 oz mushrooms",
+     "1 onion",
+     "2 cloves garlic"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Pour in the chicken broth and Dijon, scraping up the browned bits. Simmer for 3 to 4 minutes until slightly reduced.",
+    "uses": [
+     "1.5 cups chicken broth",
+     "1 tbsp Dijon mustard"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Lower the heat and stir in the sour cream until smooth. Do not let it boil.",
+    "uses": [
+     "0.75 cup sour cream"
+    ],
+    "tip": "Gentle heat keeps the sour cream from curdling."
+   },
+   {
+    "text": "Return the chicken to the pan, toss to coat, and serve over the egg noodles.",
+    "uses": [],
+    "tip": null
+   }
+  ],
+  "notes": "Greek yogurt can stand in for sour cream for a tangier, lighter sauce. Add a handful of peas with the noodles for color.",
+  "storage": "Refrigerate up to 3 days, ideally with noodles stored separately. Reheat gently on low so the sauce stays smooth.",
+  "faq": [
+   {
+    "q": "Can I use chicken thighs?",
+    "a": "Yes. Slice them into strips and cook until they reach 165°F."
+   },
+   {
+    "q": "What if my sauce is too thin?",
+    "a": "Simmer it a few extra minutes before adding the sour cream, or stir in a cornstarch slurry."
+   },
+   {
+    "q": "Can I serve it over rice instead?",
+    "a": "Absolutely. Rice or mashed potatoes both soak up the sauce beautifully."
+   }
+  ],
+  "tags": [
+   "reader-favorite"
+  ],
+  "alt": "Chicken stroganoff with mushrooms over egg noodles",
+  "photo": "https://easychickenrecipes.com/wp-content/uploads/2022/04/Chicken-Stroganoff-5-edited.jpg"
+ },
+ {
+  "slug": "pesto-chicken-sandwich",
+  "title": "Pesto Chicken Sandwich",
+  "description": "Grilled pesto chicken layered with mozzarella, tomato, and arugula on toasted ciabatta. A cafe style sandwich you can make in minutes.",
+  "intro": "This sandwich tastes like something from a sunny little cafe, but it comes together with a handful of ingredients at home. The pesto does double duty as marinade and sauce, so every bite is full of basil flavor.\n\nToast the rolls so they stand up to the juicy tomato, and let the mozzarella melt just a bit against the warm chicken. It is lunch, but it eats like a treat.",
+  "course": "Lunch",
+  "method": "Grilled",
+  "methods": [
+   "Grilled",
+   "30 Minutes or Less"
+  ],
+  "type": "Sandwiches",
+  "cut": "Breast",
+  "cuisine": "Italian",
+  "difficulty": "Beginner",
+  "prep": 10,
+  "cook": 12,
+  "servings": 4,
+  "equipment": [
+   "Grill pan or outdoor grill",
+   "Tongs"
+  ],
+  "ingredientGroups": [
+   {
+    "name": "For the Sandwiches",
+    "items": [
+     {
+      "qty": 1.5,
+      "unit": "lb",
+      "name": "boneless skinless chicken breasts"
+     },
+     {
+      "qty": 0.5,
+      "unit": "cup",
+      "name": "basil pesto, divided"
+     },
+     {
+      "qty": 4,
+      "unit": "medium",
+      "name": "ciabatta rolls"
+     },
+     {
+      "qty": 4,
+      "unit": "slices",
+      "name": "fresh mozzarella cheese"
+     },
+     {
+      "qty": 1,
+      "unit": "large",
+      "name": "tomato, sliced"
+     },
+     {
+      "qty": 2,
+      "unit": "cups",
+      "name": "baby arugula"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "text": "Slice the chicken breasts in half horizontally to make four cutlets. Coat them with half the pesto and let them sit for 10 minutes.",
+    "uses": [
+     "1.5 lb chicken breasts",
+     "0.25 cup pesto"
+    ],
+    "tip": "Even cutlets cook quickly and fit the rolls better."
+   },
+   {
+    "text": "Heat a grill pan or outdoor grill to medium-high. Grill the chicken for 4 to 5 minutes per side until it reaches 165°F.",
+    "uses": [],
+    "tip": null
+   },
+   {
+    "text": "Place a mozzarella slice on each cutlet during the last minute so it starts to melt. Rest the chicken for a few minutes.",
+    "uses": [
+     "4 slices mozzarella"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Toast the cut sides of the ciabatta rolls on the grill until golden.",
+    "uses": [
+     "4 ciabatta rolls"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Spread the remaining pesto on the rolls, then layer on the chicken, tomato slices, and arugula. Close and serve.",
+    "uses": [
+     "0.25 cup pesto",
+     "1 tomato",
+     "2 cups arugula"
+    ],
+    "tip": null
+   }
+  ],
+  "notes": "A drizzle of balsamic glaze over the arugula adds a sweet tang. Swap in provolone if fresh mozzarella is not on hand.",
+  "storage": "Best assembled fresh. Cooked chicken keeps up to 3 days in the fridge and reheats well in a skillet.",
+  "faq": [
+   {
+    "q": "Can I use store bought pesto?",
+    "a": "Yes, a good jarred pesto works perfectly and keeps this fast."
+   },
+   {
+    "q": "Can I cook the chicken in a skillet?",
+    "a": "Of course. A hot skillet with a little oil gives a nice sear in about the same time."
+   },
+   {
+    "q": "What bread works besides ciabatta?",
+    "a": "Focaccia, sourdough, or sturdy hoagie rolls all hold up well."
+   }
+  ],
+  "tags": [
+   "seasonal"
+  ],
+  "alt": "Pesto chicken sandwich with mozzarella tomato and arugula on ciabatta",
+  "photo": "https://easychickenrecipes.com/wp-content/uploads/2024/04/pesto-chicken-sandwich-recipe-3.jpg"
+ },
+ {
+  "slug": "chicken-and-mushroom-risotto",
+  "title": "Chicken and Mushroom Risotto",
+  "description": "Creamy arborio rice stirred with golden chicken, earthy mushrooms, parmesan, and a splash of white wine. Cozy enough for company, doable on a weeknight.",
+  "intro": "Risotto has a reputation for being fussy, but really it just asks you to hang out by the stove for a while, stirring and sipping something nice. The payoff is that silky, spoonable texture you cannot get any other way.\n\nBrowning the mushrooms well at the start builds the savory base, and warm broth added a ladle at a time coaxes the starch out of the rice. Finish with parmesan and butter and serve it right away while it still flows.",
+  "course": "Dinners",
+  "method": "One Pot",
+  "methods": [
+   "One Pot"
+  ],
+  "type": "Main Dish",
+  "cut": "Breast",
+  "cuisine": "Italian",
+  "difficulty": "Intermediate",
+  "prep": 10,
+  "cook": 35,
+  "servings": 4,
+  "equipment": [
+   "Large heavy pot or Dutch oven",
+   "Ladle",
+   "Small saucepan"
+  ],
+  "ingredientGroups": [
+   {
+    "name": "For the Risotto",
+    "items": [
+     {
+      "qty": 1,
+      "unit": "lb",
+      "name": "boneless skinless chicken breasts, cut into bite-size pieces"
+     },
+     {
+      "qty": 8,
+      "unit": "oz",
+      "name": "cremini mushrooms, sliced"
+     },
+     {
+      "qty": 1,
+      "unit": "medium",
+      "name": "yellow onion, finely diced"
+     },
+     {
+      "qty": 2,
+      "unit": "cloves",
+      "name": "garlic, minced"
+     },
+     {
+      "qty": 1.5,
+      "unit": "cups",
+      "name": "arborio rice"
+     },
+     {
+      "qty": 0.5,
+      "unit": "cup",
+      "name": "dry white wine"
+     },
+     {
+      "qty": 5,
+      "unit": "cups",
+      "name": "chicken broth, warmed"
+     },
+     {
+      "qty": 0.5,
+      "unit": "cup",
+      "name": "grated parmesan cheese"
+     },
+     {
+      "qty": 2,
+      "unit": "tbsp",
+      "name": "butter"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "text": "Warm the chicken broth in a small saucepan over low heat and keep it at a bare simmer.",
+    "uses": [
+     "5 cups chicken broth"
+    ],
+    "tip": "Warm broth keeps the risotto cooking evenly."
+   },
+   {
+    "text": "Melt half the butter in a large heavy pot over medium-high heat. Cook the chicken pieces for 5 to 6 minutes until golden and 165°F inside, then set aside.",
+    "uses": [
+     "1 tbsp butter",
+     "1 lb chicken pieces"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Add the mushrooms to the pot and cook for 5 minutes until they release their liquid and brown. Stir in the onion and garlic and cook 3 minutes more.",
+    "uses": [
+     "8 oz mushrooms",
+     "1 onion",
+     "2 cloves garlic"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Add the arborio rice and stir for 1 to 2 minutes until the edges look translucent. Pour in the wine and stir until mostly absorbed.",
+    "uses": [
+     "1.5 cups arborio rice",
+     "0.5 cup white wine"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Add warm broth a ladle at a time, stirring often and letting each addition absorb before adding more. This takes about 18 to 20 minutes.",
+    "uses": [],
+    "tip": "The rice is done when it is tender with a slight bite in the center."
+   },
+   {
+    "text": "Stir the chicken back in along with the remaining butter and the parmesan. Rest 2 minutes and serve in warm bowls.",
+    "uses": [
+     "1 tbsp butter",
+     "0.5 cup parmesan"
+    ],
+    "tip": null
+   }
+  ],
+  "notes": "No wine on hand? Use extra broth with a squeeze of lemon at the end. A handful of peas stirred in at the finish adds sweetness and color.",
+  "storage": "Risotto is best fresh. Refrigerate leftovers up to 2 days and reheat with splashes of broth, stirring until creamy again.",
+  "faq": [
+   {
+    "q": "Do I really have to stir constantly?",
+    "a": "Stir often, not constantly. A good stir every minute or so keeps it creamy and prevents sticking."
+   },
+   {
+    "q": "Can I use regular rice?",
+    "a": "Arborio is worth it here. Its high starch content creates the creamy texture regular rice cannot match."
+   },
+   {
+    "q": "Can I use chicken thighs?",
+    "a": "Yes. They stay juicy and work just as well cut into bite-size pieces."
+   }
+  ],
+  "tags": [
+   "reader-favorite"
+  ],
+  "alt": "Creamy chicken and mushroom risotto with parmesan in a bowl",
+  "photo": "https://easychickenrecipes.com/wp-content/uploads/2024/12/mushroom-chicken-risotto-recipe-9.jpg"
+ },
+ {
+  "slug": "air-fryer-hot-honey-chicken-wings",
+  "title": "Air Fryer Hot Honey Chicken Wings",
+  "description": "Extra crispy air fryer wings tossed in a sweet and spicy hot honey butter. Five ingredients and they taste like they came from your favorite wing spot.",
+  "intro": "The air fryer was basically made for wings. Hot circulating air renders the skin crisp without a vat of oil, and you are free to make the sauce while they cook.\n\nHot honey brings that sweet heat that keeps you reaching for one more. Toss the wings while they are piping hot so the glaze sets into a shiny coat.",
+  "course": "Appetizers",
+  "method": "Air Fryer",
+  "methods": [
+   "Air Fryer"
+  ],
+  "type": "Wings",
+  "cut": "Wings",
+  "cuisine": "American",
+  "difficulty": "Beginner",
+  "prep": 10,
+  "cook": 25,
+  "servings": 4,
+  "equipment": [
+   "Air fryer",
+   "Large bowl",
+   "Tongs"
+  ],
+  "ingredientGroups": [
+   {
+    "name": "For the Wings",
+    "items": [
+     {
+      "qty": 2,
+      "unit": "lb",
+      "name": "chicken wings, split at the joint"
+     },
+     {
+      "qty": 1,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 1,
+      "unit": "tsp",
+      "name": "garlic powder"
+     },
+     {
+      "qty": 0.33,
+      "unit": "cup",
+      "name": "hot honey"
+     },
+     {
+      "qty": 2,
+      "unit": "tbsp",
+      "name": "butter, melted"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "text": "Pat the wings very dry with paper towels and toss them with the salt and garlic powder.",
+    "uses": [
+     "2 lb chicken wings",
+     "1 tsp kosher salt",
+     "1 tsp garlic powder"
+    ],
+    "tip": "Dry skin is the whole secret to crisp air fryer wings."
+   },
+   {
+    "text": "Arrange the wings in the air fryer basket in a single layer. Cook at 400°F for 12 minutes.",
+    "uses": [],
+    "tip": "Cook in two batches if your basket is small."
+   },
+   {
+    "text": "Flip the wings and cook 10 to 13 minutes more until deeply golden, crisp, and 165°F inside.",
+    "uses": [],
+    "tip": null
+   },
+   {
+    "text": "Whisk the hot honey and melted butter together in a large bowl.",
+    "uses": [
+     "0.33 cup hot honey",
+     "2 tbsp butter"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Toss the hot wings in the hot honey butter until glossy and serve right away.",
+    "uses": [],
+    "tip": null
+   }
+  ],
+  "notes": "No hot honey? Warm regular honey with a few shakes of hot sauce and a pinch of red pepper flakes. Celery and ranch on the side are never a bad idea.",
+  "storage": "Refrigerate up to 3 days. Re-crisp in the air fryer at 375°F for 5 to 6 minutes, then toss with a little fresh sauce.",
+  "faq": [
+   {
+    "q": "How do I get wings extra crispy?",
+    "a": "Dry them well, do not crowd the basket, and let them cook until the skin looks deeply golden."
+   },
+   {
+    "q": "Can I make these in the oven?",
+    "a": "Yes. Bake on a rack at 425°F for 40 to 45 minutes, flipping halfway."
+   },
+   {
+    "q": "How spicy is hot honey?",
+    "a": "It is a gentle, sweet heat. Add extra hot sauce if your crowd likes it fiery."
+   }
+  ],
+  "tags": [
+   "game-day",
+   "most-popular"
+  ],
+  "alt": "Air fryer hot honey chicken wings with glossy glaze",
+  "photo": "https://easychickenrecipes.com/wp-content/uploads/2022/05/air-fryer-hot-Honey-Chicken-Wings-4-edited-resized.jpg"
+ },
+ {
+  "slug": "crockpot-mississippi-chicken",
+  "title": "Crockpot Mississippi Chicken",
+  "description": "Tangy, buttery slow cooker chicken with ranch seasoning and pepperoncini peppers. Five ingredients and it shreds like a dream for sandwiches or rice.",
+  "intro": "Mississippi chicken took the slow cooker world by storm for a reason. A few pantry packets and a stick of butter turn plain chicken into something tangy, savory, and almost impossible to stop eating.\n\nThe pepperoncini bring a gentle pickle-y kick that cuts through the richness. Pile it on rolls, spoon it over mashed potatoes, or tuck it into tortillas. It is hard to go wrong.",
+  "course": "Dinners",
+  "method": "Slow Cooker",
+  "methods": [
+   "Slow Cooker"
+  ],
+  "type": "Main Dish",
+  "cut": "Breast",
+  "cuisine": "American",
+  "difficulty": "Beginner",
+  "prep": 5,
+  "cook": 300,
+  "servings": 6,
+  "equipment": [
+   "6-quart slow cooker",
+   "Two forks"
+  ],
+  "ingredientGroups": [
+   {
+    "name": "For the Slow Cooker",
+    "items": [
+     {
+      "qty": 2,
+      "unit": "lb",
+      "name": "boneless skinless chicken breasts"
+     },
+     {
+      "qty": 1,
+      "unit": "oz",
+      "name": "packet ranch seasoning mix"
+     },
+     {
+      "qty": 1,
+      "unit": "oz",
+      "name": "packet au jus gravy mix"
+     },
+     {
+      "qty": 0.5,
+      "unit": "cup",
+      "name": "butter"
+     },
+     {
+      "qty": 8,
+      "unit": "whole",
+      "name": "pepperoncini peppers, plus a splash of their brine"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "text": "Place the chicken breasts in the bottom of the slow cooker in an even layer.",
+    "uses": [
+     "2 lb chicken breasts"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Sprinkle the ranch seasoning and au jus mix evenly over the chicken.",
+    "uses": [
+     "1 oz ranch seasoning",
+     "1 oz au jus mix"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Set the butter on top and scatter the pepperoncini around it with a splash of their brine.",
+    "uses": [
+     "0.5 cup butter",
+     "8 pepperoncini peppers"
+    ],
+    "tip": "The brine adds tang, so do not skip that splash."
+   },
+   {
+    "text": "Cover and cook on low for 5 to 6 hours or on high for 3 to 4 hours, until the chicken reaches 165°F and shreds easily.",
+    "uses": [],
+    "tip": null
+   },
+   {
+    "text": "Shred the chicken in the slow cooker and stir it through the buttery juices. Serve over rolls, rice, or mashed potatoes.",
+    "uses": [],
+    "tip": null
+   }
+  ],
+  "notes": "Chicken thighs make an even juicier version. If the sauce tastes rich, a squeeze of lemon or extra pepperoncini brine balances it fast.",
+  "storage": "Refrigerate up to 4 days or freeze up to 3 months in the juices. Reheat gently on the stove or in the microwave.",
+  "faq": [
+   {
+    "q": "Is Mississippi chicken spicy?",
+    "a": "It is tangy more than spicy. Pepperoncini are mild, though the brine adds a little zip."
+   },
+   {
+    "q": "Can I use homemade seasoning?",
+    "a": "Yes, about 2 tablespoons each of a ranch blend and a savory gravy style blend will work."
+   },
+   {
+    "q": "What do you serve it on?",
+    "a": "Toasted hoagie rolls with provolone are a favorite, along with mashed potatoes or egg noodles."
+   }
+  ],
+  "tags": [
+   "most-popular",
+   "pinned"
+  ],
+  "alt": "Shredded crockpot Mississippi chicken with pepperoncini peppers",
+  "photo": "https://easychickenrecipes.com/wp-content/uploads/2024/12/Mississippi-Chicken-15.jpg"
+ },
+ {
+  "slug": "chicken-cordon-bleu",
+  "title": "Chicken Cordon Bleu",
+  "description": "Chicken breasts rolled around ham and Swiss cheese, breaded and baked until golden with a melty center. Fancy looking, surprisingly doable.",
+  "intro": "Chicken cordon bleu sounds like a special occasion dish, and it does look impressive when you slice into that spiral of ham and melted Swiss. The good news is the technique is simpler than the name suggests.\n\nPound the chicken thin, roll it snug, and let the breading do its crispy thing in the oven. A simple Dijon cream sauce on the side makes it feel like a restaurant plate.",
+  "course": "Dinners",
+  "method": "Oven Baked",
+  "methods": [
+   "Oven Baked"
+  ],
+  "type": "Bake",
+  "cut": "Breast",
+  "cuisine": "American",
+  "difficulty": "Intermediate",
+  "prep": 20,
+  "cook": 30,
+  "servings": 4,
+  "equipment": [
+   "Meat mallet",
+   "Plastic wrap",
+   "Baking sheet",
+   "Toothpicks"
+  ],
+  "ingredientGroups": [
+   {
+    "name": "For the Chicken",
+    "items": [
+     {
+      "qty": 4,
+      "unit": "medium",
+      "name": "boneless skinless chicken breasts"
+     },
+     {
+      "qty": 4,
+      "unit": "slices",
+      "name": "deli ham"
+     },
+     {
+      "qty": 4,
+      "unit": "slices",
+      "name": "Swiss cheese"
+     },
+     {
+      "qty": 1,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "black pepper"
+     }
+    ]
+   },
+   {
+    "name": "For Breading",
+    "items": [
+     {
+      "qty": 0.5,
+      "unit": "cup",
+      "name": "all-purpose flour"
+     },
+     {
+      "qty": 2,
+      "unit": "large",
+      "name": "eggs, beaten"
+     },
+     {
+      "qty": 1,
+      "unit": "cup",
+      "name": "panko breadcrumbs"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "text": "Heat the oven to 400°F. Pound each chicken breast between sheets of plastic wrap to about 0.25 inch thickness and season with salt and pepper.",
+    "uses": [
+     "4 chicken breasts",
+     "1 tsp kosher salt",
+     "0.5 tsp black pepper"
+    ],
+    "tip": "Thin, even chicken rolls without tearing."
+   },
+   {
+    "text": "Lay a slice of ham and a slice of Swiss on each breast, leaving a small border. Roll up tightly and secure with toothpicks.",
+    "uses": [
+     "4 slices ham",
+     "4 slices Swiss cheese"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Coat each roll in flour, dip in beaten egg, then press into the panko until covered.",
+    "uses": [
+     "0.5 cup flour",
+     "2 eggs",
+     "1 cup panko"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Place the rolls seam side down on a greased baking sheet and bake for 28 to 32 minutes until golden and the chicken reaches 165°F.",
+    "uses": [],
+    "tip": "A light spray of cooking oil on the crumbs helps them brown."
+   },
+   {
+    "text": "Rest 5 minutes, remove the toothpicks, and slice to show off the swirl before serving.",
+    "uses": [],
+    "tip": null
+   }
+  ],
+  "notes": "A quick sauce of cream, Dijon, and a little parmesan spooned over the top is classic. Gruyere can stand in for Swiss if you want to dress it up.",
+  "storage": "Refrigerate up to 2 days. Reheat in a 375°F oven for 12 to 15 minutes to keep the coating crisp.",
+  "faq": [
+   {
+    "q": "How do I keep the cheese from leaking?",
+    "a": "Leave a border when layering, roll tightly, and place the rolls seam side down."
+   },
+   {
+    "q": "Can I make these ahead?",
+    "a": "Assemble and bread them up to a day ahead, cover, and refrigerate. Bake straight from the fridge with a few extra minutes."
+   },
+   {
+    "q": "Can I air fry cordon bleu?",
+    "a": "Yes, at 375°F for about 18 to 20 minutes, flipping halfway, until it reaches 165°F."
+   }
+  ],
+  "tags": [
+   "reader-favorite"
+  ],
+  "alt": "Sliced chicken cordon bleu showing ham and Swiss cheese swirl",
+  "photo": "https://easychickenrecipes.com/wp-content/uploads/2021/11/chicken-cordon-bleu-1-15.jpg"
+ },
+ {
+  "slug": "southwest-chicken-soup",
+  "title": "Southwest Chicken Soup",
+  "description": "A hearty soup loaded with chicken, black beans, corn, and tomatoes in a smoky spiced broth. Top it like a taco and dinner is done.",
+  "intro": "This soup is what happens when taco night and soup night team up. It is brothy and light enough for a weeknight but loaded enough that nobody leaves the table hungry.\n\nThe toppings are half the fun, so set out avocado, cheese, sour cream, and tortilla strips and let everyone finish their own bowl. It reheats like a champ, which makes it a lunchbox hero too.",
+  "course": "Dinners",
+  "method": "One Pot",
+  "methods": [
+   "One Pot"
+  ],
+  "type": "Soups",
+  "cut": "Breast",
+  "cuisine": "Tex-Mex",
+  "difficulty": "Beginner",
+  "prep": 10,
+  "cook": 25,
+  "servings": 6,
+  "equipment": [
+   "Large Dutch oven or soup pot",
+   "Ladle"
+  ],
+  "ingredientGroups": [
+   {
+    "name": "For the Soup",
+    "items": [
+     {
+      "qty": 1,
+      "unit": "tbsp",
+      "name": "olive oil"
+     },
+     {
+      "qty": 1,
+      "unit": "medium",
+      "name": "yellow onion, diced"
+     },
+     {
+      "qty": 1,
+      "unit": "medium",
+      "name": "red bell pepper, diced"
+     },
+     {
+      "qty": 2,
+      "unit": "cloves",
+      "name": "garlic, minced"
+     },
+     {
+      "qty": 1.5,
+      "unit": "lb",
+      "name": "boneless skinless chicken breasts"
+     },
+     {
+      "qty": 4,
+      "unit": "cups",
+      "name": "chicken broth"
+     },
+     {
+      "qty": 14.5,
+      "unit": "oz",
+      "name": "canned diced tomatoes"
+     },
+     {
+      "qty": 15,
+      "unit": "oz",
+      "name": "canned black beans, drained and rinsed"
+     },
+     {
+      "qty": 1.5,
+      "unit": "cups",
+      "name": "frozen corn"
+     },
+     {
+      "qty": 2,
+      "unit": "tsp",
+      "name": "chili powder"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "text": "Heat the olive oil in a large pot over medium heat. Cook the onion and bell pepper for 5 minutes until softened, then stir in the garlic for 30 seconds.",
+    "uses": [
+     "1 tbsp olive oil",
+     "1 onion",
+     "1 bell pepper",
+     "2 cloves garlic"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Add the chicken breasts, chicken broth, diced tomatoes, and chili powder. Bring to a gentle boil.",
+    "uses": [
+     "1.5 lb chicken breasts",
+     "4 cups chicken broth",
+     "14.5 oz diced tomatoes",
+     "2 tsp chili powder"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Reduce to a simmer, cover, and cook for 15 to 18 minutes until the chicken reaches 165°F.",
+    "uses": [],
+    "tip": "A gentle simmer keeps the chicken tender."
+   },
+   {
+    "text": "Move the chicken to a cutting board, shred it with two forks, and return it to the pot.",
+    "uses": [],
+    "tip": null
+   },
+   {
+    "text": "Stir in the black beans and corn and simmer 5 minutes more until everything is hot.",
+    "uses": [
+     "15 oz black beans",
+     "1.5 cups corn"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Ladle into bowls and add your favorite toppings like avocado, cheese, and tortilla strips.",
+    "uses": [],
+    "tip": null
+   }
+  ],
+  "notes": "A squeeze of lime in each bowl wakes up the whole pot. Rotisserie chicken can replace the raw chicken, just add it with the beans.",
+  "storage": "Refrigerate up to 4 days or freeze up to 3 months. Thaw overnight and reheat on the stove until steaming.",
+  "faq": [
+   {
+    "q": "Can I make this in the slow cooker?",
+    "a": "Yes. Add everything except the beans and corn, cook on low 4 to 5 hours, shred the chicken, then stir in the beans and corn for 20 minutes."
+   },
+   {
+    "q": "How spicy is it?",
+    "a": "Mild to medium as written. Add a diced jalapeno with the onion or hot sauce at the table for more heat."
+   },
+   {
+    "q": "Can I use chicken thighs?",
+    "a": "Absolutely. They shred beautifully and stay juicy in soup."
+   }
+  ],
+  "tags": [
+   "seasonal"
+  ],
+  "alt": "Bowl of southwest chicken soup with beans corn and avocado",
+  "photo": "https://easychickenrecipes.com/wp-content/uploads/2024/04/southwest-chicken-soup-recipe-2.jpg"
+ },
+ {
+  "slug": "grilled-chicken-tenders",
+  "title": "Grilled Chicken Tenders",
+  "description": "Simply seasoned chicken tenders grilled until juicy with light char at the edges. A fast, family friendly protein for salads, wraps, or dipping.",
+  "intro": "Chicken tenders are built for the grill. They cook in minutes, take on seasoning beautifully, and come off juicy with those little charred edges everyone fights over.\n\nA short rest in a simple spice rub is all they need. Serve them with your favorite dipping sauce for the kids and slice the extras over a salad for tomorrow lunch.",
+  "course": "Dinners",
+  "method": "Grilled",
+  "methods": [
+   "Grilled",
+   "30 Minutes or Less"
+  ],
+  "type": "Main Dish",
+  "cut": "Breast",
+  "cuisine": "American",
+  "difficulty": "Beginner",
+  "prep": 10,
+  "cook": 10,
+  "servings": 4,
+  "equipment": [
+   "Outdoor grill or grill pan",
+   "Tongs",
+   "Instant read thermometer"
+  ],
+  "ingredientGroups": [
+   {
+    "name": "For the Tenders",
+    "items": [
+     {
+      "qty": 1.5,
+      "unit": "lb",
+      "name": "chicken tenderloins"
+     },
+     {
+      "qty": 1,
+      "unit": "tbsp",
+      "name": "olive oil"
+     },
+     {
+      "qty": 1,
+      "unit": "tsp",
+      "name": "smoked paprika"
+     },
+     {
+      "qty": 1,
+      "unit": "tsp",
+      "name": "garlic powder"
+     },
+     {
+      "qty": 1,
+      "unit": "tsp",
+      "name": "kosher salt"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "text": "Toss the chicken tenders with the olive oil, smoked paprika, garlic powder, and salt until evenly coated.",
+    "uses": [
+     "1.5 lb chicken tenderloins",
+     "1 tbsp olive oil",
+     "1 tsp smoked paprika",
+     "1 tsp garlic powder",
+     "1 tsp kosher salt"
+    ],
+    "tip": "Let them sit 10 minutes while the grill heats so the seasoning settles in."
+   },
+   {
+    "text": "Heat the grill to medium-high, about 425°F, and oil the grates lightly.",
+    "uses": [],
+    "tip": null
+   },
+   {
+    "text": "Grill the tenders for 3 to 4 minutes per side until they have nice grill marks and reach 165°F inside.",
+    "uses": [],
+    "tip": "Tenders cook fast, so stay close and flip once."
+   },
+   {
+    "text": "Rest the chicken for 5 minutes so the juices settle.",
+    "uses": [],
+    "tip": null
+   },
+   {
+    "text": "Serve warm with dipping sauces, or slice over salads and grain bowls.",
+    "uses": [],
+    "tip": null
+   }
+  ],
+  "notes": "A squeeze of lemon or a brush of barbecue sauce in the last minute adds a fun finish. Remove the white tendon from each tender if you like for a cleaner bite.",
+  "storage": "Refrigerate up to 3 days. Reheat gently in a skillet or microwave just until warm so they stay tender.",
+  "faq": [
+   {
+    "q": "Can I use chicken breast strips?",
+    "a": "Yes. Slice breasts into even strips about 1 inch wide and grill the same way."
+   },
+   {
+    "q": "How do I keep tenders from drying out?",
+    "a": "Pull them right at 165°F and let them rest. A minute too long on the grill makes a big difference with lean chicken."
+   },
+   {
+    "q": "Can I cook these indoors?",
+    "a": "A grill pan or cast iron skillet over medium-high heat works great."
+   }
+  ],
+  "tags": [
+   "seasonal"
+  ],
+  "alt": "Grilled chicken tenders with grill marks on a platter",
+  "photo": "https://easychickenrecipes.com/wp-content/uploads/2026/04/grilled-chicken-tenders-square.jpg"
+ },
+ {
+  "slug": "chicken-alfredo-crescent-ring",
+  "title": "Chicken Alfredo Crescent Ring",
+  "description": "Flaky crescent dough wrapped around creamy alfredo chicken and cheese, baked into a golden ring made for pulling apart and sharing.",
+  "intro": "Crescent rings are party food at its friendliest. The dough bakes up flaky and golden, the filling is creamy and cheesy, and everyone gets to tear off their own piece.\n\nThis alfredo version leans on store bought sauce and cooked chicken, so assembly takes minutes. Put it in the middle of the table with a salad and watch it disappear slice by slice.",
+  "course": "Dinners",
+  "method": "Oven Baked",
+  "methods": [
+   "Oven Baked"
+  ],
+  "type": "Bake",
+  "cut": "Breast",
+  "cuisine": "Italian",
+  "difficulty": "Beginner",
+  "prep": 15,
+  "cook": 25,
+  "servings": 8,
+  "equipment": [
+   "Large baking sheet",
+   "Parchment paper",
+   "Mixing bowl"
+  ],
+  "ingredientGroups": [
+   {
+    "name": "For the Ring",
+    "items": [
+     {
+      "qty": 2,
+      "unit": "cans",
+      "name": "refrigerated crescent roll dough, 8 oz each"
+     },
+     {
+      "qty": 2,
+      "unit": "cups",
+      "name": "chopped cooked chicken"
+     },
+     {
+      "qty": 0.75,
+      "unit": "cup",
+      "name": "alfredo sauce"
+     },
+     {
+      "qty": 1,
+      "unit": "cup",
+      "name": "shredded mozzarella cheese"
+     },
+     {
+      "qty": 0.25,
+      "unit": "cup",
+      "name": "grated parmesan cheese"
+     },
+     {
+      "qty": 1,
+      "unit": "tsp",
+      "name": "Italian seasoning"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "text": "Heat the oven to 375°F and line a large baking sheet with parchment paper.",
+    "uses": [],
+    "tip": null
+   },
+   {
+    "text": "Stir the chicken, alfredo sauce, mozzarella, parmesan, and Italian seasoning together in a bowl.",
+    "uses": [
+     "2 cups chopped chicken",
+     "0.75 cup alfredo sauce",
+     "1 cup mozzarella",
+     "0.25 cup parmesan",
+     "1 tsp Italian seasoning"
+    ],
+    "tip": "The filling should be creamy but not soupy, so add sauce gradually."
+   },
+   {
+    "text": "Unroll the crescent dough and separate it into triangles. Arrange them in a ring on the baking sheet with the wide ends overlapping in the center and points facing out.",
+    "uses": [
+     "2 cans crescent dough"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Spoon the chicken mixture in a ring over the wide ends of the dough.",
+    "uses": [],
+    "tip": null
+   },
+   {
+    "text": "Fold each dough point over the filling and tuck it under the center to seal the ring.",
+    "uses": [],
+    "tip": null
+   },
+   {
+    "text": "Bake for 22 to 25 minutes until deep golden brown. Rest 5 minutes before slicing.",
+    "uses": [],
+    "tip": null
+   }
+  ],
+  "notes": "A little cooked spinach or diced red pepper folded into the filling adds color. Warm extra alfredo sauce makes a great dip for the slices.",
+  "storage": "Best fresh. Refrigerate leftovers up to 2 days and reheat in a 350°F oven for 10 minutes to re-crisp the dough.",
+  "faq": [
+   {
+    "q": "Can I use rotisserie chicken?",
+    "a": "Yes, it is perfect here and saves a step."
+   },
+   {
+    "q": "Why did my ring leak?",
+    "a": "Too much sauce is usually the culprit. Keep the filling thick and tuck the dough points firmly."
+   },
+   {
+    "q": "Can I make a smaller ring?",
+    "a": "Use one can of dough and half the filling for a smaller ring that serves about 4."
+   }
+  ],
+  "tags": [
+   "game-day"
+  ],
+  "alt": "Golden chicken alfredo crescent ring on a baking sheet",
+  "photo": "https://easychickenrecipes.com/wp-content/uploads/2021/11/chicken-alfredo-crescent-ring.jpg"
+ },
+ {
+  "slug": "baked-salsa-chicken",
+  "title": "Baked Salsa Chicken",
+  "description": "Chicken breasts baked under salsa and melted cheese for a five ingredient dinner that tastes like you did much more. Great over rice or in tortillas.",
+  "intro": "This is one of those back pocket recipes you will be glad to know on a busy night. Salsa does the heavy lifting, keeping the chicken moist while it bakes and bringing all the flavor with it.\n\nA blanket of melted cheese at the end makes it feel like a proper meal, not a shortcut. Spoon it over rice with the pan juices and dinner is handled.",
+  "course": "Dinners",
+  "method": "Oven Baked",
+  "methods": [
+   "Oven Baked"
+  ],
+  "type": "Bake",
+  "cut": "Breast",
+  "cuisine": "Mexican",
+  "difficulty": "Beginner",
+  "prep": 5,
+  "cook": 30,
+  "servings": 4,
+  "equipment": [
+   "9x13-inch baking dish",
+   "Foil"
+  ],
+  "ingredientGroups": [
+   {
+    "name": "For the Chicken",
+    "items": [
+     {
+      "qty": 1.5,
+      "unit": "lb",
+      "name": "boneless skinless chicken breasts"
+     },
+     {
+      "qty": 1,
+      "unit": "tbsp",
+      "name": "taco seasoning"
+     },
+     {
+      "qty": 1.5,
+      "unit": "cups",
+      "name": "salsa"
+     },
+     {
+      "qty": 1,
+      "unit": "cup",
+      "name": "shredded Mexican blend cheese"
+     },
+     {
+      "qty": 0.25,
+      "unit": "cup",
+      "name": "chopped fresh cilantro"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "text": "Heat the oven to 375°F. Place the chicken breasts in a greased baking dish and sprinkle with taco seasoning on both sides.",
+    "uses": [
+     "1.5 lb chicken breasts",
+     "1 tbsp taco seasoning"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Spoon the salsa evenly over the chicken, covering each piece.",
+    "uses": [
+     "1.5 cups salsa"
+    ],
+    "tip": "Covering the chicken keeps it moist as it bakes."
+   },
+   {
+    "text": "Cover the dish with foil and bake for 20 minutes.",
+    "uses": [],
+    "tip": null
+   },
+   {
+    "text": "Remove the foil, sprinkle the cheese over the top, and bake 8 to 10 minutes more until the cheese melts and the chicken reaches 165°F.",
+    "uses": [
+     "1 cup shredded cheese"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Scatter the cilantro over the top and serve with rice, beans, or warm tortillas.",
+    "uses": [
+     "0.25 cup cilantro"
+    ],
+    "tip": null
+   }
+  ],
+  "notes": "Salsa verde gives this a tangy twist, and chicken thighs stay extra juicy. Add black beans and corn around the chicken before baking to make it a fuller meal.",
+  "storage": "Refrigerate up to 3 days in the salsa juices. Reheat covered at 350°F until warmed through.",
+  "faq": [
+   {
+    "q": "Can I use chicken thighs?",
+    "a": "Yes. Boneless thighs need about the same time, just confirm they reach 165°F."
+   },
+   {
+    "q": "What salsa works best?",
+    "a": "A chunky medium salsa gives great texture. Use mild or hot to suit your crowd."
+   },
+   {
+    "q": "Can I make this in a slow cooker?",
+    "a": "Yes. Cook on low for 4 hours, add the cheese at the end, and let it melt with the lid on."
+   }
+  ],
+  "tags": [
+   "most-popular"
+  ],
+  "alt": "Baked salsa chicken breasts topped with melted cheese and cilantro",
+  "photo": "https://easychickenrecipes.com/wp-content/uploads/2023/05/baked-salsa-chicken-recipe-4-of-7-edited-resized.jpg"
+ },
+ {
+  "slug": "instant-pot-whole-chicken-lemon-herb",
+  "title": "Instant Pot Whole Chicken",
+  "description": "A whole lemon herb chicken cooked in the Instant Pot until fall apart tender, with a quick broil at the end for golden skin.",
+  "intro": "Cooking a whole chicken in the Instant Pot feels like a small magic trick. In under an hour you get juicy meat, a pot of flavorful broth, and leftovers for days.\n\nThe skin will not crisp under pressure, so a few minutes under the broiler at the end fixes that right up. Carve it for dinner tonight and save the bones for soup later in the week.",
+  "course": "Dinners",
+  "method": "Instant Pot",
+  "methods": [
+   "Instant Pot"
+  ],
+  "type": "Main Dish",
+  "cut": "Whole",
+  "cuisine": "American",
+  "difficulty": "Intermediate",
+  "prep": 10,
+  "cook": 35,
+  "servings": 6,
+  "equipment": [
+   "6-quart Instant Pot",
+   "Trivet",
+   "Baking sheet",
+   "Instant read thermometer"
+  ],
+  "ingredientGroups": [
+   {
+    "name": "For the Chicken",
+    "items": [
+     {
+      "qty": 4,
+      "unit": "lb",
+      "name": "whole chicken, giblets removed"
+     },
+     {
+      "qty": 2,
+      "unit": "tbsp",
+      "name": "butter, softened"
+     },
+     {
+      "qty": 1,
+      "unit": "tbsp",
+      "name": "Italian seasoning"
+     },
+     {
+      "qty": 1,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 1,
+      "unit": "medium",
+      "name": "lemon, halved"
+     },
+     {
+      "qty": 4,
+      "unit": "cloves",
+      "name": "garlic, smashed"
+     },
+     {
+      "qty": 1,
+      "unit": "cup",
+      "name": "chicken broth"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "text": "Pat the chicken dry. Rub the softened butter all over the skin, then sprinkle with Italian seasoning and salt.",
+    "uses": [
+     "4 lb whole chicken",
+     "2 tbsp butter",
+     "1 tbsp Italian seasoning",
+     "1 tsp kosher salt"
+    ],
+    "tip": "Dry skin helps the butter and seasoning stick."
+   },
+   {
+    "text": "Place the lemon halves and garlic inside the cavity of the chicken.",
+    "uses": [
+     "1 lemon",
+     "4 cloves garlic"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Pour the chicken broth into the Instant Pot, set in the trivet, and place the chicken on top breast side up.",
+    "uses": [
+     "1 cup chicken broth"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Seal the lid and cook on high pressure for 25 minutes, about 6 minutes per pound. Let the pressure release naturally for 10 minutes, then quick release the rest.",
+    "uses": [],
+    "tip": null
+   },
+   {
+    "text": "Check that the thickest part of the thigh reaches 165°F. Transfer the chicken to a baking sheet.",
+    "uses": [],
+    "tip": "If it needs more time, seal and cook 3 minutes more."
+   },
+   {
+    "text": "Broil for 4 to 5 minutes until the skin is golden and crisp. Rest 10 minutes before carving.",
+    "uses": [],
+    "tip": null
+   }
+  ],
+  "notes": "Save the cooking liquid. Strain it and you have a rich broth for soups, rice, or gravy. A 5 pound bird needs about 30 minutes under pressure.",
+  "storage": "Refrigerate carved chicken up to 4 days. Freeze leftover meat and broth separately for up to 3 months.",
+  "faq": [
+   {
+    "q": "Will the skin get crispy in the Instant Pot?",
+    "a": "Not under pressure, which is why the quick broil at the end matters. It makes a big difference."
+   },
+   {
+    "q": "How long for a bigger chicken?",
+    "a": "Plan on about 6 minutes per pound at high pressure, then confirm 165°F in the thigh."
+   },
+   {
+    "q": "Can I cook it from frozen?",
+    "a": "Yes, add about 15 minutes to the pressure time and check the temperature carefully before serving."
+   }
+  ],
+  "tags": [
+   "reader-favorite"
+  ],
+  "alt": "Whole lemon herb chicken with golden skin on a platter",
+  "photo": "https://easychickenrecipes.com/wp-content/uploads/2023/07/instant-pot-whole-chicken-1-of-5-edited.jpg"
+ },
+ {
+  "slug": "buffalo-chicken-wraps",
+  "title": "Buffalo Chicken Wraps",
+  "description": "Spicy buffalo chicken rolled in soft tortillas with crunchy romaine, tomato, cheese, and cool ranch. A lunch that eats like wing night.",
+  "intro": "Buffalo wraps give you all the wing night flavors without the pile of bones and sticky fingers. The cool ranch and crunchy lettuce balance the heat so every bite lands just right.\n\nThey come together in minutes with cooked chicken, which makes them a lunchbox and game day favorite. Wrap them snug, slice on the diagonal, and they look like they came from a deli counter.",
+  "course": "Lunch",
+  "method": "30 Minutes or Less",
+  "methods": [
+   "30 Minutes or Less"
+  ],
+  "type": "Sandwiches",
+  "cut": "Breast",
+  "cuisine": "American",
+  "difficulty": "Beginner",
+  "prep": 10,
+  "cook": 5,
+  "servings": 4,
+  "equipment": [
+   "Mixing bowl",
+   "Skillet"
+  ],
+  "ingredientGroups": [
+   {
+    "name": "For the Wraps",
+    "items": [
+     {
+      "qty": 2,
+      "unit": "cups",
+      "name": "shredded cooked chicken"
+     },
+     {
+      "qty": 0.33,
+      "unit": "cup",
+      "name": "buffalo wing sauce"
+     },
+     {
+      "qty": 4,
+      "unit": "large",
+      "name": "flour tortillas"
+     },
+     {
+      "qty": 2,
+      "unit": "cups",
+      "name": "chopped romaine lettuce"
+     },
+     {
+      "qty": 1,
+      "unit": "medium",
+      "name": "tomato, diced"
+     },
+     {
+      "qty": 0.5,
+      "unit": "cup",
+      "name": "shredded cheddar cheese"
+     },
+     {
+      "qty": 0.25,
+      "unit": "cup",
+      "name": "ranch dressing"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "text": "Warm the shredded chicken in a skillet over medium heat, then stir in the buffalo sauce until every piece is coated and hot.",
+    "uses": [
+     "2 cups shredded chicken",
+     "0.33 cup buffalo sauce"
+    ],
+    "tip": "Warming the chicken helps the sauce cling instead of pooling."
+   },
+   {
+    "text": "Warm the tortillas for a few seconds so they roll without cracking.",
+    "uses": [
+     "4 flour tortillas"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Spread ranch dressing down the center of each tortilla.",
+    "uses": [
+     "0.25 cup ranch dressing"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Layer on the buffalo chicken, romaine, tomato, and cheddar.",
+    "uses": [
+     "2 cups romaine",
+     "1 tomato",
+     "0.5 cup cheddar"
+    ],
+    "tip": null
+   },
+   {
+    "text": "Fold in the sides and roll up snugly. Slice in half on the diagonal and serve.",
+    "uses": [],
+    "tip": null
+   }
+  ],
+  "notes": "Crispy chicken tenders sliced into strips make an extra crunchy version. Blue cheese dressing can swap in for ranch if that is your team.",
+  "storage": "Best eaten right after rolling. If packing ahead, keep the filling and tortillas separate and assemble at lunch.",
+  "faq": [
+   {
+    "q": "Can I use rotisserie chicken?",
+    "a": "Yes, it shreds easily and soaks up the buffalo sauce well."
+   },
+   {
+    "q": "How do I keep wraps from getting soggy?",
+    "a": "Drain juicy tomatoes, do not overload the sauce, and add lettuce as a barrier layer."
+   },
+   {
+    "q": "Can I make these spicier?",
+    "a": "Add extra buffalo sauce or a few dashes of hot sauce to the chicken."
+   }
+  ],
+  "tags": [
+   "game-day"
+  ],
+  "alt": "Buffalo chicken wraps sliced to show lettuce tomato and cheese",
+  "photo": "https://easychickenrecipes.com/wp-content/uploads/2021/02/buffalo-chicken-wrap-recipe-6.jpg"
+ }
+]

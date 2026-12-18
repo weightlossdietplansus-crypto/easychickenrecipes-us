@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+import Card from '../../components/Card.astro';
+import { recipes, slugify } from '../../data/site.js';
+export function getStaticPaths(){
+  return [...new Set(recipes.map(r=>r.difficulty))].map(d=>({params:{slug:slugify(d)},props:{label:d,items:recipes.filter(r=>r.difficulty===d)}}));
+}
+const { label, items } = Astro.props;
+---
+<Base title={`${label} Chicken Recipes | Easy Chicken Recipes`} description={`${label} friendly easy chicken recipes with clear steps, short ingredient lists and real photos.`}>
+<section class="block"><div class="wrap">
+<p class="crumbs"><a href="/">Home</a> / <a href="/recipes/">Recipes</a> / {label}</p>
+<h1>{label} Chicken Recipes</h1>
+<p>{items.length} recipes at this level. Start here, build confidence, and dinner gets easier every week.</p>
+<div class="grid4">{items.map(r=>(<Card r={r} />))}</div>
+</div></section>
+</Base>

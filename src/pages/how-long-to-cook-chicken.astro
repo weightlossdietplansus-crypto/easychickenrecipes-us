@@ -1,0 +1,50 @@
+---
+import Base from '../layouts/Base.astro';
+import Card from '../components/Card.astro';
+import { recipes } from '../data/site.js';
+const faq=[
+ {q:'What temperature should chicken reach?',a:'Chicken is safe to eat at 165°F in the thickest part. Use an instant-read thermometer and check away from bone.'},
+ {q:'Should I rest chicken after cooking?',a:'Yes. Rest chicken 5 to 10 minutes before slicing so the juices stay in the meat instead of running onto the board.'},
+ {q:'Why is my chicken dry?',a:'It usually cooked past 165°F. Pull it as soon as the thermometer reads 165°F, and remember carryover heat adds a few degrees while it rests.'},
+];
+const schema={"@context":"https://schema.org","@type":"FAQPage","mainEntity":faq.map(f=>({"@type":"Question","name":f.q,"acceptedAnswer":{"@type":"Answer","text":f.a}}))};
+---
+<Base title="How Long to Cook Chicken | Easy Chicken Recipes" description="Master chicken cooking times chart for oven, air fryer, slow cooker, Instant Pot and grill, with the safe 165°F internal temperature." schema={schema}>
+<section class="block"><div class="wrap" style="max-width:900px">
+<p class="crumbs"><a href="/">Home</a> / Guides / How Long to Cook Chicken</p>
+<h1>How Long to Cook Chicken</h1>
+<p>Use this chart as your starting point, then confirm with a thermometer. Chicken is done at <b>165°F</b> in the thickest part, every time, no guessing.</p>
+<h2>Oven Baked at 400°F</h2>
+<table class="chart"><tr><th>Cut</th><th>Time</th><th>Notes</th></tr>
+<tr><td>Boneless breasts</td><td>20 to 25 minutes</td><td>Pound to even thickness for best results</td></tr>
+<tr><td>Bone-in thighs</td><td>35 to 45 minutes</td><td>Skin gets crispest uncovered</td></tr>
+<tr><td>Drumsticks</td><td>35 to 40 minutes</td><td>Turn once halfway</td></tr>
+<tr><td>Wings</td><td>40 to 45 minutes</td><td>Bake on a rack for crisp skin</td></tr>
+<tr><td>Whole chicken, 4 lb</td><td>70 to 85 minutes</td><td>Rest 15 minutes before carving</td></tr></table>
+<h2>Air Fryer at 380°F</h2>
+<table class="chart"><tr><th>Cut</th><th>Time</th><th>Notes</th></tr>
+<tr><td>Boneless breasts</td><td>16 to 20 minutes</td><td>Flip halfway</td></tr>
+<tr><td>Thighs</td><td>18 to 22 minutes</td><td>Skin side up first</td></tr>
+<tr><td>Wings</td><td>22 to 26 minutes</td><td>Shake basket twice</td></tr>
+<tr><td>Tenders</td><td>10 to 12 minutes</td><td>Do not crowd the basket</td></tr></table>
+<h2>Slow Cooker</h2>
+<table class="chart"><tr><th>Cut</th><th>Low</th><th>High</th></tr>
+<tr><td>Boneless breasts</td><td>3 to 4 hours</td><td>1.5 to 2.5 hours</td></tr>
+<tr><td>Thighs</td><td>4 to 5 hours</td><td>2.5 to 3.5 hours</td></tr>
+<tr><td>Whole chicken</td><td>6 to 7 hours</td><td>3.5 to 4.5 hours</td></tr></table>
+<h2>Instant Pot, High Pressure</h2>
+<table class="chart"><tr><th>Cut</th><th>Time</th><th>Release</th></tr>
+<tr><td>Boneless breasts</td><td>8 to 10 minutes</td><td>Natural release 5 minutes</td></tr>
+<tr><td>Thighs</td><td>10 to 12 minutes</td><td>Natural release 5 minutes</td></tr>
+<tr><td>Whole chicken, 4 lb</td><td>24 to 28 minutes</td><td>Natural release 15 minutes</td></tr></table>
+<h2>Grilled, Medium-High Heat</h2>
+<table class="chart"><tr><th>Cut</th><th>Time</th><th>Notes</th></tr>
+<tr><td>Boneless breasts</td><td>6 to 8 minutes per side</td><td>Oil grates well</td></tr>
+<tr><td>Thighs</td><td>7 to 9 minutes per side</td><td>Watch for flare-ups</td></tr>
+<tr><td>Drumsticks</td><td>25 to 30 minutes total</td><td>Turn often, finish over indirect heat</td></tr></table>
+<h2>Frequently Asked Questions</h2>
+{faq.map(f=>(<details class="faq"><summary>{f.q}</summary><p>{f.a}</p></details>))}
+<h2>Put It Into Practice</h2>
+<div class="grid4">{recipes.slice(0,4).map(r=>(<Card r={r} />))}</div>
+</div></section>
+</Base>

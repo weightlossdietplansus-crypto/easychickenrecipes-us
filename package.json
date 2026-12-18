@@ -1,0 +1,1 @@
+{"name":"easychickenrecipes-us","type":"module","private":true,"scripts":{"dev":"astro dev","build":"astro build","check-copy":"node scripts/check-copy.mjs"},"dependencies":{"astro":"^5.0.0","@astrojs/sitemap":"^3.2.0"}}

@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import { recipes } from '../data/site.js';
+---
+<Base title="About Us | Easy Chicken Recipes" description="Easy Chicken Recipes shares simple US chicken dinners made with 10 ingredients or less, tested for busy home cooks.">
+<section class="block"><div class="wrap" style="max-width:820px">
+<p class="crumbs"><a href="/">Home</a> / About Us</p><h1>About Easy Chicken Recipes</h1>
+<p>Easy Chicken Recipes exists for one reason: dinner should be doable on a Tuesday. We publish simple chicken recipes made with 10 ingredients or less, written in clear steps with US measurements and Fahrenheit temperatures.</p>
+<h2>Our Recipe Testing Standards</h2>
+<p>Every recipe is developed and tested in a home kitchen before it is published. We check that ingredient amounts are realistic, that timings match what a home cook will actually experience, and that chicken is cooked to a safe 165°F internal temperature. If a recipe needs a special pan or tool, we list it in the equipment section up front.</p>
+<h2>Our Editorial Process</h2>
+<p>Recipes are written by our recipe developer, <a href="/author/izabela/" style="text-decoration:underline">Izabela</a>, then edited for clarity. Ingredient lists are grouped so you can shop and prep in order. Notes cover substitutions, make-ahead options and storage, because leftovers are part of real life.</p>
+<p>We currently have {recipes.length} published recipes across oven baked, air fryer, slow cooker, Instant Pot, grilled, sheet pan, one pot and fried methods. New recipes are added regularly.</p>
+<h2>Say Hello</h2>
+<p>Questions, corrections and recipe requests are welcome at <a href="mailto:info@easychickenrecipes.us" style="text-decoration:underline">info@easychickenrecipes.us</a> or through our <a href="/contact-us/" style="text-decoration:underline">contact page</a>.</p>
+</div></section>
+</Base>

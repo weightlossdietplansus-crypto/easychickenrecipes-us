@@ -1,0 +1,48 @@
+---
+import { recipes, img } from '../../data/site.js';
+import '../../styles/global.css';
+export function getStaticPaths(){ return recipes.map(r=>({params:{slug:r.slug},props:{r}})); }
+const { r } = Astro.props;
+const fmtQty = q => q===null?'':({0.25:'1/4',0.5:'1/2',0.75:'3/4'}[q] ?? String(q));
+---
+<!doctype html><html lang="en-US"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Print: {r.title} | Easy Chicken Recipes</title><meta name="robots" content="noindex" />
+<style>body{max-width:820px;margin:0 auto;padding:20px}.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--cream);border:1px solid var(--border);border-radius:14px;padding:14px;margin-bottom:20px}.toolbar label{font-size:14px;font-weight:600}@media print{.toolbar{display:none}}</style>
+</head><body>
+<div class="toolbar">
+<a class="btn ghost" href={`/${r.slug}/`}>Go Back</a>
+<a class="btn ghost" href={`mailto:?subject=${encodeURIComponent(r.title)}&body=${encodeURIComponent('https://easychickenrecipes.us/'+r.slug+'/')}`}>Email Link</a>
+<button class="btn" type="button" onclick="window.print()">Print</button>
+<label><input type="checkbox" data-toggle="p-image" checked /> Recipe Image</label>
+<label><input type="checkbox" data-toggle="p-equipment" checked /> Equipment</label>
+<label><input type="checkbox" data-toggle="p-steps-img" checked /> Instruction Images</label>
+<label><input type="checkbox" data-toggle="p-notes" checked /> Notes</label>
+<label><input type="checkbox" data-toggle="p-nutrition" checked /> Nutrition Label</label>
+<span class="scaler"><button type="button" id="down" aria-label="Fewer servings">−</button><span id="servLabel">{r.servings} servings</span><button type="button" id="up" aria-label="More servings">+</button></span>
+<span>Text: <button type="button" data-size="15">Smaller</button> <button type="button" data-size="17">Normal</button> <button type="button" data-size="19">Larger</button></span>
+</div>
+<main id="printMain">
+<h1>{r.title}</h1><p>{r.description}</p>
+<p class="meta">Prep {r.prep} mins · Cook {r.cook} mins · Total {r.prep+r.cook} mins · {r.course} · {r.cuisine} · By Izabela</p>
+<img id="p-image" src={img(r,'top')} alt={r.alt} width="1200" height="800" style="border-radius:14px;width:100%" />
+<div id="p-equipment"><h2>Equipment</h2><ul>{r.equipment.map(e=>(<li>{e}</li>))}</ul></div>
+<h2>Ingredients</h2>
+{r.ingredientGroups.map(g=>(<div><h3>{g.name}</h3><ul>{g.items.map(i=>(<li><span class="qty" data-qty={i.qty ?? ''}>{fmtQty(i.qty)}</span> {i.unit} {i.name}</li>))}</ul></div>))}
+<h2>Instructions</h2>
+<div id="p-steps-img"><img src={img(r,'card')} alt={r.alt} width="800" height="600" style="border-radius:14px;max-width:420px" loading="lazy" /></div>
+<ol>{r.steps.map(s=>(<li style="margin:12px 0">{s.text}{s.uses?.length>0 && <div class="meta">Uses: {s.uses.join(', ')}</div>}{s.tip && <div class="tip"><b>Tip:</b> {s.tip}</div>}</li>))}</ol>
+<div id="p-notes"><h2>Notes</h2><p>{r.notes}</p><p>{r.storage}</p></div>
+<div id="p-nutrition"><h2>Nutrition Label</h2><p>Nutrition values are not listed for this recipe yet. We only publish calories when they have been calculated for the exact ingredients.</p></div>
+<p class="meta">From Easy Chicken Recipes, easychickenrecipes.us/{r.slug}/</p>
+</main>
+<script define:vars={{ baseServings: r.servings }}>
+let servings=baseServings;
+const frac={0.25:'1/4',0.5:'1/2',0.75:'3/4'};
+function fmt(q){const w=Math.floor(q);const rem=Math.round((q-w)*100)/100;return frac[rem]?(w?w+' '+frac[rem]:frac[rem]):String(Math.round(q*100)/100);}
+function render(){document.getElementById('servLabel').textContent=servings+' servings';document.querySelectorAll('.qty').forEach(el=>{const q=parseFloat(el.dataset.qty);if(!isNaN(q))el.textContent=fmt(q*servings/baseServings);});}
+document.getElementById('up').addEventListener('click',()=>{servings=Math.min(24,servings+1);render();});
+document.getElementById('down').addEventListener('click',()=>{servings=Math.max(1,servings-1);render();});
+document.querySelectorAll('[data-toggle]').forEach(cb=>cb.addEventListener('change',()=>{document.getElementById(cb.dataset.toggle).style.display=cb.checked?'':'none';}));
+document.querySelectorAll('[data-size]').forEach(b=>b.addEventListener('click',()=>{document.getElementById('printMain').style.fontSize=b.dataset.size+'px';}));
+</script>
+</body></html>

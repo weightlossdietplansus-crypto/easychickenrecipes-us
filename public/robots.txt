@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://easychickenrecipes.us/sitemap-index.xml

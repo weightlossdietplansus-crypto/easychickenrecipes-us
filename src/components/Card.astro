@@ -1,0 +1,8 @@
+---
+import { img, ingCount, totalTime } from '../data/site.js';
+const { r } = Astro.props;
+---
+<article class="card"><a href={`/${r.slug}/`}>
+<img src={img(r,'card')} alt={r.alt} width="800" height="600" loading="lazy" />
+<div class="pad"><h3>{r.title}</h3><div class="meta">{totalTime(r)} min · {ingCount(r)} ingredients · {r.difficulty}</div></div>
+</a></article>

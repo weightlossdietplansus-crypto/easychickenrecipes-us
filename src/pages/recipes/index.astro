@@ -1,0 +1,46 @@
+---
+import Base from '../../layouts/Base.astro';
+import Card from '../../components/Card.astro';
+import { recipes, ingCount, totalTime } from '../../data/site.js';
+const uniq = k => [...new Set(recipes.flatMap(r=>Array.isArray(r[k])?r[k]:[r[k]]))].sort();
+const data = recipes.map(r=>({slug:r.slug,title:r.title,course:r.course,methods:r.methods,type:r.type,cut:r.cut,cuisine:r.cuisine,difficulty:r.difficulty,ing:ingCount(r),time:totalTime(r)}));
+---
+<Base title="Recipe Index | Easy Chicken Recipes" description="Browse easy chicken recipes by course, method, type, cut, cuisine, difficulty and ingredient count, with live filters and instant search.">
+<section class="block"><div class="wrap">
+<p class="crumbs"><a href="/">Home</a> / Recipe Index</p>
+<h1>Recipe Index</h1>
+<p>Browse our favorite easy chicken recipes by course, method, type, cut of chicken and cuisine. Use the filters to narrow things down, or search by name. We have something for everyone, so stay a while and get hungry.</p>
+<div class="filters">
+<input id="q" type="search" placeholder="Search recipes..." aria-label="Search recipes" />
+<select id="f-course" aria-label="Course"><option value="">All Courses</option>{uniq('course').map(v=>(<option>{v}</option>))}</select>
+<select id="f-method" aria-label="Method"><option value="">All Methods</option>{uniq('methods').map(v=>(<option>{v}</option>))}</select>
+<select id="f-type" aria-label="Type"><option value="">All Types</option>{uniq('type').map(v=>(<option>{v}</option>))}</select>
+<select id="f-cut" aria-label="Cut"><option value="">All Cuts</option>{uniq('cut').map(v=>(<option>{v}</option>))}</select>
+<select id="f-cuisine" aria-label="Cuisine"><option value="">All Cuisines</option>{uniq('cuisine').map(v=>(<option>{v}</option>))}</select>
+<select id="f-difficulty" aria-label="Difficulty"><option value="">All Difficulties</option>{uniq('difficulty').map(v=>(<option>{v}</option>))}</select>
+<select id="f-ing" aria-label="Ingredients"><option value="">Any Ingredients</option><option value="5">5 or Less</option><option value="7">7 or Less</option><option value="10">10 or Less</option></select>
+</div>
+<p class="meta" id="count"></p>
+<div class="grid4" id="grid">{recipes.map(r=>(<div data-slug={r.slug}><Card r={r} /></div>))}</div>
+<p id="empty" style="display:none">No recipes match those filters yet. Try clearing one filter.</p>
+</div></section>
+<script define:vars={{ data }}>
+const bySlug=Object.fromEntries(data.map(r=>[r.slug,r]));
+const params=new URLSearchParams(location.search);
+if(params.get('q'))document.getElementById('q').value=params.get('q');
+function apply(){
+ const q=document.getElementById('q').value.trim().toLowerCase();
+ const v=id=>document.getElementById(id).value;
+ let shown=0;
+ document.querySelectorAll('#grid > div').forEach(el=>{
+  const r=bySlug[el.dataset.slug];
+  const ok=(!q||r.title.toLowerCase().includes(q))&&(!v('f-course')||r.course===v('f-course'))&&(!v('f-method')||r.methods.includes(v('f-method')))&&(!v('f-type')||r.type===v('f-type'))&&(!v('f-cut')||r.cut===v('f-cut'))&&(!v('f-cuisine')||r.cuisine===v('f-cuisine'))&&(!v('f-difficulty')||r.difficulty===v('f-difficulty'))&&(!v('f-ing')||r.ing<=Number(v('f-ing')));
+  el.style.display=ok?'':'none'; if(ok)shown++;
+ });
+ document.getElementById('count').textContent=shown+' recipes';
+ document.getElementById('empty').style.display=shown?'none':'block';
+}
+document.querySelectorAll('.filters input,.filters select').forEach(el=>el.addEventListener('input',apply));
+apply();
+</script>
+</Base>

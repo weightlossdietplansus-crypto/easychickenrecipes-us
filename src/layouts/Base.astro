@@ -1,0 +1,82 @@
+---
+import '../styles/global.css';
+import { recipes, catUrl } from '../data/site.js';
+const { title, description, canonical, ogImage, schema } = Astro.props;
+const url = canonical || new URL(Astro.url.pathname, 'https://easychickenrecipes.us').href;
+const mega = [
+ ['Course',['Appetizers','Dinners','Lunch']],
+ ['Method',['30 Minutes or Less','Air Fryer','Oven Baked','Grilled','Instant Pot','One Pot','Sheet Pan','Slow Cooker','Fried']],
+ ['Type',['Casseroles','Pasta','Soups','Salads','Sandwiches','Tacos','Wings']],
+ ['Ease & Difficulty',['Beginner','5 Ingredients or Less','7 Ingredients or Less','10 Ingredients or Less']],
+];
+const searchData = recipes.map(r=>({t:r.title,s:r.slug}));
+---
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>{title}</title>
+<meta name="description" content={description} />
+<link rel="canonical" href={url} />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:url" content={url} />
+{ogImage && <meta property="og:image" content={new URL(ogImage,'https://easychickenrecipes.us').href} />}
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+{schema && <script type="application/ld+json" set:html={JSON.stringify(schema)} />}
+</head>
+<body>
+<div class="adslot" aria-hidden="true"></div>
+<div class="utility"><div class="wrap">
+<div class="socials">
+<a href="https://www.facebook.com/" aria-label="Facebook"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a>
+<a href="https://www.instagram.com/" aria-label="Instagram"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor"/></svg></a>
+<a href="https://www.pinterest.com/" aria-label="Pinterest"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3a9 9 0 0 0-3.3 17.4c-.1-.8-.2-2 .1-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.4 1.8-2.4.9 0 1.3.6 1.3 1.4 0 .9-.6 2.2-.9 3.4-.2 1 .5 1.9 1.6 1.9 1.9 0 3.3-2 3.3-4.8 0-2.5-1.8-4.3-4.4-4.3a4.6 4.6 0 0 0-4.7 4.6c0 .9.3 1.9.8 2.4l-.3 1.2c-.1.4-.3.5-.7.3-1.2-.6-2-2.3-2-3.8 0-3.1 2.2-5.9 6.5-5.9 3.4 0 6 2.4 6 5.7 0 3.4-2.1 6.1-5.1 6.1-1 0-1.9-.5-2.3-1.1l-.6 2.4c-.2.9-.8 2-1.2 2.6A9 9 0 1 0 12 3z"/></svg></a>
+<a href="https://www.youtube.com/" aria-label="YouTube"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 8.2a2.8 2.8 0 0 0-2-2C18.3 5.8 12 5.8 12 5.8s-6.3 0-8 .4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1.6 12 29 29 0 0 0 2 15.8a2.8 2.8 0 0 0 2 2c1.7.4 8 .4 8 .4s6.3 0 8-.4a2.8 2.8 0 0 0 2-2 29 29 0 0 0 .4-3.8 29 29 0 0 0-.4-3.8zM9.8 15.3V8.7L15.5 12z"/></svg></a>
+</div>
+<div><a href="/recipes/">Most Recent</a><a href="/about-us/">About Us</a><a href="/contact-us/">Contact Us</a></div>
+</div></div>
+<header class="site"><div class="headrow">
+<a class="logo" href="/"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align:-4px"><circle cx="12" cy="12" r="10" fill="#F4B41A"/><path d="M7 15c2-4 6-7 10-7-1 4-4 8-8 9l-2-2z" fill="#1F2421"/></svg> Easy Chicken <span class="y">Recipes</span><small>EASYCHICKENRECIPES.US</small></a>
+<nav class="main">
+<span class="mega"><a href="/recipes/" aria-haspopup="true">Recipes ▾</a>
+<span class="megapanel">{mega.map(([h,items])=>(<span><h4>{h}</h4>{items.map(i=>(<a href={i==='Beginner'?'/recipe-difficulty/beginner/':catUrl(i)}>{i}</a>))}</span>))}</span></span>
+<a href="/recipes/">Recipe Index</a>
+<a href={catUrl('30 Minutes or Less')}>30-Min Meals</a>
+<a href="/recipe-category/oven-baked/">Oven Baked</a>
+<a href="/recipe-difficulty/beginner/">Beginner</a>
+<a href={catUrl('Dinners')}>Dinners</a>
+<a href={catUrl('Game Day')}>Game Day</a>
+</nav>
+<button class="btn searchbtn" id="searchToggle" type="button">Search</button>
+</div>
+<div class="searchbar" id="searchBar"><div class="wrap">
+<input id="siteSearch" type="search" placeholder="Search Recipes..." aria-label="Search recipes" />
+<div id="searchResults"></div>
+</div></div>
+</header>
+<main><slot /></main>
+<footer class="site"><div class="wrap">
+<div style="padding:28px 0 0;text-align:center"><h3 style="margin:0 0 6px">Get new easy chicken dinners in your inbox</h3>
+<form class="newsletter-form" style="display:flex;gap:10px;max-width:520px;margin:12px auto 0"><input type="email" required placeholder="Email address" aria-label="Email address" style="flex:1;padding:12px 18px;border-radius:999px;border:0" /><button class="btn" type="submit">Join Free</button></form></div>
+<div class="cols">
+<div><div class="logo" style="color:#fff">Easy Chicken <span class="y">Recipes</span></div><p style="color:#ccc">Simple chicken recipes made with 10 ingredients or less, written for busy US home cooks.</p></div>
+<div><h4>Recipes</h4><a href="/recipes/">Recipe Index</a><a href={catUrl('Dinners')}>Dinners</a><a href={catUrl('Appetizers')}>Appetizers</a><a href={catUrl('Game Day')}>Game Day</a></div>
+<div><h4>By Method</h4><a href="/recipe-category/oven-baked/">Oven Baked</a><a href={catUrl('Air Fryer')}>Air Fryer</a><a href={catUrl('Slow Cooker')}>Slow Cooker</a><a href={catUrl('Instant Pot')}>Instant Pot</a><a href={catUrl('One Pot')}>One Pot</a></div>
+<div><h4>Company</h4><a href="/about-us/">About Us</a><a href="/author/izabela/">Meet Izabela</a><a href="/contact-us/">Contact Us</a><a href="/how-long-to-cook-chicken/">Chicken Cooking Times</a></div>
+<div><h4>Legal</h4><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-and-conditions/">Terms and Conditions</a></div>
+</div>
+<div style="border-top:1px solid #333;padding:16px 0;font-size:13px;color:#bbb">© 2026 Easy Chicken Recipes. All rights reserved.</div>
+</div></footer>
+<script define:vars={{ searchData }}>
+const bar=document.getElementById('searchBar'),input=document.getElementById('siteSearch'),res=document.getElementById('searchResults');
+document.getElementById('searchToggle').addEventListener('click',()=>{bar.classList.toggle('open');input.focus();});
+input.addEventListener('input',()=>{const q=input.value.trim().toLowerCase();if(q.length<2){res.innerHTML='';return;}
+res.innerHTML=searchData.filter(r=>r.t.toLowerCase().includes(q)).slice(0,8).map(r=>`<a class="card" style="padding:14px;font-weight:700" href="/${r.s}/">${r.t}</a>`).join('')||'<p>No matches yet. Try chicken, wings or pasta.</p>';});
+document.querySelectorAll('.newsletter-form').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const em=f.querySelector('input').value;window.location.href='mailto:info@easychickenrecipes.us?subject='+encodeURIComponent('Newsletter signup')+'&body='+encodeURIComponent('Please add '+em+' to the Easy Chicken Recipes newsletter and send the free printable meal planner.');}));
+</script>
+</body>
+</html>

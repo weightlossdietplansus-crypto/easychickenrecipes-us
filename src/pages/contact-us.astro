@@ -1,0 +1,20 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Contact Us | Easy Chicken Recipes" description="Contact Easy Chicken Recipes with questions, corrections and recipe requests.">
+<section class="block"><div class="wrap" style="max-width:720px">
+<p class="crumbs"><a href="/">Home</a> / Contact Us</p><h1>Contact Us</h1>
+<p>We read every message. For the fastest reply, email <a href="mailto:info@easychickenrecipes.us" style="text-decoration:underline;font-weight:700">info@easychickenrecipes.us</a>, or use the form below and it will open in your email app.</p>
+<form id="contactForm" style="display:grid;gap:14px;margin-top:20px">
+<label>Your name<input name="name" required style="display:block;width:100%;padding:12px 16px;border:1px solid var(--border);border-radius:12px;margin-top:6px" /></label>
+<label>Your email<input name="email" type="email" required style="display:block;width:100%;padding:12px 16px;border:1px solid var(--border);border-radius:12px;margin-top:6px" /></label>
+<label>Subject<input name="subject" required style="display:block;width:100%;padding:12px 16px;border:1px solid var(--border);border-radius:12px;margin-top:6px" /></label>
+<label>Message<textarea name="message" rows="6" required style="display:block;width:100%;padding:12px 16px;border:1px solid var(--border);border-radius:12px;margin-top:6px"></textarea></label>
+<button class="btn" type="submit" style="justify-self:start">Send Message</button>
+</form>
+<script>
+document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);
+window.location.href='mailto:info@easychickenrecipes.us?subject='+encodeURIComponent(f.get('subject'))+'&body='+encodeURIComponent(f.get('message')+'\n\nFrom '+f.get('name')+' ('+f.get('email')+')');});
+</script>
+</div></section>
+</Base>
