@@ -9,17 +9,18 @@ const latest = recipes.slice(0,8);
 const seasonal = pick(byTag('seasonal'),8,recipes.slice(8,16));
 const pinned = pick(byTag('pinned'),8,recipes.slice(16,24));
 const gameDay = pick(byTag('game-day'),6,recipes.filter(r=>r.course==='Appetizers'));
-const popular = pick(byTag('most-popular'),8,recipes.slice(24,32));
+const popular = pick(byTag('most-popular').filter(r=>r.slug!==featured.slug),8,recipes.slice(24,32));
 const easiest = recipes.filter(r=>ingCount(r)<=5).slice(0,4);
-const onePot = recipes.find(r=>r.methods.includes('One Pot')) || recipes[1];
+// Distinct One Pot banner dish: never the Tuscan hero recipe.
+const onePot = recipes.find(r=>r.slug==='chicken-jambalaya') || recipes.find(r=>r.methods.includes('One Pot') && r.slug!==featured.slug) || recipes[1];
 const avgIng = (recipes.reduce((n,r)=>n+ingCount(r),0)/recipes.length).toFixed(1);
 const tiles = [['Oven Baked','Oven Baked'],['One Pot','One Pot'],['Air Fryer','Air Fryer'],['Pasta','Pasta'],['Fried','Fried']];
-const usedTiles=new Set(); const tileImg = label => { const r = recipes.find(x=>(x.type===label||x.methods.includes(label)) && !usedTiles.has(x.slug)) || recipes.find(x=>!usedTiles.has(x.slug)) || recipes[0]; usedTiles.add(r.slug); return img(r,'tile'); };
+const usedTiles=new Set([featured.slug]); const tileImg = label => { const r = recipes.find(x=>(x.type===label||x.methods.includes(label)) && !usedTiles.has(x.slug)) || recipes.find(x=>!usedTiles.has(x.slug)) || recipes[0]; usedTiles.add(r.slug); return img(r,'tile'); };
 const methods = ['Oven Baked','One Pot','Sheet Pan','Grilled','Slow Cooker','Air Fryer'];
 const catCount = label => recipes.filter(r=>r.type===label||r.methods.includes(label)).length;
 const fiveCount = recipes.filter(r=>ingCount(r)<=5).length;
-const collage = [featured, ...recipes.filter(r=>r.slug!==featured.slug).slice(4,6)];
-const gameDayHero = gameDay[0] || recipes[2];
+const collage = recipes.filter(r=>r.slug!==featured.slug).slice(10,13);
+const gameDayHero = byTag('game-day')[6] || gameDay[0] || recipes[2];
 const schema = {"@context":"https://schema.org","@type":"WebSite","name":"Easy Chicken Recipes","url":"https://easychickenrecipes.us/","potentialAction":{"@type":"SearchAction","target":"https://easychickenrecipes.us/recipes/?q={search_term_string}","query-input":"required name=search_term_string"}};
 ---
 <Base title="Easy Chicken Recipes | Simple Chicken Dinners with 10 Ingredients or Less" description="Simple chicken recipes made with 10 ingredients or less. Easy US weeknight dinners, wings, soups, pasta and more with clear steps and real photos." ogImage={img(featured,'hero')} schema={schema}>
@@ -100,7 +101,7 @@ const schema = {"@context":"https://schema.org","@type":"WebSite","name":"Easy C
 <div class="grid3">{gameDay.map(r=>(<article class="card"><a href={`/${r.slug}/`}><img src={img(r,'card')} alt={r.alt} width="800" height="600" loading="lazy" /><div class="pad"><h3>{r.title}</h3><p class="meta">{r.description}</p><span class="btn" style="padding:7px 16px;font-size:13px">Get Recipe</span></div></a></article>))}</div></div></section>
 
 <section class="block" style="padding-top:0"><div class="wrap"><div class="banner photo-bg">
-<img src={img(onePot,'hero')} alt={onePot.alt} width="1280" height="720" loading="lazy" />
+<img src="/images/one-pot-chicken-jambalaya-banner.webp" alt="One pot chicken jambalaya with rice, peppers and sausage in a Dutch oven" width="1440" height="720" loading="lazy" />
 <div class="pad"><p class="eyebrow">Save the Dishes</p>
 <h2>One Pot Dinners</h2><p>Family friendly meals made in just one pan or pot for simple prep and minimal cleanup.</p>
 <a class="btn" href={catUrl('One Pot')}>Browse All One Pot Recipes</a></div>
