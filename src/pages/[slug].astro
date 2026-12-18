@@ -50,7 +50,7 @@ const schema = [
 <div class="recipe-card" id="recipe-card">
 <div class="rc-head">
 <div class="rc-title"><span class="mark" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#D99B0C" stroke-width="1.8"><path d="M7 3v7M4.5 3v4a2.5 2.5 0 0 0 5 0V3M7 12v9M17 3c-1.7 1.8-2.5 4.4-2.5 7 0 2 .8 3 2.5 3v8M17 3v18"/></svg></span>
-<div><h2>{r.title}</h2><p>{r.description}</p></div></div>
+<div><h2>{r.title}</h2><p>{r.cardSummary || r.description}</p></div></div>
 <div class="times">
 <div><span class="t-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><small>Prep Time</small><b>{fmtTime(r.prep)}</b></div>
 <div><span class="t-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 11h16l-1.5 8h-13z"/><path d="M8 11c0-3 1.8-5 4-5s4 2 4 5M12 3v1"/></svg></span><small>Cook Time</small><b>{fmtTime(r.cook)}</b></div>
@@ -65,7 +65,7 @@ const schema = [
 <div class="rc-cols">
 <div><h3>Ingredients</h3>
 {r.ingredientGroups.map(g=>(<div class="ing"><h4>{g.name}</h4>{g.items.map(i=>(<label><input type="checkbox" /><span><span class="qty" data-qty={i.qty ?? ''}>{fmtQty(i.qty)}</span> {i.unit} {i.name}</span></label>))}</div>))}
-<p class="meta">Check off ingredients as you go.</p>
+<p class="meta">Check off ingredients as you go. Basic pantry staples like salt, pepper, oil and water are listed for clarity but do not count toward our 10 ingredients or less badge.</p>
 <h4>Equipment</h4><ul>{r.equipment.map(e=>(<li>{e}</li>))}</ul>
 <p><button class="btn ghost" type="button" id="copyIng">Copy Ingredients</button></p>
 </div>
@@ -88,7 +88,7 @@ const schema = [
 <div><h3 style="margin:0 0 6px">Hi, I'm Izabela!</h3>
 <p style="margin:0">I share easy, family-friendly chicken recipes made with simple ingredients.</p></div></div>
 <p style="margin:16px 0 0"><a class="btn" href="/author/izabela/">More About Me</a></p></div>
-<div class="side-box"><h3>You May Also Like</h3><div class="rel">{related.map(x=>(<a href={`/${x.slug}/`}><span class="thumbwrap"><img src={img(x,'card')} alt={x.alt} width="800" height="600" loading="lazy" /><span class="tbadge">{fmtTime(x.prep+x.cook)}</span></span><span><b>{x.title}</b><span class="meta">{fmtTime(x.prep+x.cook)} · {ingCount(x)} ingredients · {x.difficulty}</span></span></a>))}</div></div>
+<div class="side-box"><h3>More Chicken Dinners</h3><div class="rel">{related.map(x=>(<a href={`/${x.slug}/`}><span class="thumbwrap"><img src={img(x,'card')} alt={x.alt} width="800" height="600" loading="lazy" /><span class="tbadge">{fmtTime(x.prep+x.cook)}</span></span><span><b>{x.title}</b><span class="meta">{fmtTime(x.prep+x.cook)} · {ingCount(x)} ingredients · {x.difficulty}</span></span></a>))}</div></div>
 <div class="side-box cream"><span class="nl-ico" style="margin:0 auto 12px;width:56px;height:56px;border-radius:50%;background:#fff;border:2px dashed var(--yellow);display:flex;align-items:center;justify-content:center;color:var(--yellow-d)" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></span><h3>Get New Recipes</h3><p>Get easy chicken dinner ideas delivered to your inbox, plus the free printable meal planner.</p>
 <form class="newsletter-form" style="display:grid;gap:10px"><input type="email" required placeholder="Your email address" aria-label="Email address" style="padding:12px 14px;border-radius:10px;border:1px solid var(--border);font-size:15px" /><button class="btn" type="submit" style="justify-content:center">Subscribe</button></form>
 <p class="meta">No spam. Unsubscribe anytime.</p></div>

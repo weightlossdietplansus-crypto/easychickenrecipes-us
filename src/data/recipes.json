@@ -74,6 +74,16 @@
       "qty": 0.5,
       "unit": "cup",
       "name": "grated Parmesan cheese"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.25,
+      "unit": "tsp",
+      "name": "black pepper"
      }
     ]
    }
@@ -84,7 +94,9 @@
     "uses": [
      "1.5 lb chicken thighs",
      "1 tbsp olive oil",
-     "1 tsp Italian seasoning"
+     "1 tsp Italian seasoning",
+     "1/2 tsp kosher salt",
+     "1/4 tsp black pepper"
     ],
     "tip": "Dry chicken browns much better than damp chicken."
    },
@@ -459,6 +471,16 @@
       "qty": 4,
       "unit": "oz",
       "name": "cream cheese, softened and cubed"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.25,
+      "unit": "tsp",
+      "name": "black pepper"
      }
     ]
    }
@@ -496,7 +518,10 @@
    },
    {
     "text": "Taste and add salt and pepper as needed. Ladle into bowls and add toppings like shredded cheese, cilantro, or a squeeze of lime.",
-    "uses": [],
+    "uses": [
+     "1/2 tsp kosher salt",
+     "1/4 tsp black pepper"
+    ],
     "tip": null
    }
   ],
@@ -722,6 +747,21 @@
       "qty": 0.25,
       "unit": "cup",
       "name": "fresh basil leaves, torn"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.25,
+      "unit": "tsp",
+      "name": "black pepper"
+     },
+     {
+      "qty": null,
+      "unit": "pinch",
+      "name": "red pepper flakes, optional"
      }
     ]
    }
@@ -731,7 +771,9 @@
     "text": "Season the chicken with salt and pepper. Heat the olive oil in a large skillet over medium high heat and sear the breasts 5 to 6 minutes per side until golden. Move them to a plate.",
     "uses": [
      "1.5 lb chicken breasts",
-     "1 tbsp olive oil"
+     "1 tbsp olive oil",
+     "1/2 tsp kosher salt",
+     "1/4 tsp black pepper"
     ],
     "tip": "Thick breasts cook more evenly if you slice them in half horizontally first."
    },
@@ -794,7 +836,9 @@
   "alt": "Marry me chicken breasts in creamy sun dried tomato sauce with basil",
   "photo": "https://easychickenrecipes.com/wp-content/uploads/2026/12/marry-me-chicken-feature.jpg",
   "datePublished": "2026-12-18",
-  "dateModified": "2026-12-18"
+  "dateModified": "2026-12-18",
+  "metaDescription": "Marry Me Chicken in one skillet: juicy chicken breasts in a creamy garlic, sun dried tomato and Parmesan sauce, ready for pasta, rice or mashed potatoes.",
+  "cardSummary": "Tender chicken breasts simmered in a silky cream sauce with sun dried tomatoes, garlic and basil, all in one pan."
  },
  {
   "slug": "crockpot-chicken-fajitas",
@@ -1234,6 +1278,16 @@
       "qty": 1,
       "unit": "",
       "name": "lemon, cut into wedges"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.25,
+      "unit": "tsp",
+      "name": "black pepper"
      }
     ]
    }
@@ -1243,7 +1297,9 @@
     "text": "Rub the chicken with the olive oil and season with salt and pepper. Heat a grill or grill pan over medium high heat.",
     "uses": [
      "1.5 lb chicken breasts",
-     "1 tbsp olive oil"
+     "1 tbsp olive oil",
+     "1/2 tsp kosher salt",
+     "1/4 tsp black pepper"
     ],
     "tip": null
    },
@@ -1490,6 +1546,16 @@
       "qty": 0.25,
       "unit": "cup",
       "name": "fresh basil leaves"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.25,
+      "unit": "tsp",
+      "name": "black pepper"
      }
     ]
    }
@@ -1498,7 +1564,9 @@
    {
     "text": "Heat the oven to 425\u00b0F. Pound the cutlets to an even 0.5 inch thickness and season with salt and pepper.",
     "uses": [
-     "1.5 lb chicken cutlets"
+     "1.5 lb chicken cutlets",
+     "1/2 tsp kosher salt",
+     "1/4 tsp black pepper"
     ],
     "tip": null
    },
@@ -1638,6 +1706,11 @@
       "qty": 0.5,
       "unit": "cup",
       "name": "diced bell pepper"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
      }
     ]
    }
@@ -1646,7 +1719,8 @@
    {
     "text": "Cook the penne in salted water according to the package directions. Reserve 1 cup of the pasta water, then drain.",
     "uses": [
-     "12 oz penne pasta"
+     "12 oz penne pasta",
+     "1/2 tsp kosher salt"
     ],
     "tip": "Pasta water helps the sauce cling to the noodles."
    },
@@ -1891,6 +1965,16 @@
       "qty": 0.5,
       "unit": "cup",
       "name": "crumbled feta cheese"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.25,
+      "unit": "tsp",
+      "name": "black pepper"
      }
     ]
    }
@@ -1906,7 +1990,9 @@
     "uses": [
      "3 tbsp olive oil",
      "1 lemon",
-     "2 tsp dried oregano"
+     "2 tsp dried oregano",
+     "1/2 tsp kosher salt",
+     "1/4 tsp black pepper"
     ],
     "tip": null
    },
@@ -2032,6 +2118,16 @@
       "qty": 1,
       "unit": "",
       "name": "large egg, beaten"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.25,
+      "unit": "tsp",
+      "name": "black pepper"
      }
     ]
    }
@@ -2065,7 +2161,9 @@
     "uses": [
      "3 cups shredded chicken",
      "2.5 cups mixed vegetables",
-     "0.5 tsp dried thyme"
+     "0.5 tsp dried thyme",
+     "1/2 tsp kosher salt",
+     "1/4 tsp black pepper"
     ],
     "tip": null
    },
@@ -2161,6 +2259,21 @@
       "qty": 2,
       "unit": "tbsp",
       "name": "unsalted butter"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.25,
+      "unit": "tsp",
+      "name": "black pepper"
+     },
+     {
+      "qty": null,
+      "unit": "pinch",
+      "name": "red pepper flakes, optional"
      }
     ]
    }
@@ -2172,7 +2285,9 @@
      "1.5 lb chicken breasts",
      "0.33 cup honey",
      "3 tbsp soy sauce",
-     "4 cloves garlic"
+     "4 cloves garlic",
+     "1/2 tsp kosher salt",
+     "1/4 tsp black pepper"
     ],
     "tip": null
    },
@@ -2284,6 +2399,11 @@
       "qty": 2,
       "unit": "cups",
       "name": "shredded green cabbage"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
      }
     ]
    }
@@ -2293,7 +2413,8 @@
     "text": "Blend the tomatoes and chipotle peppers until smooth. Set the sauce aside.",
     "uses": [
      "1 can fire roasted tomatoes",
-     "2 chipotle peppers in adobo"
+     "2 chipotle peppers in adobo",
+     "1/2 tsp kosher salt"
     ],
     "tip": "Use one chipotle for a milder sauce."
    },
@@ -2415,6 +2536,16 @@
       "qty": 1,
       "unit": "cup",
       "name": "grated Parmesan cheese"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.25,
+      "unit": "tsp",
+      "name": "black pepper"
      }
     ]
    }
@@ -2431,7 +2562,9 @@
    {
     "text": "Add the chicken pieces and season with salt and pepper. Cook 3 to 4 minutes, stirring now and then, until the outside is no longer pink.",
     "uses": [
-     "1.5 lb chicken breast pieces"
+     "1.5 lb chicken breast pieces",
+     "1/2 tsp kosher salt",
+     "1/4 tsp black pepper"
     ],
     "tip": null
    },
@@ -2537,6 +2670,16 @@
       "qty": 1,
       "unit": "tsp",
       "name": "grated fresh ginger"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.25,
+      "unit": "tsp",
+      "name": "black pepper"
      }
     ]
    }
@@ -2545,7 +2688,9 @@
    {
     "text": "Heat the oven to 425\u00b0F. Set a wire rack on a large baking sheet and arrange the drumsticks on it. Season lightly with salt and pepper.",
     "uses": [
-     "3 lb chicken drumsticks"
+     "3 lb chicken drumsticks",
+     "1/2 tsp kosher salt",
+     "1/4 tsp black pepper"
     ],
     "tip": "The rack helps the skin crisp on all sides."
    },
@@ -2664,6 +2809,16 @@
       "qty": 0.75,
       "unit": "cup",
       "name": "panko breadcrumbs"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.25,
+      "unit": "tsp",
+      "name": "black pepper"
      }
     ]
    }
@@ -2677,7 +2832,9 @@
    {
     "text": "Cook the egg noodles in salted water until just shy of tender, about 1 minute less than the package says. Drain well.",
     "uses": [
-     "12 oz egg noodles"
+     "12 oz egg noodles",
+     "1/2 tsp kosher salt",
+     "1/4 tsp black pepper"
     ],
     "tip": "Slightly undercooked noodles finish perfectly in the oven."
    },
@@ -2800,6 +2957,11 @@
       "qty": 0.5,
       "unit": "cup",
       "name": "dill pickle chips"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
      }
     ]
    }
@@ -2818,7 +2980,8 @@
     "text": "Mix the flour with the cayenne and a teaspoon of salt in a shallow dish. Stir a spoonful of the marinade into the flour to make craggy bits for extra crunch.",
     "uses": [
      "1 cup flour",
-     "1 tsp cayenne pepper"
+     "1 tsp cayenne pepper",
+     "1/2 tsp kosher salt"
     ],
     "tip": "Those little flour clumps fry up extra crispy."
    },
@@ -2926,6 +3089,11 @@
       "qty": 1,
       "unit": "tsp",
       "name": "kosher salt"
+     },
+     {
+      "qty": null,
+      "unit": "pinch",
+      "name": "red pepper flakes, optional"
      }
     ]
    }
@@ -3054,6 +3222,16 @@
       "qty": 3,
       "unit": "cloves",
       "name": "garlic, minced"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.25,
+      "unit": "tsp",
+      "name": "black pepper"
      }
     ]
    }
@@ -3062,7 +3240,9 @@
    {
     "text": "Season the chicken pieces with salt and pepper. Heat a drizzle of olive oil in a large skillet over medium high heat and cook the chicken 4 to 5 minutes until golden at the edges.",
     "uses": [
-     "1.25 lb chicken breast pieces"
+     "1.25 lb chicken breast pieces",
+     "1/2 tsp kosher salt",
+     "1/4 tsp black pepper"
     ],
     "tip": null
    },
@@ -3438,6 +3618,16 @@
       "qty": 0.75,
       "unit": "cup",
       "name": "grated parmesan cheese, plus more for serving"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.25,
+      "unit": "tsp",
+      "name": "black pepper"
      }
     ]
    }
@@ -3446,7 +3636,9 @@
    {
     "text": "Cook the pasta in salted boiling water until just tender, then drain and set aside. Save 1 cup of the pasta water.",
     "uses": [
-     "12 oz penne pasta"
+     "12 oz penne pasta",
+     "1/2 tsp kosher salt",
+     "1/4 tsp black pepper"
     ],
     "tip": null
    },
@@ -4237,6 +4429,11 @@
       "qty": 1,
       "unit": null,
       "name": "lime, juiced"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
      }
     ]
    }
@@ -4283,7 +4480,8 @@
    {
     "text": "Stir in the lime juice, taste for salt, and serve with your favorite toppings.",
     "uses": [
-     "1 lime"
+     "1 lime",
+     "1/2 tsp kosher salt"
     ],
     "tip": null
    }
@@ -4503,6 +4701,16 @@
       "qty": 2,
       "unit": "tbsp",
       "name": "chopped fresh parsley"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.25,
+      "unit": "tsp",
+      "name": "black pepper"
      }
     ]
    }
@@ -4522,7 +4730,9 @@
     "text": "Season the chicken thighs with salt, pepper, and paprika, then set them skin side up on top of the rice.",
     "uses": [
      "6 chicken thighs",
-     "1 tsp paprika"
+     "1 tsp paprika",
+     "1/2 tsp kosher salt",
+     "1/4 tsp black pepper"
     ],
     "tip": "Do not rinse the rice. The starch helps the sauce thicken."
    },
@@ -4640,6 +4850,16 @@
       "qty": 0.5,
       "unit": "tsp",
       "name": "garlic powder"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.25,
+      "unit": "tsp",
+      "name": "black pepper"
      }
     ]
    }
@@ -4648,7 +4868,9 @@
    {
     "text": "Heat the oven to 375\u00b0F. Cook the shells in salted boiling water until just shy of tender, then drain and lay them on a towel so they do not stick.",
     "uses": [
-     "20 jumbo pasta shells"
+     "20 jumbo pasta shells",
+     "1/2 tsp kosher salt",
+     "1/4 tsp black pepper"
     ],
     "tip": "Slightly undercooked shells hold up better in the oven."
    },
@@ -4763,6 +4985,11 @@
       "qty": 3,
       "unit": "cloves",
       "name": "garlic, minced"
+     },
+     {
+      "qty": null,
+      "unit": "pinch",
+      "name": "red pepper flakes, optional"
      }
     ]
    }
@@ -5028,6 +5255,16 @@
       "qty": 1,
       "unit": null,
       "name": "lemon, sliced for serving"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.25,
+      "unit": "tsp",
+      "name": "black pepper"
      }
     ]
    }
@@ -5037,7 +5274,9 @@
     "text": "Season the flour with salt and pepper in a shallow dish. Dredge each cutlet lightly and shake off the excess.",
     "uses": [
      "1.5 lb chicken breasts",
-     "0.5 cup flour"
+     "0.5 cup flour",
+     "1/2 tsp kosher salt",
+     "1/4 tsp black pepper"
     ],
     "tip": "Thin cutlets, about 0.5 inch, cook fast and stay tender."
    },
@@ -5283,6 +5522,11 @@
       "qty": 8,
       "unit": "slices",
       "name": "provolone cheese"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
      }
     ]
    }
@@ -5294,7 +5538,8 @@
      "2 tbsp olive oil",
      "1 green bell pepper",
      "1 yellow onion",
-     "8 oz mushrooms"
+     "8 oz mushrooms",
+     "1/2 tsp kosher salt"
     ],
     "tip": null
    },
@@ -5422,6 +5667,16 @@
       "qty": 2,
       "unit": "tbsp",
       "name": "chopped fresh parsley"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.25,
+      "unit": "tsp",
+      "name": "black pepper"
      }
     ]
    }
@@ -5467,7 +5722,9 @@
    {
     "text": "Stir the chicken and parsley back in, season with salt and pepper, and serve.",
     "uses": [
-     "2 tbsp parsley"
+     "2 tbsp parsley",
+     "1/2 tsp kosher salt",
+     "1/4 tsp black pepper"
     ],
     "tip": null
    }
@@ -5556,6 +5813,16 @@
       "qty": 0.25,
       "unit": "cup",
       "name": "chopped fresh basil"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.25,
+      "unit": "tsp",
+      "name": "black pepper"
      }
     ]
    }
@@ -5572,7 +5839,9 @@
     "text": "Season the chicken pieces with salt, pepper, and half the Italian seasoning, then arrange them over the sauce in a single layer.",
     "uses": [
      "2 lb chicken breasts",
-     "2 tsp Italian seasoning"
+     "2 tsp Italian seasoning",
+     "1/2 tsp kosher salt",
+     "1/4 tsp black pepper"
     ],
     "tip": "Even pieces cook at the same rate, so cut them about the same size."
    },
@@ -5678,6 +5947,16 @@
       "qty": 1,
       "unit": "tsp",
       "name": "garlic powder"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.25,
+      "unit": "tsp",
+      "name": "black pepper"
      }
     ]
    }
@@ -5686,7 +5965,9 @@
    {
     "text": "Heat the oven to 425\u00b0F. Pat the chicken very dry and season inside and out with salt and pepper. Tie the legs together with twine.",
     "uses": [
-     "1 whole chicken"
+     "1 whole chicken",
+     "1/2 tsp kosher salt",
+     "1/4 tsp black pepper"
     ],
     "tip": "Dry skin is the secret to crisp skin."
    },
@@ -5814,6 +6095,11 @@
       "qty": 1.5,
       "unit": "cups",
       "name": "frozen corn"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
      }
     ]
    }
@@ -5854,7 +6140,9 @@
    },
    {
     "text": "Taste for salt and serve hot with shredded cheese, sour cream, avocado, and tortilla chips.",
-    "uses": [],
+    "uses": [
+     "1/2 tsp kosher salt"
+    ],
     "tip": null
    }
   ],
@@ -5933,6 +6221,11 @@
       "qty": 1,
       "unit": "tsp",
       "name": "kosher salt"
+     },
+     {
+      "qty": 0.25,
+      "unit": "tsp",
+      "name": "black pepper"
      }
     ]
    }
@@ -5951,7 +6244,8 @@
     "uses": [
      "2 tsp paprika",
      "1 tsp garlic powder",
-     "1 tsp salt"
+     "1 tsp salt",
+     "1/4 tsp black pepper"
     ],
     "tip": null
    },
@@ -6196,6 +6490,16 @@
       "qty": 1,
       "unit": "tsp",
       "name": "honey"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.25,
+      "unit": "tsp",
+      "name": "black pepper"
      }
     ]
    }
@@ -6214,7 +6518,9 @@
      "0.5 cup mayonnaise",
      "0.25 cup Greek yogurt",
      "1 tbsp lemon juice",
-     "1 tsp honey"
+     "1 tsp honey",
+     "1/2 tsp kosher salt",
+     "1/4 tsp black pepper"
     ],
     "tip": null
    },
@@ -6584,6 +6890,11 @@
       "qty": 0.5,
       "unit": "tsp",
       "name": "black pepper"
+     },
+     {
+      "qty": null,
+      "unit": "pinch",
+      "name": "red pepper flakes, optional"
      }
     ]
    },
@@ -7541,6 +7852,11 @@
       "qty": 2,
       "unit": "tsp",
       "name": "Cajun seasoning"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
      }
     ]
    }
@@ -7567,7 +7883,8 @@
      "1 onion",
      "1 bell pepper",
      "2 stalks celery",
-     "3 cloves garlic"
+     "3 cloves garlic",
+     "1/2 tsp kosher salt"
     ],
     "tip": null
    },
@@ -8680,6 +8997,11 @@
       "qty": 2,
       "unit": "tbsp",
       "name": "butter, melted"
+     },
+     {
+      "qty": null,
+      "unit": "pinch",
+      "name": "red pepper flakes, optional"
      }
     ]
    }
@@ -9955,6 +10277,11 @@
       "qty": 1,
       "unit": "tbsp",
       "name": "sesame seeds"
+     },
+     {
+      "qty": null,
+      "unit": "pinch",
+      "name": "red pepper flakes, optional"
      }
     ]
    }
@@ -10096,6 +10423,16 @@
       "qty": 1,
       "unit": "tsp",
       "name": "garlic powder"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.25,
+      "unit": "tsp",
+      "name": "black pepper"
      }
     ]
    }
@@ -10140,7 +10477,9 @@
    {
     "text": "Take the pot off the heat and stir in the cheddar until melted. Season with salt and pepper to taste and serve hot.",
     "uses": [
-     "1 cup cheddar"
+     "1 cup cheddar",
+     "1/2 tsp kosher salt",
+     "1/4 tsp black pepper"
     ],
     "tip": null
    }
@@ -10504,6 +10843,16 @@
       "qty": 0.5,
       "unit": "cup",
       "name": "finely grated Parmesan cheese"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.25,
+      "unit": "tsp",
+      "name": "black pepper"
      }
     ]
    }
@@ -10513,7 +10862,9 @@
     "text": "Pat the wings very dry with paper towels. Toss them with the baking powder and a good pinch of salt and pepper.",
     "uses": [
      "2 lb chicken wings",
-     "1 tsp baking powder"
+     "1 tsp baking powder",
+     "1/2 tsp kosher salt",
+     "1/4 tsp black pepper"
     ],
     "tip": "Dry skin plus baking powder is what makes air fryer wings truly crisp."
    },
@@ -10637,6 +10988,11 @@
       "qty": 1,
       "unit": null,
       "name": "lime, cut in wedges, for serving"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
      }
     ]
    }
@@ -10684,7 +11040,8 @@
    {
     "text": "Simmer 10 more minutes so the flavors come together. Season with salt and serve with lime wedges and toppings.",
     "uses": [
-     "1 lime"
+     "1 lime",
+     "1/2 tsp kosher salt"
     ],
     "tip": null
    }
@@ -10772,6 +11129,16 @@
       "qty": 0.25,
       "unit": "cup",
       "name": "torn fresh basil leaves"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.25,
+      "unit": "tsp",
+      "name": "black pepper"
      }
     ]
    }
@@ -10781,7 +11148,9 @@
     "text": "Season the chicken with salt, pepper, and the Italian seasoning on both sides.",
     "uses": [
      "4 chicken breasts",
-     "1 tsp Italian seasoning"
+     "1 tsp Italian seasoning",
+     "1/2 tsp kosher salt",
+     "1/4 tsp black pepper"
     ],
     "tip": null
    },
@@ -11022,6 +11391,11 @@
       "qty": 4,
       "unit": null,
       "name": "hamburger buns"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
      }
     ]
    }
@@ -11038,7 +11412,8 @@
     "text": "Add the onion and bell pepper. Cook 4 minutes, until softened.",
     "uses": [
      "1 onion",
-     "1 bell pepper"
+     "1 bell pepper",
+     "1/2 tsp kosher salt"
     ],
     "tip": "Dice the vegetables small so they melt into the sauce."
    },
@@ -11380,6 +11755,16 @@
       "qty": 2,
       "unit": "tbsp",
       "name": "cornstarch"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.25,
+      "unit": "tsp",
+      "name": "black pepper"
      }
     ]
    }
@@ -11389,7 +11774,9 @@
     "text": "Season the thighs with salt, pepper, and the paprika on both sides.",
     "uses": [
      "2 lb chicken thighs",
-     "1 tbsp paprika"
+     "1 tbsp paprika",
+     "1/2 tsp kosher salt",
+     "1/4 tsp black pepper"
     ],
     "tip": null
    },
@@ -11649,6 +12036,16 @@
       "qty": 1,
       "unit": "tsp",
       "name": "Dijon mustard"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.25,
+      "unit": "tsp",
+      "name": "black pepper"
      }
     ]
    }
@@ -11659,7 +12056,9 @@
     "uses": [
      "0.33 cup olive oil",
      "2 tbsp vinegar",
-     "1 tsp Dijon"
+     "1 tsp Dijon",
+     "1/2 tsp kosher salt",
+     "1/4 tsp black pepper"
     ],
     "tip": null
    },
@@ -11766,6 +12165,11 @@
       "qty": 2,
       "unit": "tbsp",
       "name": "cornstarch"
+     },
+     {
+      "qty": null,
+      "unit": "pinch",
+      "name": "red pepper flakes, optional"
      }
     ]
    }
@@ -12148,6 +12552,16 @@
       "qty": 1,
       "unit": "tsp",
       "name": "dried thyme"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.25,
+      "unit": "tsp",
+      "name": "black pepper"
      }
     ]
    }
@@ -12186,7 +12600,9 @@
    {
     "text": "Stir in the heavy cream and simmer 3 more minutes. Season with salt and pepper and serve hot.",
     "uses": [
-     "1 cup heavy cream"
+     "1 cup heavy cream",
+     "1/2 tsp kosher salt",
+     "1/4 tsp black pepper"
     ],
     "tip": null
    }
@@ -12266,6 +12682,16 @@
       "qty": 1,
       "unit": "tsp",
       "name": "dried oregano"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.25,
+      "unit": "tsp",
+      "name": "black pepper"
      }
     ]
    }
@@ -12277,7 +12703,9 @@
      "0.25 cup olive oil",
      "0.25 cup lemon juice",
      "2 tsp garlic powder",
-     "1 tsp oregano"
+     "1 tsp oregano",
+     "1/2 tsp kosher salt",
+     "1/4 tsp black pepper"
     ],
     "tip": null
    },
@@ -12392,6 +12820,11 @@
       "qty": 1,
       "unit": "tbsp",
       "name": "olive oil"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
      }
     ]
    }
@@ -12520,6 +12953,16 @@
       "qty": 1,
       "unit": "tsp",
       "name": "dried thyme"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.25,
+      "unit": "tsp",
+      "name": "black pepper"
      }
     ]
    }
@@ -12557,7 +13000,9 @@
    {
     "text": "Stir in the heavy cream, season with salt and pepper, and cook 15 more minutes on low. Serve hot.",
     "uses": [
-     "1 cup heavy cream"
+     "1 cup heavy cream",
+     "1/2 tsp kosher salt",
+     "1/4 tsp black pepper"
     ],
     "tip": null
    }
@@ -12756,6 +13201,16 @@
       "qty": 1,
       "unit": "tsp",
       "name": "paprika"
+     },
+     {
+      "qty": 0.5,
+      "unit": "tsp",
+      "name": "kosher salt"
+     },
+     {
+      "qty": 0.25,
+      "unit": "tsp",
+      "name": "black pepper"
      }
     ]
    }
@@ -12767,7 +13222,9 @@
      "1 cup panko",
      "0.5 cup Parmesan",
      "1 tsp paprika",
-     "2 eggs"
+     "2 eggs",
+     "1/2 tsp kosher salt",
+     "1/4 tsp black pepper"
     ],
     "tip": null
    },
