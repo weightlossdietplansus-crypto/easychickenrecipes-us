@@ -14,17 +14,22 @@ const schema = [
 ---
 <Base title={`${r.title} | Easy Chicken Recipes`} description={r.description} ogImage={img(r,'top')} schema={schema}>
 <div class="wrap recipe-head">
-<p class="crumbs"><a href="/">Home</a> / <a href="/recipes/">Recipes</a> / <a href={catUrl(r.type)}>{r.type}</a> / {r.title}</p>
+<p class="crumbs"><a href="/">Home</a> &nbsp;›&nbsp; <a href="/recipes/">Chicken Recipes</a> &nbsp;›&nbsp; <a href={catUrl(r.type)}>{r.type}</a> &nbsp;›&nbsp; {r.title}</p>
+<div class="recipe-layout"><div class="recipe-main">
 <h1>{r.title}</h1>
-<p>{r.description}</p>
-<p class="meta">By <a href="/author/izabela/" style="text-decoration:underline;font-weight:700">Izabela</a> · {r.course} · {r.cuisine} · {ingCount(r)} ingredients</p>
+<p class="intro">{r.description}</p>
+<div class="author-row"><img class="avatar sm" src="/images/izabela.webp" alt="Izabela, recipe developer at Easy Chicken Recipes" width="600" height="600" /><span>By <a href="/author/izabela/">Izabela</a></span><span>·</span><span>{r.course}</span><span>·</span><span>{r.cuisine}</span><span>·</span><span>{ingCount(r)} ingredients</span></div>
 <div class="actions">
-<a class="btn" href="#recipe-card">Jump to Recipe</a>
-<a class="btn ghost" href={`/print/${r.slug}/`}>Print Recipe</a>
+<a class="btn" href="#recipe-card"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 4v13m0 0 5-5m-5 5-5-5"/><path d="M5 21h14"/></svg>Jump to Recipe</a>
+<a class="btn ghost" href={`/print/${r.slug}/`}><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 8V3h10v5"/><rect x="4" y="8" width="16" height="8" rx="2"/><path d="M7 13h10v8H7z"/></svg>Print Recipe</a>
 <a class="btn pin" href={`https://www.pinterest.com/pin/create/button/?url=${encodeURIComponent('https://easychickenrecipes.us/'+r.slug+'/')}&media=${encodeURIComponent('https://easychickenrecipes.us'+img(r,'pin'))}&description=${encodeURIComponent(r.title)}`} target="_blank" rel="noopener">Pin It</a>
+<span class="share">
+<a href={`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent('https://easychickenrecipes.us/'+r.slug+'/')}`} target="_blank" rel="noopener" aria-label="Share on Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a>
+<a href={`https://www.pinterest.com/pin/create/button/?url=${encodeURIComponent('https://easychickenrecipes.us/'+r.slug+'/')}&media=${encodeURIComponent('https://easychickenrecipes.us'+img(r,'pin'))}&description=${encodeURIComponent(r.title)}`} target="_blank" rel="noopener" aria-label="Share on Pinterest"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3a9 9 0 0 0-3.3 17.4c-.1-.8-.2-2 .1-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.4 1.8-2.4.9 0 1.3.6 1.3 1.4 0 .9-.6 2.2-.9 3.4-.2 1 .5 1.9 1.6 1.9 1.9 0 3.3-2 3.3-4.8 0-2.5-1.8-4.3-4.4-4.3a4.6 4.6 0 0 0-4.7 4.6c0 .9.3 1.9.8 2.4l-.3 1.2c-.1.4-.3.5-.7.3-1.2-.6-2-2.3-2-3.8 0-3.1 2.2-5.9 6.5-5.9 3.4 0 6 2.4 6 5.7 0 3.4-2.1 6.1-5.1 6.1-1 0-1.9-.5-2.3-1.1l-.6 2.4c-.2.9-.8 2-1.2 2.6A9 9 0 1 0 12 3z"/></svg></a>
+<a href={`mailto:?subject=${encodeURIComponent(r.title)}&body=${encodeURIComponent('https://easychickenrecipes.us/'+r.slug+'/')}`} aria-label="Share by email"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+</span>
 </div>
-<div class="recipe-layout"><div>
-<img src={img(r,'top')} alt={r.alt} width="1200" height="800" style="border-radius:18px;width:100%" />
+<img class="recipe-hero" src={img(r,'top')} alt={r.alt} width="1200" height="800" />
 {r.intro.split('\n\n').map(p=>(<p>{p}</p>))}
 <h2>Ingredient Notes and Substitutions</h2>
 <p>{r.notes}</p>
@@ -35,34 +40,57 @@ const schema = [
 <div class="adslot" aria-hidden="true"></div>
 
 <div class="recipe-card" id="recipe-card">
-<div class="rc-head" style="display:grid;grid-template-columns:110px 1fr;gap:18px;align-items:center">
-<img src={img(r,'tile')} alt={r.alt} width="600" height="600" style="border-radius:12px" loading="lazy" />
-<div><h2 style="margin:0 0 6px">{r.title}</h2><p style="margin:0">{r.description}</p>
-<p class="meta">Course: {r.course} · Cuisine: {r.cuisine} · Author: <a href="/author/izabela/" style="text-decoration:underline">Izabela</a></p></div>
-</div>
-<div class="rc-body">
+<div class="rc-head">
+<div class="rc-title"><span class="mark" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#D99B0C" stroke-width="1.8"><path d="M7 3v7M4.5 3v4a2.5 2.5 0 0 0 5 0V3M7 12v9M17 3c-1.7 1.8-2.5 4.4-2.5 7 0 2 .8 3 2.5 3v8M17 3v18"/></svg></span>
+<div><h2>{r.title}</h2><p>{r.description}</p></div></div>
 <div class="times">
-<div>Prep Time<b>{r.prep} mins</b></div><div>Cook Time<b>{r.cook} mins</b></div>
-<div>Total Time<b>{r.prep+r.cook} mins</b></div><div>Servings<b id="servingsOut">{r.servings}</b></div>
+<div><span class="t-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><small>Prep Time</small><b>{r.prep} mins</b></div>
+<div><span class="t-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 11h16l-1.5 8h-13z"/><path d="M8 11c0-3 1.8-5 4-5s4 2 4 5M12 3v1"/></svg></span><small>Cook Time</small><b>{r.cook} mins</b></div>
+<div><span class="t-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2.5h6"/></svg></span><small>Total Time</small><b>{r.prep+r.cook} mins</b></div>
+<div><span class="t-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 3v7M4.5 3v4a2.5 2.5 0 0 0 5 0V3M7 12v9M17 3c-1.7 1.8-2.5 4.4-2.5 7 0 2 .8 3 2.5 3v8M17 3v18"/></svg></span><small>Course</small><b>{r.course.replace(/s$/,'')}</b></div>
 </div>
-<p><span class="scaler"><button type="button" id="scaleDown" aria-label="Fewer servings">−</button><span id="scaleLabel">{r.servings} servings</span><button type="button" id="scaleUp" aria-label="More servings">+</button></span>
-<button class="btn ghost" type="button" id="copyIng" style="margin-left:14px">Copy Ingredients</button>
-<button class="btn ghost" type="button" id="cookMode">Cook Mode</button></p>
-<h3>Equipment</h3><ul>{r.equipment.map(e=>(<li>{e}</li>))}</ul>
-<h3>Ingredients</h3>
+</div>
+<div class="rc-yield"><span>Yield:</span><span class="scaler"><button type="button" id="scaleDown" aria-label="Fewer servings">−</button><span id="scaleLabel">{r.servings} servings</span><button type="button" id="scaleUp" aria-label="More servings">+</button></span>
+<span class="meta">Cuisine: {r.cuisine}</span>
+<span class="author">Author: <a href="/author/izabela/">Izabela</a></span></div>
+<div class="rc-body">
+<div class="rc-cols">
+<div><h3>Ingredients</h3>
 {r.ingredientGroups.map(g=>(<div class="ing"><h4>{g.name}</h4>{g.items.map(i=>(<label><input type="checkbox" /><span><span class="qty" data-qty={i.qty ?? ''}>{fmtQty(i.qty)}</span> {i.unit} {i.name}</span></label>))}</div>))}
-<h3>Instructions</h3>
-{r.steps.map((s,idx)=>(<div class="step"><p><b>{idx+1}.</b> {s.text}</p>{s.uses?.length>0 && <p class="uses">Uses: {s.uses.join(', ')}</p>}{s.tip && <div class="tip"><svg width="16" height="16" viewBox="0 0 24 24" fill="#D99B0C" aria-hidden="true" style="vertical-align:-2px"><path d="M9 21h6v-1H9v1zm3-19a7 7 0 0 0-4 12.7c.6.5 1 1.4 1 2.3h6c0-.9.4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg> <b>Tip:</b> {s.tip}</div>}</div>))}
-<h3>Notes</h3><p>{r.notes}</p>
+<p class="meta">Check off ingredients as you go.</p>
+<h4>Equipment</h4><ul>{r.equipment.map(e=>(<li>{e}</li>))}</ul>
+<p><button class="btn ghost" type="button" id="copyIng">Copy Ingredients</button></p>
+</div>
+<div><h3>Instructions</h3>
+{r.steps.map((s,idx)=>(<div class="step"><span class="num">{idx+1}</span><div><p>{s.text}</p>{s.uses?.length>0 && <p class="uses">{s.uses.join(', ')}</p>}{s.tip && <div class="tip"><svg width="16" height="16" viewBox="0 0 24 24" fill="#D99B0C" aria-hidden="true" style="vertical-align:-2px"><path d="M9 21h6v-1H9v1zm3-19a7 7 0 0 0-4 12.7c.6.5 1 1.4 1 2.3h6c0-.9.4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg> <b>Cook's Tip:</b> {s.tip}</div>}</div></div>))}
+<p><button class="btn ghost" type="button" id="cookMode">Cook Mode</button></p>
+</div>
+</div>
+<div class="rc-foot"><h3>Notes</h3><p>{r.notes}</p>
 <h3>Make-Ahead, Storage and Nutrition</h3><p>{r.storage}</p>
-<p class="meta">Nutrition values are not listed for this recipe yet. We only publish calories when they have been calculated for the exact ingredients.</p>
+<p class="meta">Nutrition values are not listed for this recipe yet. We only publish calories when they have been calculated for the exact ingredients.</p></div>
 </div></div>
 
 <h2>Frequently Asked Questions</h2>
 {r.faq.map(f=>(<details class="faq"><summary>{f.q}</summary><p>{f.a}</p></details>))}
 </div>
-<aside><h3>Related Recipes</h3><div style="display:grid;gap:16px">{related.map(x=>(<Card r={x} />))}</div>
-<div class="newsletter" style="margin-top:22px;padding:22px"><h3 style="margin-top:0">Free Meal Planner</h3><p>Get new dinners plus the printable planner.</p><form class="newsletter-form" style="flex-direction:column"><input type="email" required placeholder="Email address" aria-label="Email address" /><button class="btn" type="submit">Join Free</button></form></div>
+<aside class="side">
+<form class="side-search" action="/recipes/" method="get"><input name="q" type="search" placeholder="Search recipes..." aria-label="Search recipes" /><button type="submit" aria-label="Search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button></form>
+<div class="side-box"><div class="side-author"><img class="avatar sm" src="/images/izabela.webp" alt="Izabela, recipe developer at Easy Chicken Recipes" width="600" height="600" /><div><h3 style="margin:0">Hi, I'm Izabela!</h3></div></div>
+<p>I share easy, family-friendly chicken recipes made with simple ingredients and clear steps.</p>
+<a class="btn" href="/author/izabela/">More About Me</a></div>
+<div class="side-box"><h3>You May Also Like</h3><div class="rel">{related.map(x=>(<a href={`/${x.slug}/`}><img src={img(x,'card')} alt={x.alt} width="800" height="600" loading="lazy" /><span><b>{x.title}</b><span class="meta">{x.prep+x.cook} mins · {ingCount(x)} ingredients</span></span></a>))}</div></div>
+<div class="side-box cream"><h3>Get New Recipes</h3><p>Get easy chicken dinner ideas delivered to your inbox, plus the free printable meal planner.</p>
+<form class="newsletter-form" style="display:grid;gap:10px"><input type="email" required placeholder="Your email address" aria-label="Email address" style="padding:12px 14px;border-radius:10px;border:1px solid var(--border);font-size:15px" /><button class="btn" type="submit" style="justify-content:center">Subscribe</button></form>
+<p class="meta">No spam. Unsubscribe anytime.</p></div>
+<div class="side-box"><h3>Popular Categories</h3><div class="catlist">
+<a href={catUrl('One Pot')}>One-Pot Chicken <span>›</span></a>
+<a href={catUrl('30 Minutes or Less')}>30-Minute Chicken <span>›</span></a>
+<a href={catUrl('Breast Chicken')}>Chicken Breast Recipes <span>›</span></a>
+<a href={catUrl('Thighs Chicken')}>Chicken Thigh Recipes <span>›</span></a>
+<a href={catUrl('Sheet Pan')}>Sheet Pan Chicken <span>›</span></a>
+<a href={catUrl('Slow Cooker')}>Slow Cooker Chicken <span>›</span></a>
+</div></div>
 </aside></div>
 <section class="block"><h2>You May Also Like</h2><div class="grid4">{related.map(x=>(<Card r={x} />))}</div></section>
 </div>
@@ -70,7 +98,7 @@ const schema = [
 let servings=baseServings;
 const frac={0.25:'1/4',0.5:'1/2',0.75:'3/4',0.33:'1/3',0.67:'2/3'};
 function fmt(q){const whole=Math.floor(q);const rem=Math.round((q-whole)*100)/100;const f=frac[rem];if(f)return whole?whole+' '+f:f;return String(Math.round(q*100)/100);}
-function render(){document.getElementById('scaleLabel').textContent=servings+' servings';document.getElementById('servingsOut').textContent=servings;
+function render(){document.getElementById('scaleLabel').textContent=servings+' servings';
 document.querySelectorAll('.qty').forEach(el=>{const q=parseFloat(el.dataset.qty);if(!isNaN(q))el.textContent=fmt(q*servings/baseServings);});}
 document.getElementById('scaleUp').addEventListener('click',()=>{servings=Math.min(24,servings+1);render();});
 document.getElementById('scaleDown').addEventListener('click',()=>{servings=Math.max(1,servings-1);render();});

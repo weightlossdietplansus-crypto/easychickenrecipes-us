@@ -3,16 +3,17 @@ import Base from '../../layouts/Base.astro';
 import Card from '../../components/Card.astro';
 import { recipes, ingCount } from '../../data/site.js';
 const avgIng=(recipes.reduce((n,r)=>n+ingCount(r),0)/recipes.length).toFixed(1);
-const schema={"@context":"https://schema.org","@type":"Person","name":"Izabela","jobTitle":"Recipe Developer","url":"https://easychickenrecipes.us/author/izabela/","worksFor":{"@type":"Organization","name":"Easy Chicken Recipes"}};
+const schema={"@context":"https://schema.org","@type":"Person","name":"Izabela Janachowska","image":"https://easychickenrecipes.us/images/izabela.webp","jobTitle":"Recipe Developer","url":"https://easychickenrecipes.us/author/izabela/","worksFor":{"@type":"Organization","name":"Easy Chicken Recipes"}};
 ---
 <Base title="Izabela, Recipe Developer | Easy Chicken Recipes" description="Meet Izabela, the recipe developer behind Easy Chicken Recipes, simple US chicken dinners made with 10 ingredients or less." schema={schema}>
 <section class="block"><div class="wrap" style="max-width:860px">
 <p class="crumbs"><a href="/">Home</a> / Author / Izabela</p>
-<div style="display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center"><div class="avatar" aria-hidden="true">I</div>
-<div><h1 style="margin:0">Izabela</h1><p class="meta">Recipe developer and creator, Easy Chicken Recipes</p></div></div>
+<div style="display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center"><img class="avatar" src="/images/izabela.webp" alt="Izabela, recipe developer at Easy Chicken Recipes" width="600" height="600" />
+<div><h1 style="margin:0">Izabela Janachowska</h1><p class="meta">Recipe developer and creator, Easy Chicken Recipes</p></div></div>
 <p>Hi, I am Izabela. I create and test the recipes on Easy Chicken Recipes with one goal in mind: a real chicken dinner that fits a busy weeknight. That means short ingredient lists, clear steps in plain language, and timings you can trust.</p>
 <p>Most of my recipes use 10 ingredients or less because that is how weeknight cooking actually works. You should not need three grocery trips and a sink full of pans to feed your family well. When a shortcut helps, I say so. When a step matters for flavor or food safety, I explain why, including cooking chicken to 165°F.</p>
 <p>Every recipe here is written for US home cooks, with Imperial measurements, Fahrenheit temperatures and ingredients you can find at a regular grocery store. If you cook one of my recipes, I would love to hear how it turned out.</p>
+<img src="/images/izabela-breakfast.webp" alt="Izabela, recipe developer at Easy Chicken Recipes" width="1200" height="900" loading="lazy" style="border-radius:20px;width:100%;aspect-ratio:4/3;object-fit:cover;margin:24px 0" />
 <p><b>{recipes.length}</b> published recipes · <b>{avgIng}</b> average ingredients per recipe · <b>9</b> cooking methods covered</p>
 <h2>Latest Recipes by Izabela</h2>
 <div class="grid4">{recipes.slice(0,8).map(r=>(<Card r={r} />))}</div>

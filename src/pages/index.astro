@@ -13,44 +13,51 @@ const popular = pick(byTag('most-popular'),8,recipes.slice(24,32));
 const easiest = recipes.filter(r=>ingCount(r)<=5).slice(0,4);
 const onePot = recipes.find(r=>r.methods.includes('One Pot')) || recipes[1];
 const avgIng = (recipes.reduce((n,r)=>n+ingCount(r),0)/recipes.length).toFixed(1);
-const tiles = [['Soups','Soups'],['Pasta','Pasta'],['Sandwiches','Sandwiches'],['Salads','Salads'],['Baked','Oven Baked'],['Tacos','Tacos']];
-const tileImg = label => { const r = recipes.find(x=>x.type===label||x.methods.includes(label)) || recipes[0]; return img(r,'tile'); };
+const tiles = [['Oven Baked','Oven Baked'],['One Pot','One Pot'],['Air Fryer','Air Fryer'],['Pasta','Pasta'],['Fried','Fried']];
+const usedTiles=new Set(); const tileImg = label => { const r = recipes.find(x=>(x.type===label||x.methods.includes(label)) && !usedTiles.has(x.slug)) || recipes.find(x=>!usedTiles.has(x.slug)) || recipes[0]; usedTiles.add(r.slug); return img(r,'tile'); };
 const methods = ['Oven Baked','One Pot','Sheet Pan','Grilled','Slow Cooker','Air Fryer'];
 const schema = {"@context":"https://schema.org","@type":"WebSite","name":"Easy Chicken Recipes","url":"https://easychickenrecipes.us/","potentialAction":{"@type":"SearchAction","target":"https://easychickenrecipes.us/recipes/?q={search_term_string}","query-input":"required name=search_term_string"}};
 ---
 <Base title="Easy Chicken Recipes | Simple Chicken Dinners with 10 Ingredients or Less" description="Simple chicken recipes made with 10 ingredients or less. Easy US weeknight dinners, wings, soups, pasta and more with clear steps and real photos." ogImage={img(featured,'hero')} schema={schema}>
 <section class="hero"><div class="wrap">
-<div><h1>Simple Chicken Recipes Made with 10 Ingredients or Less</h1>
-<p>Easy weeknight dinners with short ingredient lists, clear steps and real photos. Dinner does not need to be complicated to taste great.</p>
-<form action="/recipes/" method="get" style="display:flex;gap:10px"><input name="q" type="search" placeholder="Search Recipes..." aria-label="Search recipes" style="flex:1;padding:14px 20px;border-radius:999px;border:1px solid var(--border);font-size:16px" /><button class="btn" type="submit">Search</button></form>
-<p style="margin-top:16px"><a class="pill on" href={catUrl('5 Ingredients or Less')}>5 Ingredients</a><a class="pill" href={catUrl('7 Ingredients or Less')}>7 Ingredients</a><a class="pill" href={catUrl('10 Ingredients or Less')}>10 Ingredients</a></p></div>
-<a href={`/${featured.slug}/`}><img src={img(featured,'hero')} alt={featured.alt} width="1280" height="720" /><p style="font-weight:800;margin:10px 0 0">Featured: {featured.title}</p></a>
+<div><p class="eyebrow">Weeknight Dinners, Made Easy</p>
+<h1>Simple Chicken Recipes Made with <span class="u">10 Ingredients</span> or Less</h1>
+<p class="lede">Real-food chicken dinners your family will love, tested in a home kitchen, with short shopping lists and clear steps.</p>
+<form class="hero-search" action="/recipes/" method="get"><input name="q" type="search" placeholder='Search recipes... try "creamy pasta"' aria-label="Search recipes" /><button class="btn" type="submit">Find a Recipe</button></form>
+<div class="shop-by"><span>Shop by ingredients:</span><a class="pill" href={catUrl('5 Ingredients or Less')}>5 Ingredients</a><a class="pill on" href={catUrl('7 Ingredients or Less')}>7 Ingredients</a><a class="pill" href={catUrl('10 Ingredients or Less')}>10 Ingredients or Less</a></div>
+<div class="trust"><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#D99B0C" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>Tested in a home kitchen</span><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#D99B0C" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Family-approved timing</span><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#D99B0C" stroke-width="2.2" aria-hidden="true"><path d="M12 20.5C7 16.5 3.5 13.3 3.5 9.6 3.5 7 5.4 5 7.9 5c1.7 0 3.2.9 4.1 2.3C12.9 5.9 14.4 5 16.1 5c2.5 0 4.4 2 4.4 4.6 0 3.7-3.5 6.9-8.5 10.9z"/></svg>No fancy equipment</span></div>
+</div>
+<a class="hero-photo" href={`/${featured.slug}/`}><img src={img(featured,'hero')} alt={featured.alt} width="1280" height="720" />
+<span class="hero-badge">This Week's Favorite</span>
+<span class="hero-chip">{featured.title}<small>{featured.prep + featured.cook} mins · {ingCount(featured)} ingredients</small></span></a>
 </div></section>
 
 <section class="block"><div class="wrap"><div class="grid3">
 {[5,7,10].map(n=>(<a class="effort" href={catUrl(`${n} Ingredients or Less`)}><b>{n}</b><h3 style="margin:4px 0">Ingredients or Less</h3><p style="margin:0;color:var(--muted)">{recipes.filter(r=>ingCount(r)<=n).length} easy recipes with short shopping lists.</p></a>))}
 </div></div></section>
 
-<section class="block" style="padding-top:0"><div class="wrap"><h2>Popular Formats</h2><div class="grid6">
+<section class="block" style="padding-top:0"><div class="wrap"><div style="text-align:center"><h2>Browse by Category</h2><p class="section-sub">Find your next go-to chicken dinner</p></div><div class="grid6" style="grid-template-columns:repeat(6,1fr)">
 {tiles.map(([label,cat])=>(<a class="tile" href={catUrl(cat)}><img src={tileImg(cat)} alt={`${label} chicken recipes`} width="600" height="600" loading="lazy" />{label}</a>))}
 <a class="tile" href="/recipes/"><span style="display:flex;aspect-ratio:1;border-radius:50%;background:var(--yellow);align-items:center;justify-content:center;font-size:30px;margin-bottom:8px">→</span>Browse All Recipes</a>
 </div></div></section>
 
-<section class="block cream"><div class="wrap" style="display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center">
-<div class="avatar" aria-hidden="true">I</div>
+<section class="block cream"><div class="wrap"><div class="author-card">
+<img class="avatar" src="/images/izabela.webp" alt="Izabela, recipe developer at Easy Chicken Recipes" width="600" height="600" />
 <div><h2 style="margin-top:0">Hi, I am Izabela</h2>
 <p>I develop and test the recipes here so busy home cooks can get a real chicken dinner on the table without a long shopping list. Every recipe is written with clear steps, US measurements and honest timing.</p>
 <p><b>{recipes.length}</b> published recipes · <b>{avgIng}</b> average ingredients · <b>9</b> cooking methods</p>
 <a class="btn" href="/author/izabela/">Meet Izabela</a></div>
-</div></section>
-
-<section class="block"><div class="wrap"><div class="newsletter">
-<h2 style="margin-top:0">Get New Easy Chicken Dinners + Free Printable Meal Planner</h2>
-<p>Join the newsletter and we will send the free one-page meal planner right away. You can also <a href="/meal-planner.pdf" style="text-decoration:underline;font-weight:700">download the meal planner PDF</a> now.</p>
-<form class="newsletter-form"><input type="email" required placeholder="Email address" aria-label="Email address" /><button class="btn" type="submit">Join Free</button></form>
 </div></div></section>
 
-<section class="block" style="padding-top:0"><div class="wrap"><h2>Browse The Latest</h2>
+<section class="block"><div class="wrap"><div class="newsletter">
+<div class="pad"><h2 style="margin-top:0">Get Easy Chicken Recipes in Your Inbox</h2>
+<p>Get new easy chicken dinners every week, plus the free printable meal planner. You can also <a href="/meal-planner.pdf" style="text-decoration:underline;font-weight:700">download the meal planner PDF</a> now.</p>
+<form class="newsletter-form"><input type="email" required placeholder="Your email address" aria-label="Email address" /><button class="btn" type="submit" style="background:var(--ink);color:#fff;box-shadow:none">Subscribe Free</button></form>
+<p class="meta">We respect your privacy. Unsubscribe anytime.</p></div>
+<img src={img(onePot,'hero')} alt={onePot.alt} width="1280" height="720" loading="lazy" />
+</div></div></section>
+
+<section class="block" style="padding-top:0"><div class="wrap"><div class="sec-head"><h2>Latest Recipes</h2><a class="more" href="/recipes/">View All Recipes →</a></div>
 <div class="grid4">{latest.map(r=>(<Card r={r} />))}</div>
 <p style="text-align:center;margin-top:24px"><a class="btn ghost" href="/recipes/">Browse All Latest</a></p></div></section>
 
@@ -89,6 +96,6 @@ const schema = {"@context":"https://schema.org","@type":"WebSite","name":"Easy C
 <div class="grid4">{popular.map(r=>(<Card r={r} />))}</div></div></section>
 
 <section class="block"><div class="wrap"><h2>Browse By Cooking Method</h2><div class="grid6">
-{methods.map(m=>{const r=recipes.find(x=>x.methods.includes(m))||recipes[0];return (<a class="tile" href={catUrl(m)}><img src={img(r,'tile')} alt={`${m} chicken recipes`} width="600" height="600" loading="lazy" />{m}</a>)})}
+{methods.map(m=>(<a class="tile" href={catUrl(m)}><img src={tileImg(m)} alt={`${m} chicken recipes`} width="600" height="600" loading="lazy" />{m}</a>))}
 </div></div></section>
 </Base>
