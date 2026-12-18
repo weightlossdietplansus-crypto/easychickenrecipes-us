@@ -25,6 +25,10 @@ const searchData = recipes.map(r=>({t:r.title,s:r.slug}));
 <meta property="og:locale" content="en_US" />
 <meta property="og:url" content={url} />
 {ogImage && <meta property="og:image" content={new URL(ogImage,'https://easychickenrecipes.us').href} />}
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={description} />
+{ogImage && <meta name="twitter:image" content={new URL(ogImage,'https://easychickenrecipes.us').href} />}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 {schema && <script type="application/ld+json" set:html={JSON.stringify(schema)} />}
 </head>
